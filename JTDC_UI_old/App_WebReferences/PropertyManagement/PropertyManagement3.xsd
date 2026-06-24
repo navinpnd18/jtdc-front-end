@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="LeaseProperty">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DistrictId" type="xs:int" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GnrtXMLDtls" nillable="true" type="tns:ArrayOfGenerateXMLDetails" />
+          <xs:element minOccurs="0" name="IsNewLessee" type="xs:int" />
+          <xs:element minOccurs="0" name="LeasePropertyId" type="xs:int" />
+          <xs:element minOccurs="0" name="LeasePropertyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LesseeName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LicenseId" type="xs:int" />
+          <xs:element minOccurs="0" name="LicenseIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LicenseStatusId" type="xs:int" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="StateId" type="xs:int" />
+          <xs:element minOccurs="0" name="TransferDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="TransferToLesseeId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="LeaseProperty" nillable="true" type="tns:LeaseProperty" />
+  <xs:complexType name="CommonProp">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="bitStatus" type="xs:int" />
+      <xs:element minOccurs="0" name="dtmUpdatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="maxId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CommonProp" nillable="true" type="tns:CommonProp" />
+  <xs:complexType name="ArrayOfGenerateXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GenerateXMLDetails" nillable="true" type="tns:GenerateXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGenerateXMLDetails" nillable="true" type="tns:ArrayOfGenerateXMLDetails" />
+  <xs:complexType name="GenerateXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="DetailsId" type="xs:int" />
+      <xs:element minOccurs="0" name="PaymentDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PaymentOn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxID" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToalAmount" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GenerateXMLDetails" nillable="true" type="tns:GenerateXMLDetails" />
+  <xs:complexType name="ArrayOfLeaseProperty">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="LeaseProperty" nillable="true" type="tns:LeaseProperty" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLeaseProperty" nillable="true" type="tns:ArrayOfLeaseProperty" />
+  <xs:complexType name="LeasePaymentConfig">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:LeaseProperty">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AgreementFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementFromDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="AgreementPeriod" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementToDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="AlertBeforeDays" type="xs:int" />
+          <xs:element minOccurs="0" name="AllotmentForMonth" type="xs:int" />
+          <xs:element minOccurs="0" name="AllotmentForYear" type="xs:int" />
+          <xs:element minOccurs="0" name="AmountWithInterest" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AnnualIncrement" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AnnualLicenseFee" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AutoAlertType" type="xs:int" />
+          <xs:element minOccurs="0" name="ChqueDDNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DraftStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="DueAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="DueDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DueMonthDiff" type="xs:int" />
+          <xs:element minOccurs="0" name="FrequencyOfPayment" type="xs:int" />
+          <xs:element minOccurs="0" name="InterestAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="LatePaymentInterestPrcnt" type="xs:decimal" />
+          <xs:element minOccurs="0" name="LatePaymentInterestType" type="xs:int" />
+          <xs:element minOccurs="0" name="PaymentConfigId" type="xs:int" />
+          <xs:element minOccurs="0" name="PaymentFrequency" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ServiceTax" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ServiceTaxAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TotalAmountWithTax" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TotalScheduleAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="dtmPerfSecuirtyDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="vchPerfSecuirtyRemarks" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="LeasePaymentConfig" nillable="true" type="tns:LeasePaymentConfig" />
+  <xs:complexType name="ArrayOfClsLeasePropertyDtls">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ClsLeasePropertyDtls" nillable="true" type="tns:ClsLeasePropertyDtls" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfClsLeasePropertyDtls" nillable="true" type="tns:ArrayOfClsLeasePropertyDtls" />
+  <xs:complexType name="ClsLeasePropertyDtls">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ConfigDtls" nillable="true" type="tns:ArrayOfLeasePaymentConfig" />
+      <xs:element minOccurs="0" name="PaymentScheduleDtls" nillable="true" type="tns:ArrayOfGenerateXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ClsLeasePropertyDtls" nillable="true" type="tns:ClsLeasePropertyDtls" />
+  <xs:complexType name="ArrayOfLeasePaymentConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="LeasePaymentConfig" nillable="true" type="tns:LeasePaymentConfig" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLeasePaymentConfig" nillable="true" type="tns:ArrayOfLeasePaymentConfig" />
+  <xs:complexType name="MessageAlert">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DefaulterStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LeasePropertyId" type="xs:int" />
+          <xs:element minOccurs="0" name="LeasePropertyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LeaseShopId" type="xs:int" />
+          <xs:element minOccurs="0" name="LeaseShopName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LesseeName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PaymentDueMonth" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PaymentdDueDate" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="MessageAlert" nillable="true" type="tns:MessageAlert" />
+  <xs:complexType name="ArrayOfMessageAlert">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MessageAlert" nillable="true" type="tns:MessageAlert" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMessageAlert" nillable="true" type="tns:ArrayOfMessageAlert" />
+  <xs:complexType name="ManageProperty">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Abbreviation" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AvailableRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingAvail" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingAvailable" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingURL" type="xs:int" />
+      <xs:element minOccurs="0" name="CheckInTime" type="xs:int" />
+      <xs:element minOccurs="0" name="CheckInType" type="xs:int" />
+      <xs:element minOccurs="0" name="CheckInTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckedInTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckedOutTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="City" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CityID" type="xs:int" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DefaultID" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="District" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DistrictID" type="xs:int" />
+      <xs:element minOccurs="0" name="EmailID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtraPersonRate" type="xs:decimal" />
+      <xs:element minOccurs="0" name="FAXNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FAXSTDCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FairDetail" nillable="true" type="tns:ArrayOfFairDetail" />
+      <xs:element minOccurs="0" name="FromDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LabourLicenseNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LabourLicenseNoFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LandLineNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LandlineSTDCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Latitude" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ListMP" nillable="true" type="tns:ArrayOfManageProperty" />
+      <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Longitude" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MonthName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PANNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PANNoFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PIN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="Photo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Photos" nillable="true" type="tns:ArrayOfPhoto" />
+      <xs:element minOccurs="0" name="PricePerDay" type="xs:decimal" />
+      <xs:element minOccurs="0" name="PriceRange" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyDetailID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rating" type="xs:int" />
+      <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RegistrationNoFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomConfig" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomConfigID" type="xs:int" />
+      <xs:element minOccurs="0" name="ServiceTAXNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ServiceTAXNoFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShowinWeb" type="xs:int" />
+      <xs:element minOccurs="0" name="ShowinWebsite" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Snippet" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="State" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StateID" type="xs:int" />
+      <xs:element minOccurs="0" name="StatusID" type="xs:int" />
+      <xs:element minOccurs="0" name="ToDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="URL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UpdateProfileID" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdateProfileIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XML" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intBookingId" type="xs:int" />
+      <xs:element minOccurs="0" name="vchBookingRefNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ManageProperty" nillable="true" type="tns:ManageProperty" />
+  <xs:complexType name="ArrayOfFairDetail">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="FairDetail" nillable="true" type="tns:FairDetail" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfFairDetail" nillable="true" type="tns:ArrayOfFairDetail" />
+  <xs:complexType name="FairDetail">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intPropertyId" type="xs:int" />
+      <xs:element minOccurs="0" name="numPrice" type="xs:decimal" />
+      <xs:element minOccurs="0" name="vchCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDescription" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FairDetail" nillable="true" type="tns:FairDetail" />
+  <xs:complexType name="ArrayOfManageProperty">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ManageProperty" nillable="true" type="tns:ManageProperty" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfManageProperty" nillable="true" type="tns:ArrayOfManageProperty" />
+  <xs:complexType name="ArrayOfPhoto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Photo" nillable="true" type="tns:Photo" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPhoto" nillable="true" type="tns:ArrayOfPhoto" />
+  <xs:complexType name="Photo">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Photo" nillable="true" type="tns:Photo" />
+  <xs:complexType name="FacilityMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="FacilityDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FacilityDetailID" type="xs:int" />
+      <xs:element minOccurs="0" name="FacilityID" type="xs:int" />
+      <xs:element minOccurs="0" name="FacilityIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FacilityTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HotelID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XML" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FacilityMaster" nillable="true" type="tns:FacilityMaster" />
+  <xs:complexType name="ArrayOfFacilityMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="FacilityMaster" nillable="true" type="tns:FacilityMaster" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfFacilityMaster" nillable="true" type="tns:ArrayOfFacilityMaster" />
+  <xs:complexType name="DhabaFoodItemTag">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DhabaID" type="xs:int" />
+      <xs:element minOccurs="0" name="DhabaName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FoodID" type="xs:int" />
+      <xs:element minOccurs="0" name="FoodItemCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FoodItemCategoryId" type="xs:int" />
+      <xs:element minOccurs="0" name="FoodName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FoodTagID" type="xs:int" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XML" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DhabaFoodItemTag" nillable="true" type="tns:DhabaFoodItemTag" />
+  <xs:complexType name="ArrayOfDhabaFoodItemTag">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DhabaFoodItemTag" nillable="true" type="tns:DhabaFoodItemTag" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDhabaFoodItemTag" nillable="true" type="tns:ArrayOfDhabaFoodItemTag" />
+  <xs:complexType name="UploadDocument">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DefaultID" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DocumentName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DocumentType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DocumentTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelDocumentID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelDocumentIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsSelf" type="xs:boolean" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="TypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="URL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="UploadDocument" nillable="true" type="tns:UploadDocument" />
+  <xs:complexType name="ArrayOfUploadDocument">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="UploadDocument" nillable="true" type="tns:UploadDocument" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUploadDocument" nillable="true" type="tns:ArrayOfUploadDocument" />
+  <xs:complexType name="HotelRoomConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtraBedAvailable" type="xs:int" />
+      <xs:element minOccurs="0" name="ExtraPeson" type="xs:int" />
+      <xs:element minOccurs="0" name="Facilities" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FacilityID" type="xs:int" />
+      <xs:element minOccurs="0" name="FacilityName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HotelRoomConfigDetailID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelRoomConfigID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelRoomConfigIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NoOfExtraPerson" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfPersonAllowed" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XML" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="HotelRoomConfig" nillable="true" type="tns:HotelRoomConfig" />
+  <xs:complexType name="ArrayOfHotelRoomConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="HotelRoomConfig" nillable="true" type="tns:HotelRoomConfig" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfHotelRoomConfig" nillable="true" type="tns:ArrayOfHotelRoomConfig" />
+  <xs:complexType name="HotelTariffConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="EffectiveDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EffectiveTill" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtraPersonRate" type="xs:decimal" />
+      <xs:element minOccurs="0" name="HotelIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HotelRoomConfigID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelRoomConfigType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HotelTariffConfigID" type="xs:int" />
+      <xs:element minOccurs="0" name="HotelTariffConfigIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NoOfRoomsAvailable" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PricePerDay" type="xs:decimal" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomTypeIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="HotelTariffConfig" nillable="true" type="tns:HotelTariffConfig" />
+  <xs:complexType name="ArrayOfHotelTariffConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="HotelTariffConfig" nillable="true" type="tns:HotelTariffConfig" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfHotelTariffConfig" nillable="true" type="tns:ArrayOfHotelTariffConfig" />
+  <xs:complexType name="CancellationPolicy">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BeforeDays" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingCategoryID" type="xs:int" />
+      <xs:element minOccurs="0" name="CancellID" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Deduction" type="xs:decimal" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XML" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CancellationPolicy" nillable="true" type="tns:CancellationPolicy" />
+  <xs:complexType name="ArrayOfCancellationPolicy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CancellationPolicy" nillable="true" type="tns:CancellationPolicy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCancellationPolicy" nillable="true" type="tns:ArrayOfCancellationPolicy" />
+  <xs:complexType name="CustomerReviewE">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ApproveSts" type="xs:int" />
+          <xs:element minOccurs="0" name="CustomerId" type="xs:int" />
+          <xs:element minOccurs="0" name="CustomerNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeleteFlag" type="xs:boolean" />
+          <xs:element minOccurs="0" name="HotelId" type="xs:int" />
+          <xs:element minOccurs="0" name="HotelNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ImgNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Listimg" nillable="true" type="tns:ArrayOfCustomerReviewEImg" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PflImgPath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Rating" type="xs:int" />
+          <xs:element minOccurs="0" name="RejectSts" type="xs:int" />
+          <xs:element minOccurs="0" name="Remark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Review" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReviewId" type="xs:int" />
+          <xs:element minOccurs="0" name="ReviewImgPath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Status" type="xs:int" />
+          <xs:element minOccurs="0" name="TakeActionDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TitleReview" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intEntityType" type="xs:int" />
+          <xs:element minOccurs="0" name="intUserType" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="CustomerReviewE" nillable="true" type="tns:CustomerReviewE" />
+  <xs:complexType name="ArrayOfCustomerReviewEImg">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CustomerReviewEImg" nillable="true" type="tns:CustomerReviewEImg" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCustomerReviewEImg" nillable="true" type="tns:ArrayOfCustomerReviewEImg" />
+  <xs:complexType name="CustomerReviewEImg">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ImgNm" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReviewId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CustomerReviewEImg" nillable="true" type="tns:CustomerReviewEImg" />
+  <xs:complexType name="ArrayOfCustomerReviewE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CustomerReviewE" nillable="true" type="tns:CustomerReviewE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCustomerReviewE" nillable="true" type="tns:ArrayOfCustomerReviewE" />
+  <xs:complexType name="BookingHistoryE">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Addresss" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AdultsNo" type="xs:int" />
+          <xs:element minOccurs="0" name="BitStatus" type="xs:boolean" />
+          <xs:element minOccurs="0" name="BookingDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BookingRefNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CancelStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="CheckInDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CheckOutDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CheckOutTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CheckinTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ChildNo" type="xs:int" />
+          <xs:element minOccurs="0" name="CustomerId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CustomerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Gender" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HotelName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IdentityNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IdentityType" type="xs:int" />
+          <xs:element minOccurs="0" name="IdentityTypeNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NoOfRoom" type="xs:int" />
+          <xs:element minOccurs="0" name="PaidAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="PaidDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PaymentStatus" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PendingAmnt" type="xs:decimal" />
+          <xs:element minOccurs="0" name="RoomType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RoomTypeID" type="xs:int" />
+          <xs:element minOccurs="0" name="TaxAmount" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TransactionNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intBookingId" type="xs:int" />
+          <xs:element minOccurs="0" name="intCancelStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityType" type="xs:int" />
+          <xs:element minOccurs="0" name="intExtendStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="intExtraBed" type="xs:int" />
+          <xs:element minOccurs="0" name="intExtraPerson" type="xs:int" />
+          <xs:element minOccurs="0" name="intFChildAge" type="xs:int" />
+          <xs:element minOccurs="0" name="intHoteId" type="xs:int" />
+          <xs:element minOccurs="0" name="listBook" nillable="true" type="tns:ArrayOfBookingHistoryE" />
+          <xs:element minOccurs="0" name="listamount" nillable="true" type="tns:ArrayOfAmount" />
+          <xs:element minOccurs="0" name="listroom" nillable="true" type="tns:ArrayOfRoom" />
+          <xs:element minOccurs="0" name="numDiscAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="numDiscPer" type="xs:decimal" />
+          <xs:element minOccurs="0" name="numExtraBed" type="xs:decimal" />
+          <xs:element minOccurs="0" name="numExtraPerson" type="xs:decimal" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="BookingHistoryE" nillable="true" type="tns:BookingHistoryE" />
+  <xs:complexType name="ArrayOfBookingHistoryE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="BookingHistoryE" nillable="true" type="tns:BookingHistoryE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBookingHistoryE" nillable="true" type="tns:ArrayOfBookingHistoryE" />
+  <xs:complexType name="ArrayOfAmount">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Amount" nillable="true" type="tns:Amount" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAmount" nillable="true" type="tns:ArrayOfAmount" />
+  <xs:complexType name="Amount">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BookingType" type="xs:int" />
+      <xs:element minOccurs="0" name="PaidAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="PaidDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PendingAmnt" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="intBookingId" type="xs:int" />
+      <xs:element minOccurs="0" name="name" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Amount" nillable="true" type="tns:Amount" />
+  <xs:complexType name="ArrayOfRoom">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Room" nillable="true" type="tns:Room" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfRoom" nillable="true" type="tns:ArrayOfRoom" />
+  <xs:complexType name="Room">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AdultsNo" type="xs:int" />
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="BookingID" type="xs:int" />
+      <xs:element minOccurs="0" name="ChildNo" type="xs:int" />
+      <xs:element minOccurs="0" name="NationalityType" type="xs:int" />
+      <xs:element minOccurs="0" name="PricePerDay" type="xs:decimal" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomId" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Total" type="xs:decimal" />
+      <xs:element minOccurs="0" name="intExtraPerson" type="xs:int" />
+      <xs:element minOccurs="0" name="intFChildAge" type="xs:int" />
+      <xs:element minOccurs="0" name="numExtraBed" type="xs:decimal" />
+      <xs:element minOccurs="0" name="numExtraPerson" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Room" nillable="true" type="tns:Room" />
+  <xs:complexType name="LeasedPropertyModel">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="bitAutoAlert" type="xs:boolean" />
+      <xs:element minOccurs="0" name="dcAnnualLicenseFee_agreement" type="xs:decimal" />
+      <xs:element minOccurs="0" name="dtAgreementFrom" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="dtAgreementTo" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="foSchedule" nillable="true" type="tns:ArrayOfLeasedPropertyModel.Schedule" />
+      <xs:element minOccurs="0" name="inAlertDays" type="xs:int" />
+      <xs:element minOccurs="0" name="inAllotmentYr" type="xs:int" />
+      <xs:element minOccurs="0" name="inCby" type="xs:int" />
+      <xs:element minOccurs="0" name="inProperty" type="xs:int" />
+      <xs:element minOccurs="0" name="inScheduleId" type="xs:int" />
+      <xs:element minOccurs="0" name="stAnnualIncrement" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="stFreqPayments" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="stLicenceHolder" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="stPerformanceSecurity" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="stPropertyName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="LeasedPropertyModel" nillable="true" type="tns:LeasedPropertyModel" />
+  <xs:complexType name="ArrayOfLeasedPropertyModel.Schedule">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="LeasedPropertyModel.Schedule" nillable="true" type="tns:LeasedPropertyModel.Schedule" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLeasedPropertyModel.Schedule" nillable="true" type="tns:ArrayOfLeasedPropertyModel.Schedule" />
+  <xs:complexType name="LeasedPropertyModel.Schedule">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="dcDueAmt" type="xs:decimal" />
+      <xs:element minOccurs="0" name="dtDueDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="inPaymentSchedule" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="LeasedPropertyModel.Schedule" nillable="true" type="tns:LeasedPropertyModel.Schedule" />
+  <xs:complexType name="ArrayOfLeasedPropertyModel">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="LeasedPropertyModel" nillable="true" type="tns:LeasedPropertyModel" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLeasedPropertyModel" nillable="true" type="tns:ArrayOfLeasedPropertyModel" />
+  <xs:complexType name="LeasedPropertyDls">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="LeasedPropertyModel" nillable="true" type="tns:LeasedPropertyModel" />
+      <xs:element minOccurs="0" name="Schedule" nillable="true" type="tns:ArrayOfLeasedPropertyModel.Schedule" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="LeasedPropertyDls" nillable="true" type="tns:LeasedPropertyDls" />
+  <xs:complexType name="ShopPaymentConfig">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ShoppingComplex">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AgreementFromDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementPeriod" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementToDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AlertBeforeDays" type="xs:int" />
+          <xs:element minOccurs="0" name="AllotmentForMonth" type="xs:int" />
+          <xs:element minOccurs="0" name="AllotmentForYear" type="xs:int" />
+          <xs:element minOccurs="0" name="AmountWithInterest" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AnnualIncrement" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AutoAlertType" type="xs:int" />
+          <xs:element minOccurs="0" name="ChqueDDNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CorporationTaxCharges" type="xs:decimal" />
+          <xs:element minOccurs="0" name="DraftStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="DueAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="DueDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DueMonthDiff" type="xs:int" />
+          <xs:element minOccurs="0" name="FrequencyOfPayment" type="xs:int" />
+          <xs:element minOccurs="0" name="InterestAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="IsLastPayment" type="xs:int" />
+          <xs:element minOccurs="0" name="LatePaymentInterestPrcnt" type="xs:decimal" />
+          <xs:element minOccurs="0" name="LatePaymentInterestType" type="xs:int" />
+          <xs:element minOccurs="0" name="MaintainanceCharges" type="xs:decimal" />
+          <xs:element minOccurs="0" name="PaymentConfigId" type="xs:int" />
+          <xs:element minOccurs="0" name="PaymentFrequency" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RentPerSqrFeet" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ServiceTax" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ServiceTaxAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ShopRent" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TotalAmountWithTax" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TotalScheduleAmount" type="xs:decimal" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ShopPaymentConfig" nillable="true" type="tns:ShopPaymentConfig" />
+  <xs:complexType name="ShoppingComplex">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgreementFrom" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="AgreementTo" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DistrictId" type="xs:int" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FloorNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GnrtShopXMLDtls" nillable="true" type="tns:ArrayOfGenerateShopXMLDetails" />
+          <xs:element minOccurs="0" name="IsNewOwner" type="xs:int" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OwnerShipStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="ShopArea" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ShopId" type="xs:int" />
+          <xs:element minOccurs="0" name="ShopIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ShopLesseeGroupId" type="xs:int" />
+          <xs:element minOccurs="0" name="ShopNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ShopOwnerName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ShopOwnerShipId" type="xs:int" />
+          <xs:element minOccurs="0" name="ShoppingComplexId" type="xs:int" />
+          <xs:element minOccurs="0" name="ShoppingComplexName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="StateId" type="xs:int" />
+          <xs:element minOccurs="0" name="TransferDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="TransferToOwnerId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ShoppingComplex" nillable="true" type="tns:ShoppingComplex" />
+  <xs:complexType name="ArrayOfGenerateShopXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GenerateShopXMLDetails" nillable="true" type="tns:GenerateShopXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGenerateShopXMLDetails" nillable="true" type="tns:ArrayOfGenerateShopXMLDetails" />
+  <xs:complexType name="GenerateShopXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="Area" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CorporationTaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="DetailsId" type="xs:int" />
+      <xs:element minOccurs="0" name="Floor" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaintainanceAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MaintainanceTaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MaintainanceTaxID" type="xs:int" />
+      <xs:element minOccurs="0" name="MaintainanceTaxPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MaintainanceTaxType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PaymentDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PaymentOn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Shop" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxID" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToalAmount" type="xs:decimal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GenerateShopXMLDetails" nillable="true" type="tns:GenerateShopXMLDetails" />
+  <xs:complexType name="ArrayOfClsShopPropertyDtls">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ClsShopPropertyDtls" nillable="true" type="tns:ClsShopPropertyDtls" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfClsShopPropertyDtls" nillable="true" type="tns:ArrayOfClsShopPropertyDtls" />
+  <xs:complexType name="ClsShopPropertyDtls">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ConfigDtls" nillable="true" type="tns:ArrayOfShopPaymentConfig" />
+      <xs:element minOccurs="0" name="PaymentScheduleDtls" nillable="true" type="tns:ArrayOfGenerateShopXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ClsShopPropertyDtls" nillable="true" type="tns:ClsShopPropertyDtls" />
+  <xs:complexType name="ArrayOfShopPaymentConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ShopPaymentConfig" nillable="true" type="tns:ShopPaymentConfig" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfShopPaymentConfig" nillable="true" type="tns:ArrayOfShopPaymentConfig" />
+  <xs:complexType name="ArrayOfShoppingComplex">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ShoppingComplex" nillable="true" type="tns:ShoppingComplex" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfShoppingComplex" nillable="true" type="tns:ArrayOfShoppingComplex" />
+</xs:schema>

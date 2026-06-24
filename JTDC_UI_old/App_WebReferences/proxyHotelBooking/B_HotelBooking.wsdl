@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="B_HotelBooking" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.OnlineBooking" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Registration" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IHotelBooking_BLL_BookHotel_InputMessage">
+    <wsdl:part name="parameters" element="tns:BookHotel" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_BookHotel_OutputMessage">
+    <wsdl:part name="parameters" element="tns:BookHotelResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_UpdatePaymentDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdatePaymentDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_UpdatePaymentDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdatePaymentDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetAffilationUserDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAffilationUserDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetAffilationUserDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAffilationUserDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_ViewHotelDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_ViewHotelDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_ViewCustomerDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCustomerDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_ViewCustomerDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCustomerDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_CheckAvailability_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckAvailability" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_CheckAvailability_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckAvailabilityResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetRoomType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomType" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetRoomType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetTaxDetils_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxDetils" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetTaxDetils_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxDetilsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetHotelTarrif_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelTarrif" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetHotelTarrif_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelTarrifResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentSummarry_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentSummarry" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentSummarry_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentSummarryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetRoomDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetRoomDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_UpdateBookHotel_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateBookHotel" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_UpdateBookHotel_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateBookHotelResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentStatus" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetPaymentStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetTaxAmountDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxAmountDetails" />
+  </wsdl:message>
+  <wsdl:message name="IHotelBooking_BLL_GetTaxAmountDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxAmountDetailsResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IHotelBooking_BLL">
+    <wsdl:operation name="BookHotel">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/BookHotel" message="tns:IHotelBooking_BLL_BookHotel_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/BookHotelResponse" message="tns:IHotelBooking_BLL_BookHotel_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePaymentDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/UpdatePaymentDetails" message="tns:IHotelBooking_BLL_UpdatePaymentDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/UpdatePaymentDetailsResponse" message="tns:IHotelBooking_BLL_UpdatePaymentDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAffilationUserDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetAffilationUserDetails" message="tns:IHotelBooking_BLL_GetAffilationUserDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetAffilationUserDetailsResponse" message="tns:IHotelBooking_BLL_GetAffilationUserDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/ViewHotelDetails" message="tns:IHotelBooking_BLL_ViewHotelDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/ViewHotelDetailsResponse" message="tns:IHotelBooking_BLL_ViewHotelDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewCustomerDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/ViewCustomerDetails" message="tns:IHotelBooking_BLL_ViewCustomerDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/ViewCustomerDetailsResponse" message="tns:IHotelBooking_BLL_ViewCustomerDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckAvailability">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/CheckAvailability" message="tns:IHotelBooking_BLL_CheckAvailability_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/CheckAvailabilityResponse" message="tns:IHotelBooking_BLL_CheckAvailability_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetRoomType" message="tns:IHotelBooking_BLL_GetRoomType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetRoomTypeResponse" message="tns:IHotelBooking_BLL_GetRoomType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxDetils">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetTaxDetils" message="tns:IHotelBooking_BLL_GetTaxDetils_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetTaxDetilsResponse" message="tns:IHotelBooking_BLL_GetTaxDetils_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelTarrif">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetHotelTarrif" message="tns:IHotelBooking_BLL_GetHotelTarrif_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetHotelTarrifResponse" message="tns:IHotelBooking_BLL_GetHotelTarrif_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentSummarry">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentSummarry" message="tns:IHotelBooking_BLL_GetPaymentSummarry_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentSummarryResponse" message="tns:IHotelBooking_BLL_GetPaymentSummarry_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetRoomDetails" message="tns:IHotelBooking_BLL_GetRoomDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetRoomDetailsResponse" message="tns:IHotelBooking_BLL_GetRoomDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateBookHotel">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/UpdateBookHotel" message="tns:IHotelBooking_BLL_UpdateBookHotel_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/UpdateBookHotelResponse" message="tns:IHotelBooking_BLL_UpdateBookHotel_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentDetails" message="tns:IHotelBooking_BLL_GetPaymentDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentDetailsResponse" message="tns:IHotelBooking_BLL_GetPaymentDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentStatus" message="tns:IHotelBooking_BLL_GetPaymentStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetPaymentStatusResponse" message="tns:IHotelBooking_BLL_GetPaymentStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxAmountDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetTaxAmountDetails" message="tns:IHotelBooking_BLL_GetTaxAmountDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelBooking_BLL/GetTaxAmountDetailsResponse" message="tns:IHotelBooking_BLL_GetTaxAmountDetails_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IHotelBooking_BLL" type="tns:IHotelBooking_BLL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="BookHotel">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/BookHotel" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdatePaymentDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/UpdatePaymentDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAffilationUserDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetAffilationUserDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/ViewHotelDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewCustomerDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/ViewCustomerDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckAvailability">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/CheckAvailability" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomType">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetRoomType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxDetils">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetTaxDetils" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelTarrif">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetHotelTarrif" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentSummarry">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetPaymentSummarry" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetRoomDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateBookHotel">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/UpdateBookHotel" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetPaymentDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentStatus">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetPaymentStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxAmountDetails">
+      <soap:operation soapAction="http://tempuri.org/IHotelBooking_BLL/GetTaxAmountDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="B_HotelBooking">
+    <wsdl:port name="BasicHttpBinding_IHotelBooking_BLL" binding="tns:BasicHttpBinding_IHotelBooking_BLL">
+      <soap:address location="http://localhost/JTDC_Service/OnlineBooking.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="296dddbe-52ba-4ef1-b4ce-3fb531344c50" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TIC.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TIC.disco" MetadataType="Disco" ID="8edce63e-b0a0-4dc2-a57f-303cb94c0116" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TIC.svc?disco" />
+    <MetadataFile FileName="TIC.xsd" MetadataType="Schema" ID="89f9872b-7952-4d35-9bce-ab3de4a0dac1" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TIC.svc?xsd=xsd0" />
+    <MetadataFile FileName="ManageTicBal.wsdl" MetadataType="Wsdl" ID="dcccd26b-db48-45d6-ada5-4ba1cf77e933" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TIC.svc?wsdl" />
+    <MetadataFile FileName="TIC1.xsd" MetadataType="Schema" ID="6a62e213-d8d7-4561-aaae-9462050f7bf0" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TIC.svc?xsd=xsd2" />
+    <MetadataFile FileName="TIC2.xsd" MetadataType="Schema" ID="1035a52e-2009-4ed7-b888-7fa588e725fb" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TIC.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

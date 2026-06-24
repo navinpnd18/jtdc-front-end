@@ -1,0 +1,68 @@
+
+ALTER TABLE [dbo].[M_JTDC_USER_UserRegistration] DROP CONSTRAINT [DF_M_USER_UserRegistration_dtmCreatedOn]
+GO
+
+ALTER TABLE [dbo].[M_JTDC_USER_UserRegistration] DROP CONSTRAINT [DF_M_USER_UserRegistration_bitDeleted]
+GO
+
+/****** Object:  Table [dbo].[M_JTDC_USER_UserRegistration]    Script Date: 4/5/2016 4:58:08 PM ******/
+DROP TABLE [dbo].[M_JTDC_USER_UserRegistration]
+GO
+
+/****** Object:  Table [dbo].[M_JTDC_USER_UserRegistration]    Script Date: 4/5/2016 4:58:08 PM ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+SET ANSI_PADDING ON
+GO
+
+CREATE TABLE [dbo].[M_JTDC_USER_UserRegistration](
+	[intRegistrationId] [int] IDENTITY(1,1) NOT NULL,
+	[vchVisitorName] [varchar](50) NULL,
+	[dtmDOB] [datetime] NULL,
+	[dtmDOA] [datetime] NULL,
+	[vchOrganisation] [varchar](50) NULL,
+	[vchEmailId] [varchar](50) NULL,
+	[vchHomePhone] [varchar](15) NULL,
+	[vchMobile] [varchar](15) NULL,
+	[chrGender] [char](1) NULL,
+	[vchAddress] [varchar](500) NULL,
+	[intIdentityId] [int] NULL,
+	[vchIdNo] [varchar](12) NULL,
+	[intStateId] [int] NULL,
+	[intCountryId] [int] NULL,
+	[vchCity] [varchar](50) NULL,
+	[vchPostalCode] [varchar](7) NULL,
+	[vchUsername] [varchar](20) NULL,
+	[vchPassword] [varchar](50) NULL,
+	[vchImgname] [varchar](50) NULL,
+	[vchImgPath] [varchar](100) NULL,
+	[vchIdCopyName] [varchar](50) NULL,
+	[bitDeleted] [bit] NULL,
+	[intCreatedBy] [int] NULL,
+	[dtmCreatedOn] [datetime] NULL,
+	[intUpdatedBy] [int] NULL,
+	[dtmUpdatedOn] [datetime] NULL,
+ CONSTRAINT [PK_M_JTDC_USER_UserRegistration] PRIMARY KEY CLUSTERED 
+(
+	[intRegistrationId] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY],
+ CONSTRAINT [UK_vchUsername] UNIQUE NONCLUSTERED 
+(
+	[vchUsername] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+
+GO
+
+SET ANSI_PADDING OFF
+GO
+
+ALTER TABLE [dbo].[M_JTDC_USER_UserRegistration] ADD  CONSTRAINT [DF_M_USER_UserRegistration_bitDeleted]  DEFAULT ((0)) FOR [bitDeleted]
+GO
+
+ALTER TABLE [dbo].[M_JTDC_USER_UserRegistration] ADD  CONSTRAINT [DF_M_USER_UserRegistration_dtmCreatedOn]  DEFAULT (getdate()) FOR [dtmCreatedOn]
+GO

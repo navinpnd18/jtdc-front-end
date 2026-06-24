@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="HotelAffiliationBal" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IHotelAffiliationBal_GetHotelAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetHotelAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetHotelAffiliationRoom_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelAffiliationRoom" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetHotelAffiliationRoom_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelAffiliationRoomResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageHotelAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageHotelAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageHotelAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageHotelAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetState_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetState" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetState_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetDistrict_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDistrict" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetDistrict_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDistrictResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetLocation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetLocation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetRoomType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomType" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetRoomType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoomTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetBank_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBank" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetBank_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBankResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetTransportAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransportAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetTransportAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransportAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageTransportAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTransportAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageTransportAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTransportAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentAffiliation_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentAffiliation" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentAffiliation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentAffiliationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentBlockUnblock_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentBlockUnblock" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentBlockUnblock_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentBlockUnblockResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAffiliationConfiguration_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAffiliationConfiguration" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAffiliationConfiguration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAffiliationConfigurationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAffiliationConfiguration_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAffiliationConfiguration" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAffiliationConfiguration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAffiliationConfigurationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgencyRegistration_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgencyRegistration" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgencyRegistration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgencyRegistrationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgencyRegd_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgencyRegd" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgencyRegd_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgencyRegdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageTouristStatistic_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTouristStatistic" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageTouristStatistic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTouristStatisticResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetTouristStatistic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTouristStatistic" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetTouristStatistic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTouristStatisticResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliationPaymentDtl_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliationPaymentDtl" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliationPaymentDtl_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliationPaymentDtlResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageDeemedApproval_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageDeemedApproval" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageDeemedApproval_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageDeemedApprovalResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliationForProfileEditPermit_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliationForProfileEditPermit" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_GetAgentAffiliationForProfileEditPermit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAgentAffiliationForProfileEditPermitResponse" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentAffiliationProfile_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentAffiliationProfile" />
+  </wsdl:message>
+  <wsdl:message name="IHotelAffiliationBal_ManageAgentAffiliationProfile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAgentAffiliationProfileResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IHotelAffiliationBal">
+    <wsdl:operation name="GetHotelAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliation" message="tns:IHotelAffiliationBal_GetHotelAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliationResponse" message="tns:IHotelAffiliationBal_GetHotelAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelAffiliationRoom">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliationRoom" message="tns:IHotelAffiliationBal_GetHotelAffiliationRoom_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliationRoomResponse" message="tns:IHotelAffiliationBal_GetHotelAffiliationRoom_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageHotelAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageHotelAffiliation" message="tns:IHotelAffiliationBal_ManageHotelAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageHotelAffiliationResponse" message="tns:IHotelAffiliationBal_ManageHotelAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetState">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetState" message="tns:IHotelAffiliationBal_GetState_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetStateResponse" message="tns:IHotelAffiliationBal_GetState_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDistrict">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetDistrict" message="tns:IHotelAffiliationBal_GetDistrict_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetDistrictResponse" message="tns:IHotelAffiliationBal_GetDistrict_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLocation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetLocation" message="tns:IHotelAffiliationBal_GetLocation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetLocationResponse" message="tns:IHotelAffiliationBal_GetLocation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetRoomType" message="tns:IHotelAffiliationBal_GetRoomType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetRoomTypeResponse" message="tns:IHotelAffiliationBal_GetRoomType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBank">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetBank" message="tns:IHotelAffiliationBal_GetBank_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetBankResponse" message="tns:IHotelAffiliationBal_GetBank_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTransportAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetTransportAffiliation" message="tns:IHotelAffiliationBal_GetTransportAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetTransportAffiliationResponse" message="tns:IHotelAffiliationBal_GetTransportAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageTransportAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageTransportAffiliation" message="tns:IHotelAffiliationBal_ManageTransportAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageTransportAffiliationResponse" message="tns:IHotelAffiliationBal_ManageTransportAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliation" message="tns:IHotelAffiliationBal_GetAgentAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationResponse" message="tns:IHotelAffiliationBal_GetAgentAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentAffiliation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliation" message="tns:IHotelAffiliationBal_ManageAgentAffiliation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliationResponse" message="tns:IHotelAffiliationBal_ManageAgentAffiliation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentBlockUnblock">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentBlockUnblock" message="tns:IHotelAffiliationBal_ManageAgentBlockUnblock_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentBlockUnblockResponse" message="tns:IHotelAffiliationBal_ManageAgentBlockUnblock_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAffiliationConfiguration">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAffiliationConfiguration" message="tns:IHotelAffiliationBal_ManageAffiliationConfiguration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAffiliationConfigurationResponse" message="tns:IHotelAffiliationBal_ManageAffiliationConfiguration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAffiliationConfiguration">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAffiliationConfiguration" message="tns:IHotelAffiliationBal_GetAffiliationConfiguration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAffiliationConfigurationResponse" message="tns:IHotelAffiliationBal_GetAffiliationConfiguration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAgencyRegistration">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgencyRegistration" message="tns:IHotelAffiliationBal_GetAgencyRegistration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgencyRegistrationResponse" message="tns:IHotelAffiliationBal_GetAgencyRegistration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgencyRegd">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgencyRegd" message="tns:IHotelAffiliationBal_ManageAgencyRegd_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgencyRegdResponse" message="tns:IHotelAffiliationBal_ManageAgencyRegd_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageTouristStatistic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageTouristStatistic" message="tns:IHotelAffiliationBal_ManageTouristStatistic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageTouristStatisticResponse" message="tns:IHotelAffiliationBal_ManageTouristStatistic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTouristStatistic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetTouristStatistic" message="tns:IHotelAffiliationBal_GetTouristStatistic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetTouristStatisticResponse" message="tns:IHotelAffiliationBal_GetTouristStatistic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliationPaymentDtl">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationPaymentDtl" message="tns:IHotelAffiliationBal_GetAgentAffiliationPaymentDtl_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationPaymentDtlResponse" message="tns:IHotelAffiliationBal_GetAgentAffiliationPaymentDtl_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageDeemedApproval">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageDeemedApproval" message="tns:IHotelAffiliationBal_ManageDeemedApproval_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageDeemedApprovalResponse" message="tns:IHotelAffiliationBal_ManageDeemedApproval_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliationForProfileEditPermit">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationForProfileEditPermit" message="tns:IHotelAffiliationBal_GetAgentAffiliationForProfileEditPermit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationForProfileEditPermitResponse" message="tns:IHotelAffiliationBal_GetAgentAffiliationForProfileEditPermit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentAffiliationProfile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliationProfile" message="tns:IHotelAffiliationBal_ManageAgentAffiliationProfile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliationProfileResponse" message="tns:IHotelAffiliationBal_ManageAgentAffiliationProfile_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IHotelAffiliationBal" type="tns:IHotelAffiliationBal">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetHotelAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelAffiliationRoom">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetHotelAffiliationRoom" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageHotelAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageHotelAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetState">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetState" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDistrict">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetDistrict" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLocation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetLocation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRoomType">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetRoomType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBank">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetBank" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTransportAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetTransportAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageTransportAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageTransportAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentAffiliation">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentBlockUnblock">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageAgentBlockUnblock" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAffiliationConfiguration">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageAffiliationConfiguration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAffiliationConfiguration">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetAffiliationConfiguration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAgencyRegistration">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetAgencyRegistration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgencyRegd">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageAgencyRegd" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageTouristStatistic">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageTouristStatistic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTouristStatistic">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetTouristStatistic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliationPaymentDtl">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationPaymentDtl" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageDeemedApproval">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageDeemedApproval" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAgentAffiliationForProfileEditPermit">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/GetAgentAffiliationForProfileEditPermit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAgentAffiliationProfile">
+      <soap:operation soapAction="http://tempuri.org/IHotelAffiliationBal/ManageAgentAffiliationProfile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="HotelAffiliationBal">
+    <wsdl:port name="BasicHttpBinding_IHotelAffiliationBal" binding="tns:BasicHttpBinding_IHotelAffiliationBal">
+      <soap:address location="http://localhost/JTDC_Service/HotelAffiliation.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

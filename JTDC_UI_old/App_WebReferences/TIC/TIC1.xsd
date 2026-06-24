@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ManageTicE">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CatgoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="CatgoryName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="City" type="xs:int" />
+          <xs:element minOccurs="0" name="CityName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContactFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContactTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Distrct" type="xs:int" />
+          <xs:element minOccurs="0" name="DistrctName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HeadOffice" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HeadOffices" type="xs:int" />
+          <xs:element minOccurs="0" name="Location" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NameOffice" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhoneNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Pin" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="State" type="xs:int" />
+          <xs:element minOccurs="0" name="StateName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TicId" type="xs:int" />
+          <xs:element minOccurs="0" name="TicIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UploadPhoto" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchMobileNo" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ManageTicE" nillable="true" type="tns:ManageTicE" />
+  <xs:complexType name="CommonProp">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="bitStatus" type="xs:int" />
+      <xs:element minOccurs="0" name="dtmUpdatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="maxId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CommonProp" nillable="true" type="tns:CommonProp" />
+  <xs:complexType name="ArrayOfManageTicE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ManageTicE" nillable="true" type="tns:ManageTicE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfManageTicE" nillable="true" type="tns:ArrayOfManageTicE" />
+</xs:schema>

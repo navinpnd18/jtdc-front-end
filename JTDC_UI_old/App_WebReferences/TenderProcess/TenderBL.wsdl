@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="TenderBL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ITenderBL_ManageTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageUnappliedTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUnappliedTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageUnappliedTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUnappliedTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewUnappliedTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewUnappliedTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewUnappliedTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewUnappliedTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageThreeBidTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageThreeBidTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageThreeBidTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageThreeBidTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageCurrentTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageCurrentTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageCurrentTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageCurrentTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCurrentTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCurrentTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCurrentTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCurrentTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageOpenedTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageOpenedTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageOpenedTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageOpenedTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewOpenedTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewOpenedTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewOpenedTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewOpenedTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_Fillddlst_InputMessage">
+    <wsdl:part name="parameters" element="tns:Fillddlst" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_Fillddlst_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FillddlstResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_FillWNddlst_InputMessage">
+    <wsdl:part name="parameters" element="tns:FillWNddlst" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_FillWNddlst_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FillWNddlstResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_AddUploadDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddUploadDocument" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_AddUploadDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddUploadDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTndrDoc_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTndrDoc" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTndrDoc_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTndrDocResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageAwardTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAwardTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageAwardTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAwardTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAwardTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAwardTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAwardTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAwardTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTenderstobeAwarded_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTenderstobeAwarded" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTenderstobeAwarded_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTenderstobeAwardedResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderRegistration_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderRegistration" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderRegistration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderRegistrationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidderRegistration_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidderRegistration" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidderRegistration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidderRegistrationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCancelledTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCancelledTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCancelledTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCancelledTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_BiddersLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:BiddersLogin" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_BiddersLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:BiddersLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderLogin_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderLogin" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderLogin_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderLoginResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidders_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidders" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidders_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBiddersResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_FillCommonDropdown_InputMessage">
+    <wsdl:part name="parameters" element="tns:FillCommonDropdown" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_FillCommonDropdown_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FillCommonDropdownResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTenderDocuments_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTenderDocuments" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewTenderDocuments_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTenderDocumentsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_UploadCorrigenderDoc_InputMessage">
+    <wsdl:part name="parameters" element="tns:UploadCorrigenderDoc" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_UploadCorrigenderDoc_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UploadCorrigenderDocResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAddendumorcorrigendum_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAddendumorcorrigendum" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAddendumorcorrigendum_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAddendumorcorrigendumResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageUploadBOQ_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUploadBOQ" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageUploadBOQ_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUploadBOQResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewUploadBOQ_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewUploadBOQ" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewUploadBOQ_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewUploadBOQResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageCommittee_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageCommittee" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageCommittee_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageCommitteeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCommittee_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCommittee" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewCommittee_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCommitteeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageLibrary_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageLibrary" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageLibrary_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageLibraryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewLibrary_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLibrary" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewLibrary_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLibraryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageMandatoryDocs_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageMandatoryDocs" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageMandatoryDocs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageMandatoryDocsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewMandatoryDocs_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMandatoryDocs" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewMandatoryDocs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMandatoryDocsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_NewTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:NewTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_NewTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:NewTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageNewTender_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageNewTender" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageNewTender_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageNewTenderResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderDocs_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderDocs" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ManageBidderDocs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBidderDocsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidderDocs_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidderDocs" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewBidderDocs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBidderDocsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAllDocs_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAllDocs" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewAllDocs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewAllDocsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_AddMandatoryDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddMandatoryDocument" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_AddMandatoryDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddMandatoryDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewMandatoryDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMandatoryDocument" />
+  </wsdl:message>
+  <wsdl:message name="ITenderBL_ViewMandatoryDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMandatoryDocumentResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ITenderBL">
+    <wsdl:operation name="ManageTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageTender" message="tns:ITenderBL_ManageTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageTenderResponse" message="tns:ITenderBL_ManageTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageUnappliedTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageUnappliedTender" message="tns:ITenderBL_ManageUnappliedTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageUnappliedTenderResponse" message="tns:ITenderBL_ManageUnappliedTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewUnappliedTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewUnappliedTender" message="tns:ITenderBL_ViewUnappliedTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewUnappliedTenderResponse" message="tns:ITenderBL_ViewUnappliedTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageThreeBidTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageThreeBidTender" message="tns:ITenderBL_ManageThreeBidTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageThreeBidTenderResponse" message="tns:ITenderBL_ManageThreeBidTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewTender" message="tns:ITenderBL_ViewTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewTenderResponse" message="tns:ITenderBL_ViewTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageCurrentTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageCurrentTender" message="tns:ITenderBL_ManageCurrentTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageCurrentTenderResponse" message="tns:ITenderBL_ManageCurrentTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewCurrentTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewCurrentTender" message="tns:ITenderBL_ViewCurrentTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewCurrentTenderResponse" message="tns:ITenderBL_ViewCurrentTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageOpenedTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageOpenedTender" message="tns:ITenderBL_ManageOpenedTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageOpenedTenderResponse" message="tns:ITenderBL_ManageOpenedTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewOpenedTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewOpenedTender" message="tns:ITenderBL_ViewOpenedTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewOpenedTenderResponse" message="tns:ITenderBL_ViewOpenedTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Fillddlst">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/Fillddlst" message="tns:ITenderBL_Fillddlst_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/FillddlstResponse" message="tns:ITenderBL_Fillddlst_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FillWNddlst">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/FillWNddlst" message="tns:ITenderBL_FillWNddlst_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/FillWNddlstResponse" message="tns:ITenderBL_FillWNddlst_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddUploadDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/AddUploadDocument" message="tns:ITenderBL_AddUploadDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/AddUploadDocumentResponse" message="tns:ITenderBL_AddUploadDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTndrDoc">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewTndrDoc" message="tns:ITenderBL_ViewTndrDoc_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewTndrDocResponse" message="tns:ITenderBL_ViewTndrDoc_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAwardTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageAwardTender" message="tns:ITenderBL_ManageAwardTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageAwardTenderResponse" message="tns:ITenderBL_ManageAwardTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewAwardTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewAwardTender" message="tns:ITenderBL_ViewAwardTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewAwardTenderResponse" message="tns:ITenderBL_ViewAwardTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTenderstobeAwarded">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewTenderstobeAwarded" message="tns:ITenderBL_ViewTenderstobeAwarded_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewTenderstobeAwardedResponse" message="tns:ITenderBL_ViewTenderstobeAwarded_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderRegistration">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderRegistration" message="tns:ITenderBL_ManageBidderRegistration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderRegistrationResponse" message="tns:ITenderBL_ManageBidderRegistration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidderRegistration">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewBidderRegistration" message="tns:ITenderBL_ViewBidderRegistration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewBidderRegistrationResponse" message="tns:ITenderBL_ViewBidderRegistration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewCancelledTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewCancelledTender" message="tns:ITenderBL_ViewCancelledTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewCancelledTenderResponse" message="tns:ITenderBL_ViewCancelledTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="BiddersLogin">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/BiddersLogin" message="tns:ITenderBL_BiddersLogin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/BiddersLoginResponse" message="tns:ITenderBL_BiddersLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderLogin">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderLogin" message="tns:ITenderBL_ManageBidderLogin_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderLoginResponse" message="tns:ITenderBL_ManageBidderLogin_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidders">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewBidders" message="tns:ITenderBL_ViewBidders_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewBiddersResponse" message="tns:ITenderBL_ViewBidders_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FillCommonDropdown">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/FillCommonDropdown" message="tns:ITenderBL_FillCommonDropdown_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/FillCommonDropdownResponse" message="tns:ITenderBL_FillCommonDropdown_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTenderDocuments">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewTenderDocuments" message="tns:ITenderBL_ViewTenderDocuments_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewTenderDocumentsResponse" message="tns:ITenderBL_ViewTenderDocuments_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UploadCorrigenderDoc">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/UploadCorrigenderDoc" message="tns:ITenderBL_UploadCorrigenderDoc_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/UploadCorrigenderDocResponse" message="tns:ITenderBL_UploadCorrigenderDoc_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewAddendumorcorrigendum">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewAddendumorcorrigendum" message="tns:ITenderBL_ViewAddendumorcorrigendum_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewAddendumorcorrigendumResponse" message="tns:ITenderBL_ViewAddendumorcorrigendum_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageUploadBOQ">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageUploadBOQ" message="tns:ITenderBL_ManageUploadBOQ_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageUploadBOQResponse" message="tns:ITenderBL_ManageUploadBOQ_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewUploadBOQ">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewUploadBOQ" message="tns:ITenderBL_ViewUploadBOQ_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewUploadBOQResponse" message="tns:ITenderBL_ViewUploadBOQ_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageCommittee">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageCommittee" message="tns:ITenderBL_ManageCommittee_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageCommitteeResponse" message="tns:ITenderBL_ManageCommittee_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewCommittee">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewCommittee" message="tns:ITenderBL_ViewCommittee_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewCommitteeResponse" message="tns:ITenderBL_ViewCommittee_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageLibrary">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageLibrary" message="tns:ITenderBL_ManageLibrary_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageLibraryResponse" message="tns:ITenderBL_ManageLibrary_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewLibrary">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewLibrary" message="tns:ITenderBL_ViewLibrary_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewLibraryResponse" message="tns:ITenderBL_ViewLibrary_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageMandatoryDocs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageMandatoryDocs" message="tns:ITenderBL_ManageMandatoryDocs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageMandatoryDocsResponse" message="tns:ITenderBL_ManageMandatoryDocs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewMandatoryDocs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewMandatoryDocs" message="tns:ITenderBL_ViewMandatoryDocs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewMandatoryDocsResponse" message="tns:ITenderBL_ViewMandatoryDocs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageBidTender" message="tns:ITenderBL_ManageBidTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageBidTenderResponse" message="tns:ITenderBL_ManageBidTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewBidTender" message="tns:ITenderBL_ViewBidTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewBidTenderResponse" message="tns:ITenderBL_ViewBidTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="NewTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/NewTender" message="tns:ITenderBL_NewTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/NewTenderResponse" message="tns:ITenderBL_NewTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageNewTender">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageNewTender" message="tns:ITenderBL_ManageNewTender_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageNewTenderResponse" message="tns:ITenderBL_ManageNewTender_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderDocs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderDocs" message="tns:ITenderBL_ManageBidderDocs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ManageBidderDocsResponse" message="tns:ITenderBL_ManageBidderDocs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidderDocs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewBidderDocs" message="tns:ITenderBL_ViewBidderDocs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewBidderDocsResponse" message="tns:ITenderBL_ViewBidderDocs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewAllDocs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewAllDocs" message="tns:ITenderBL_ViewAllDocs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewAllDocsResponse" message="tns:ITenderBL_ViewAllDocs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMandatoryDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/AddMandatoryDocument" message="tns:ITenderBL_AddMandatoryDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/AddMandatoryDocumentResponse" message="tns:ITenderBL_AddMandatoryDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewMandatoryDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITenderBL/ViewMandatoryDocument" message="tns:ITenderBL_ViewMandatoryDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITenderBL/ViewMandatoryDocumentResponse" message="tns:ITenderBL_ViewMandatoryDocument_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ITenderBL" type="tns:ITenderBL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ManageTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageUnappliedTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageUnappliedTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewUnappliedTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewUnappliedTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageThreeBidTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageThreeBidTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageCurrentTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageCurrentTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewCurrentTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewCurrentTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageOpenedTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageOpenedTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewOpenedTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewOpenedTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Fillddlst">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/Fillddlst" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FillWNddlst">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/FillWNddlst" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddUploadDocument">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/AddUploadDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTndrDoc">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewTndrDoc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAwardTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageAwardTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewAwardTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewAwardTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTenderstobeAwarded">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewTenderstobeAwarded" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderRegistration">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageBidderRegistration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidderRegistration">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewBidderRegistration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewCancelledTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewCancelledTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BiddersLogin">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/BiddersLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderLogin">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageBidderLogin" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidders">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewBidders" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FillCommonDropdown">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/FillCommonDropdown" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTenderDocuments">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewTenderDocuments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UploadCorrigenderDoc">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/UploadCorrigenderDoc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewAddendumorcorrigendum">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewAddendumorcorrigendum" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageUploadBOQ">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageUploadBOQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewUploadBOQ">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewUploadBOQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageCommittee">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageCommittee" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewCommittee">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewCommittee" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageLibrary">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageLibrary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewLibrary">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewLibrary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageMandatoryDocs">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageMandatoryDocs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewMandatoryDocs">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewMandatoryDocs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageBidTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewBidTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="NewTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/NewTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageNewTender">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageNewTender" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageBidderDocs">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ManageBidderDocs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewBidderDocs">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewBidderDocs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewAllDocs">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewAllDocs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMandatoryDocument">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/AddMandatoryDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewMandatoryDocument">
+      <soap:operation soapAction="http://tempuri.org/ITenderBL/ViewMandatoryDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TenderBL">
+    <wsdl:port name="BasicHttpBinding_ITenderBL" binding="tns:BasicHttpBinding_ITenderBL">
+      <soap:address location="http://localhost/JTDC_Service/TenderProcess.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

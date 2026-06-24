@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity.Inventory" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Inventory" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/Inventory.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:complexType name="ItemCategory">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q1:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ItemCategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="ItemCategoryIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ItemCategoryName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ItemCategory" nillable="true" type="tns:ItemCategory" />
+  <xs:complexType name="ArrayOfItemCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemCategory" nillable="true" type="tns:ItemCategory" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemCategory" nillable="true" type="tns:ArrayOfItemCategory" />
+  <xs:complexType name="ItemSubCategory">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ItemCategory">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ItemSubCategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="ItemSubCategoryIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ItemSubCategoryName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ItemSubCategory" nillable="true" type="tns:ItemSubCategory" />
+  <xs:complexType name="ArrayOfItemSubCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemSubCategory" nillable="true" type="tns:ItemSubCategory" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemSubCategory" nillable="true" type="tns:ArrayOfItemSubCategory" />
+  <xs:complexType name="Item">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ItemSubCategory">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ItemId" type="xs:int" />
+          <xs:element minOccurs="0" name="ItemIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ItemName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Item" nillable="true" type="tns:Item" />
+  <xs:complexType name="ArrayOfItem">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Item" nillable="true" type="tns:Item" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItem" nillable="true" type="tns:ArrayOfItem" />
+  <xs:complexType name="ReqIndent">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:Item">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="HOId" type="xs:int" />
+          <xs:element minOccurs="0" name="HotelId" type="xs:int" />
+          <xs:element minOccurs="0" name="HotelName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LocationId" type="xs:int" />
+          <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NoOfItems" type="xs:int" />
+          <xs:element minOccurs="0" name="OfcName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="REQ_INDENT_XML" nillable="true" type="tns:ArrayOfReqIndent" />
+          <xs:element minOccurs="0" name="ReqIndentId" type="xs:int" />
+          <xs:element minOccurs="0" name="ReqIndentMastId" type="xs:int" />
+          <xs:element minOccurs="0" name="ReqIndentNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TICId" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ReqIndent" nillable="true" type="tns:ReqIndent" />
+  <xs:complexType name="ArrayOfReqIndent">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ReqIndent" nillable="true" type="tns:ReqIndent" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfReqIndent" nillable="true" type="tns:ArrayOfReqIndent" />
+  <xs:complexType name="DispIndent">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ReqIndent">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="DISP_INDENT_XML" nillable="true" type="tns:ArrayOfDispIndent" />
+          <xs:element minOccurs="0" name="DateOfDispatch" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DispatchIndentId" type="xs:int" />
+          <xs:element minOccurs="0" name="Id" type="xs:int" />
+          <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NoOfItemsDisp" type="xs:int" />
+          <xs:element minOccurs="0" name="OrderBy" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Status" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="DispIndent" nillable="true" type="tns:DispIndent" />
+  <xs:complexType name="ArrayOfDispIndent">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DispIndent" nillable="true" type="tns:DispIndent" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDispIndent" nillable="true" type="tns:ArrayOfDispIndent" />
+  <xs:complexType name="RecvIndent">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:DispIndent">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="InvoiceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NoOfItemDamage" type="xs:int" />
+          <xs:element minOccurs="0" name="NoOfItemRcv" type="xs:int" />
+          <xs:element minOccurs="0" name="RECV_INDENT_XML" nillable="true" type="tns:ArrayOfDispIndent" />
+          <xs:element minOccurs="0" name="RcvDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RcvIndentId" type="xs:int" />
+          <xs:element minOccurs="0" name="RcvStatus" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="RecvIndent" nillable="true" type="tns:RecvIndent" />
+  <xs:complexType name="ArrayOfRecvIndent">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="RecvIndent" nillable="true" type="tns:RecvIndent" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfRecvIndent" nillable="true" type="tns:ArrayOfRecvIndent" />
+  <xs:complexType name="ItemStock">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:RecvIndent">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ItemStockEntryId" type="xs:int" />
+          <xs:element minOccurs="0" name="ItemStockEntryIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ItemStockEntryMastId" type="xs:int" />
+          <xs:element minOccurs="0" name="PurchaseDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="STOCK_ENTRY_XML" nillable="true" type="tns:ArrayOfItemStock" />
+          <xs:element minOccurs="0" name="SerialNo" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ItemStock" nillable="true" type="tns:ItemStock" />
+  <xs:complexType name="ArrayOfItemStock">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemStock" nillable="true" type="tns:ItemStock" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemStock" nillable="true" type="tns:ArrayOfItemStock" />
+  <xs:complexType name="InventoryRpt">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ItemStock">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="FromDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReqDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ToDate" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="InventoryRpt" nillable="true" type="tns:InventoryRpt" />
+  <xs:complexType name="ArrayOfInventoryRpt">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="InventoryRpt" nillable="true" type="tns:InventoryRpt" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfInventoryRpt" nillable="true" type="tns:ArrayOfInventoryRpt" />
+</xs:schema>

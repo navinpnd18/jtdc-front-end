@@ -1,0 +1,427 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using ManageUserSVC;
+using System.Configuration;
+using esms_client;
+
+
+public partial class SmsAlert : System.Web.UI.Page
+    {
+        string SMSBit = ConfigurationManager.AppSettings["SMSBit"];
+        string MailBit = ConfigurationManager.AppSettings["MailBit"];
+        string TICEmail = ConfigurationManager.AppSettings["TICEmail"];
+        bool smsFlag = true;
+        bool mailFlag = true;
+        string RetValue=string.Empty;
+        string strRetval = string.Empty;
+        private int pageSize = 10;
+        private int pageIndex = 1;
+        private int tableDataCount
+        {
+            get
+            {
+                return ViewState["PAGE.SIZE"] == null ? 10 : int.Parse(ViewState["PAGE.SIZE"].ToString());
+            }
+            set { ViewState["PAGE.SIZE"] = value; }
+        }
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            System.Threading.Thread.Sleep(1000);
+            //ApplyPaging();
+            if (!IsPostBack)
+            {
+                //if (!string.IsNullOrEmpty(Request.QueryString["PgIndx"]))
+                //{
+                //    pageIndex = int.Parse(Request.QueryString["PgIndx"]);
+                //}
+                //if (!string.IsNullOrEmpty(Request.QueryString["PgSize"]))
+                //{
+                //    pageSize = Convert.ToInt32(Request.QueryString["PgSize"]);
+                //    ddlsize.SelectedValue = Request.QueryString["PgSize"].ToString();
+                //}
+
+
+                trTo.Visible = false;
+                rbtnSMS.SelectedIndex = 1;
+                //GetDesignation();
+                if (rbtnSMS.SelectedIndex == 0)
+                {
+                    txtHeader.ReadOnly = true;
+                    txtHeader.Text = string.Empty;
+                    txtSmsContext.Attributes.Add("MaxLength","162");
+                    //SpanEmail.Visible = false;
+                    //SpanSMS.Visible = true;
+                }
+                if (rbtnSMS.SelectedIndex == 1)
+                {
+                    txtHeader.ReadOnly = false;
+                   
+                    txtSmsContext.Attributes.Add("MaxLength", "500");
+
+                    //SpanEmail.Visible = true;
+                    //SpanSMS.Visible = false;
+
+                }
+
+            }
+        }
+        /// <summary>
+        /// Fetching name,Phone no and email id
+        /// </summary>
+        //private void GetUserDetails()
+        //{
+        //    List<SMSEmail> liSMSEmail = null;
+        //    SMSEmail objSMSEmail = null;
+        //    string strDesigIds = string.Empty;
+
+        //    try
+        //    {
+        //        for (int i = 0; i < chklDesignation.Items.Count; i++)
+        //        {
+        //            if (chklDesignation.Items[i].Selected)
+        //            {
+        //                strDesigIds += chklDesignation.Items[i].Value+",";
+        //            }
+        //        }
+        //        if (strDesigIds != "")
+        //        {
+        //            strDesigIds = strDesigIds.TrimEnd(',');
+        //        }
+        //        objSMSEmail = new SMSEmail();
+        //        liSMSEmail = new List<SMSEmail>();
+        //        objSMSEmail.Action = "UD";
+        //        objSMSEmail.DesigIds = strDesigIds;
+        //        using (ManageUserBalClient proxy = new ManageUserBalClient())
+        //        {
+        //            liSMSEmail = proxy.ViewSMSEmail(objSMSEmail);
+        //        }
+        //        gvEmailMobile.DataSource = liSMSEmail;
+        //        gvEmailMobile.DataBind();
+
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //    }
+        //    finally
+        //    {
+        //        liSMSEmail = null;
+        //        objSMSEmail = null;
+        //        strDesigIds = null;
+        //    }
+        //}
+        //private void SendMail(string MailId, string Name)
+        //{
+        //    string strFrom = "fcswsc@nic.in";
+        //    string strTo  = MailId;
+        //    string strName  = Name;
+        //    string strSub  = txtHeader.Text;
+        //    string PortIP  = "";
+        //}
+        /// <summary>
+        /// Fetching Designation Details
+        /// </summary>
+        //private void GetDesignation()
+        //{
+        //    List<SMSEmail> liSMSEmail = null;
+        //    SMSEmail objSMSEmail = null;
+
+        //    try
+        //    {
+        //        objSMSEmail = new SMSEmail();
+        //        liSMSEmail = new List<SMSEmail>();
+        //        objSMSEmail.Action = "D";
+                
+        //        using (ManageUserBalClient proxy = new ManageUserBalClient())
+        //        {
+        //            liSMSEmail = proxy.ViewSMSEmail(objSMSEmail);
+        //        }
+        //        chklDesignation.DataSource = liSMSEmail;
+        //        chklDesignation.DataTextField = "DesigName";
+        //        chklDesignation.DataValueField = "DesigId";
+        //        chklDesignation.DataBind();
+
+        //    }
+        //    catch (Exception ex)
+        //    {
+        //        ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('"+ex.ToString()+"')", true);
+        //    }
+        //    finally {
+        //        liSMSEmail = null;
+        //        objSMSEmail = null;
+
+        //    }
+        //}
+
+        protected void rbtnSMS_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (rbtnSMS.SelectedIndex == 0)
+            {
+                txtHeader.ReadOnly = true;
+                txtHeader.Text = string.Empty;
+                txtSmsContext.Attributes.Add("MaxLength", "162");
+                //SpanEmail.Visible = false;
+                //SpanSMS.Visible = true;
+               
+
+            }
+            if (rbtnSMS.SelectedIndex == 1)
+            {
+                txtHeader.ReadOnly = false;
+                txtSmsContext.Attributes.Add("MaxLength", "500");
+
+               
+                // SpanEmail.Visible = true;
+                //SpanSMS.Visible = false;
+                
+
+            }
+        }
+
+        //protected void btnShow_Click(object sender, EventArgs e)
+        //{
+        //    if (chklDesignation.SelectedIndex < 0)
+        //    {
+        //        ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Please select at least one department')", true);
+        //    }
+        //    else
+        //    {
+        //        GetUserDetails();
+        //    }
+        //}
+
+
+        /// <summary>
+        /// User detail for SMS and EMAIL
+        /// </summary>
+        private void GetUserInformation(int pageIndex, int PageSize)
+        {
+           
+            string strDesigIds = string.Empty;
+
+            try
+            {
+               
+                objUser = new ManageUserE();
+                listUser = new List<ManageUserE>();
+                if (rbtnUser.SelectedValue == "1")
+                {
+                    objUser.Action = "P";
+                }
+                else
+                {
+                    objUser.Action = "W";
+                }
+                //if (ddlsize.SelectedValue != "10")
+                //{
+                //    objUser.PageSize = Convert.ToInt32(ddlsize.SelectedValue);
+                //}
+                //else
+                //{
+                //    objUser.PageSize = 10;
+                //}
+                //objUser.PageNo = pageIndex;
+
+
+                using (ManageUserBalClient proxy = new ManageUserBalClient())
+                {
+                    listUser = proxy.Get_User_SMS_MAIL(objUser);
+                }
+                gvEmailMobile.DataSource = listUser;
+                gvEmailMobile.DataBind();
+                trTo.Visible = true;
+                //if (gvEmailMobile.Rows.Count > 0)
+                //{
+                   
+                //    divPagingShow.Visible = true;
+                //    divPaging.Visible = true;
+
+                //    //hdnCurrentIndex.Value = pageIndex.ToString(CultureInfo.InvariantCulture);
+                //    hdnCurrentIndex.Value = pageIndex.ToString();
+                //    if (ddlsize.SelectedValue != "10")
+                //    {
+                //        PageSize = Convert.ToInt32(ddlsize.SelectedValue);
+                //    }
+                //    else
+                //    {
+                //        PageSize = 10;
+                //    }
+                //    uclPager.AddPageLinks(Convert.ToInt32(listUser[0].TotalCount), pageSize, pageIndex);
+                //    ShowPageIndex(pageIndex, pageSize, Convert.ToInt32(listUser[0].TotalCount));
+
+                //}
+                //else
+                //{
+                   
+                //    divPagingShow.Visible = false;
+                //    divPaging.Visible = false;
+                //}
+            }
+            catch (Exception ex)
+            {
+            }
+            finally
+            {
+                listUser = null;
+                objUser = null;
+                strDesigIds = null;
+            }
+        }
+        protected void ConfigureSMS(string MobileNos)
+        {
+
+            try
+            {
+
+                //SMSGetwayTour.sendSingleSMS(hdnMob.Value, "Your Tour Package against your booking no " + hdnBookingRefno.Value + " has been cancelled Successfully.");
+               
+                    SMSGetwayTour.sendBulkSMS(MobileNos, txtSmsContext.Text);
+                
+
+            }
+            catch (Exception ex)
+            {
+                throw ex;
+                // ClientScript.RegisterStartupScript(this.GetType(), "alert", HtmlHelper.FormarMessage("EXCEPTION: " + ex.GetType().Name + " - " + ex.Message));
+            }
+            finally
+            {
+               
+            }
+
+        }
+        protected void rbtnUser_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+            GetUserInformation(pageIndex, pageSize);
+        }
+        protected void btnSave_Click(object sender, EventArgs e)
+        {
+            objUser = new ManageUserE();
+            string List = string.Empty;
+
+
+            if (rbtnSMS.SelectedValue == "1") ///// Sending SMS to user
+            {
+                listUser = new List<ManageUserE>();
+                for (int x = 0; x <= gvEmailMobile.Rows.Count - 1; x++)
+                {
+
+                    objUser = new ManageUserE();
+
+                    CheckBox chk = (CheckBox)gvEmailMobile.Rows[x].FindControl("chkSelectSingle");
+                    if (chk.Checked == true)
+                    {
+                        Label lblMob = (Label)gvEmailMobile.Rows[x].FindControl("lblMob");
+                        if (lblMob.Text != "")
+                        {
+                            List = lblMob.Text.Trim() + "," + List;
+
+                            objUser.intUserId = Convert.ToInt32(((HiddenField)gvEmailMobile.Rows[x].FindControl("hdnUserId")).Value);
+                            objUser.Mobile = ((Label)gvEmailMobile.Rows[x].FindControl("lblMob")).Text;
+                            objUser.intEntityTypeID = Convert.ToInt32(rbtnUser.SelectedValue);
+                            objUser.vchTransporterName = txtSmsContext.Text;
+                            listUser.Add(objUser);
+                        }
+                    }
+                }
+                if (!string.IsNullOrEmpty(List))
+                {
+                    objUser = new ManageUserE();
+                    objUser.Action = "I";
+                    objUser.Listuserdetail = listUser;
+                    objUser.CreatedBy = Convert.ToInt32(Session["UserId"].ToString());
+                    using (ManageUserBalClient proxy = new ManageUserBalClient())
+                    {
+                        RetValue = proxy.SendUserSMSEmail(objUser);
+                    }
+                    strRetval = CommonHelper.GetEnumDescription((CommonMessages)int.Parse(RetValue));
+                    List = List.Trim(',');
+                   
+                    ///////----------------------------------------------------------------------------SMS Coding----------------------------------------------------------------------------
+                    try
+                    {
+                        if (SMSBit == "Y")
+                        {
+                            ConfigureSMS(List);
+                            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('SMS sent successfully');window.location='SmsAlert.aspx?linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"] + "';", true);
+                        }
+                    }
+                    catch (Exception)
+                    {
+                        smsFlag = false;
+                    }
+
+                    ///////----------------------------------------------------------------------------SMS Coding----------------------------------------------------------------------------
+
+                   // ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('" + strRetval + "');window.location='OffLineHotelBookingCancelByDept.aspx?linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"] + "';", true);
+                   
+                }
+            }
+
+            else ///// sending Email to User
+            {
+                listUser = new List<ManageUserE>();
+                for (int x = 0; x <= gvEmailMobile.Rows.Count - 1; x++)
+                {
+                    objUser = new ManageUserE();
+
+                    CheckBox chk = (CheckBox)gvEmailMobile.Rows[x].FindControl("chkSelectSingle");
+                    if (chk.Checked == true)
+                    {
+                        Label lblEmail = (Label)gvEmailMobile.Rows[x].FindControl("lblEmail");
+                        if (lblEmail.Text != "")
+                        {
+                            List = lblEmail.Text.Trim() + "," + List;
+
+                            objUser.intUserId = Convert.ToInt32(((HiddenField)gvEmailMobile.Rows[x].FindControl("hdnUserId")).Value);
+                            objUser.EmailId = ((Label)gvEmailMobile.Rows[x].FindControl("lblEmail")).Text;
+                            objUser.intEntityTypeID = Convert.ToInt32(rbtnUser.SelectedValue);
+                            objUser.vchAgentName = txtHeader.Text;
+                            objUser.vchTransporterName = txtSmsContext.Text;
+                            listUser.Add(objUser);
+
+
+                        }
+                    }
+                }
+
+                ///////////---------------------Send Mail
+                //===========================================================================================================================================
+
+                if (!string.IsNullOrEmpty(List))
+                {
+                    objUser = new ManageUserE();
+                    objUser.Action = "I";
+                    objUser.Listuserdetail = listUser;
+                    objUser.CreatedBy = Convert.ToInt32(Session["UserId"].ToString());
+                    using (ManageUserBalClient proxy = new ManageUserBalClient())
+                    {
+                        RetValue = proxy.SendUserSMSEmail(objUser);
+                    }
+
+                    strRetval = CommonHelper.GetEnumDescription((CommonMessages)int.Parse(RetValue));
+                    if (MailBit == "Y")
+                    {
+                        List = List.Trim(',');
+                        string From = TICEmail;
+                        string To = List;//hdnUserMailId.Value;
+                        string mailbody = txtSmsContext.Text;//"We wish to inform you that your Tour Package against your booking reference number " + hdnBookingRefno.Value + " has been cancelled successfully as per your request. The refund amount will be refunded back to your respective account as per cancellation rules shortly.";
+
+                        try
+                        {
+                            CommonHelper.SendBulkEMail(TICEmail, To, txtHeader.Text, null, mailbody, "", "", "");
+                        }
+                        catch (Exception)
+                        {
+                            mailFlag = false;
+                        }
+                        ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Email sent successfully');window.location='SmsAlert.aspx?linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"] + "';", true);
+                    }
+                   
+                    //===========================================================================================================================================
+                }
+            }
+        }
+}

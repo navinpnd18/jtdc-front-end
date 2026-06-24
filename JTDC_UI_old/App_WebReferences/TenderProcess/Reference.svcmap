@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="49ea36ba-78c8-4894-a5ab-c53cb5f87649" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TenderProcess.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TenderBL.wsdl" MetadataType="Wsdl" ID="f09c6e0d-b177-46fe-8feb-f1e995c2b814" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TenderProcess.svc?wsdl" />
+    <MetadataFile FileName="TenderProcess2.xsd" MetadataType="Schema" ID="d02848e7-f225-4cb7-90d7-772601552ae6" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd1" />
+    <MetadataFile FileName="TenderProcess.disco" MetadataType="Disco" ID="41691fbc-ad82-4335-b4aa-ba8dacf55c22" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TenderProcess.svc?disco" />
+    <MetadataFile FileName="TenderProcess1.xsd" MetadataType="Schema" ID="5d3fe15a-cae8-4197-bbd2-a7842dcb9ffb" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd2" />
+    <MetadataFile FileName="TenderProcess.xsd" MetadataType="Schema" ID="bd3a137e-7d37-4c91-8c0f-0fcd08a57cb2" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TenderProcess.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

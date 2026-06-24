@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="TransportManagement" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ITransportManagement_AddCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddSubCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddSubCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddSubCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddSubCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetSubCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetSubCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddVehicleDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddVehicleDetails" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddVehicleDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddVehicleDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleDetails" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddTransportRegd_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTransportRegd" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddTransportRegd_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTransportRegdResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetStateCity_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStateCity" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetStateCity_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStateCityResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetAllTransporter_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTransporter" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetAllTransporter_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTransporterResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddVehicleTariff_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddVehicleTariff" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddVehicleTariff_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddVehicleTariffResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleTariff_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleTariff" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleTariff_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleTariffResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDocument" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetTransporterDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransporterDocument" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetTransporterDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransporterDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ManageBus_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBus" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ManageBus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageBusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetRoute_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRoute" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetRoute_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRouteResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ExploreVehicle_InputMessage">
+    <wsdl:part name="parameters" element="tns:ExploreVehicle" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ExploreVehicle_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ExploreVehicleResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddBookingDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddBookingDetails" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddBookingDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddBookingDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetBookingDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBookingDtls" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetBookingDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBookingDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ViewBusBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBusBooking" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_ViewBusBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewBusBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddBusBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddBusBooking" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_AddBusBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddBusBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetCity_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCity" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetCity_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCityResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetTrsportWiseVchleBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTrsportWiseVchleBooking" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetTrsportWiseVchleBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTrsportWiseVchleBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleTariffDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleTariffDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITransportManagement_GetVehicleTariffDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleTariffDetailResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ITransportManagement">
+    <wsdl:operation name="AddCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddCategory" message="tns:ITransportManagement_AddCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddCategoryResponse" message="tns:ITransportManagement_AddCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetCategory" message="tns:ITransportManagement_GetCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetCategoryResponse" message="tns:ITransportManagement_GetCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddSubCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddSubCategory" message="tns:ITransportManagement_AddSubCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddSubCategoryResponse" message="tns:ITransportManagement_AddSubCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetSubCategory" message="tns:ITransportManagement_GetSubCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetSubCategoryResponse" message="tns:ITransportManagement_GetSubCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddVehicleDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddVehicleDetails" message="tns:ITransportManagement_AddVehicleDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddVehicleDetailsResponse" message="tns:ITransportManagement_AddVehicleDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleDetails" message="tns:ITransportManagement_GetVehicleDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleDetailsResponse" message="tns:ITransportManagement_GetVehicleDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTransportRegd">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddTransportRegd" message="tns:ITransportManagement_AddTransportRegd_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddTransportRegdResponse" message="tns:ITransportManagement_AddTransportRegd_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStateCity">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetStateCity" message="tns:ITransportManagement_GetStateCity_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetStateCityResponse" message="tns:ITransportManagement_GetStateCity_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTransporter">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetAllTransporter" message="tns:ITransportManagement_GetAllTransporter_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetAllTransporterResponse" message="tns:ITransportManagement_GetAllTransporter_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddVehicleTariff">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddVehicleTariff" message="tns:ITransportManagement_AddVehicleTariff_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddVehicleTariffResponse" message="tns:ITransportManagement_AddVehicleTariff_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleTariff">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleTariff" message="tns:ITransportManagement_GetVehicleTariff_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleTariffResponse" message="tns:ITransportManagement_GetVehicleTariff_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddDocument" message="tns:ITransportManagement_AddDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddDocumentResponse" message="tns:ITransportManagement_AddDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTransporterDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetTransporterDocument" message="tns:ITransportManagement_GetTransporterDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetTransporterDocumentResponse" message="tns:ITransportManagement_GetTransporterDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageBus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/ManageBus" message="tns:ITransportManagement_ManageBus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/ManageBusResponse" message="tns:ITransportManagement_ManageBus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRoute">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetRoute" message="tns:ITransportManagement_GetRoute_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetRouteResponse" message="tns:ITransportManagement_GetRoute_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ExploreVehicle">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/ExploreVehicle" message="tns:ITransportManagement_ExploreVehicle_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/ExploreVehicleResponse" message="tns:ITransportManagement_ExploreVehicle_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddBookingDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddBookingDetails" message="tns:ITransportManagement_AddBookingDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddBookingDetailsResponse" message="tns:ITransportManagement_AddBookingDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBookingDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetBookingDtls" message="tns:ITransportManagement_GetBookingDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetBookingDtlsResponse" message="tns:ITransportManagement_GetBookingDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewBusBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/ViewBusBooking" message="tns:ITransportManagement_ViewBusBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/ViewBusBookingResponse" message="tns:ITransportManagement_ViewBusBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddBusBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/AddBusBooking" message="tns:ITransportManagement_AddBusBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/AddBusBookingResponse" message="tns:ITransportManagement_AddBusBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCity">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetCity" message="tns:ITransportManagement_GetCity_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetCityResponse" message="tns:ITransportManagement_GetCity_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTrsportWiseVchleBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetTrsportWiseVchleBooking" message="tns:ITransportManagement_GetTrsportWiseVchleBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetTrsportWiseVchleBookingResponse" message="tns:ITransportManagement_GetTrsportWiseVchleBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleTariffDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleTariffDetail" message="tns:ITransportManagement_GetVehicleTariffDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITransportManagement/GetVehicleTariffDetailResponse" message="tns:ITransportManagement_GetVehicleTariffDetail_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ITransportManagement" type="tns:ITransportManagement">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AddCategory">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCategory">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddSubCategory">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddSubCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubCategory">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetSubCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddVehicleDetails">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddVehicleDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleDetails">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetVehicleDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTransportRegd">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddTransportRegd" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStateCity">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetStateCity" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTransporter">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetAllTransporter" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddVehicleTariff">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddVehicleTariff" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleTariff">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetVehicleTariff" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDocument">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTransporterDocument">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetTransporterDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageBus">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/ManageBus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRoute">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetRoute" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExploreVehicle">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/ExploreVehicle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddBookingDetails">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddBookingDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBookingDtls">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetBookingDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewBusBooking">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/ViewBusBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddBusBooking">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/AddBusBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCity">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetCity" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTrsportWiseVchleBooking">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetTrsportWiseVchleBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicleTariffDetail">
+      <soap:operation soapAction="http://tempuri.org/ITransportManagement/GetVehicleTariffDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TransportManagement">
+    <wsdl:port name="BasicHttpBinding_ITransportManagement" binding="tns:BasicHttpBinding_ITransportManagement">
+      <soap:address location="http://localhost/JTDC_Service/TransportManagement.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

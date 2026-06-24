@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="ManageTicBal" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TIC.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TIC.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TIC.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IManageTicBal_AddTic_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTic" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_AddTic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTicResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ViewTic_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTic" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ViewTic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTicResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_Fillddlst_InputMessage">
+    <wsdl:part name="parameters" element="tns:Fillddlst" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_Fillddlst_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FillddlstResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ManageDocCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageDocCategory" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ManageDocCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageDocCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ViewDocCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDocCategory" />
+  </wsdl:message>
+  <wsdl:message name="IManageTicBal_ViewDocCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDocCategoryResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IManageTicBal">
+    <wsdl:operation name="AddTic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageTicBal/AddTic" message="tns:IManageTicBal_AddTic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageTicBal/AddTicResponse" message="tns:IManageTicBal_AddTic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageTicBal/ViewTic" message="tns:IManageTicBal_ViewTic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageTicBal/ViewTicResponse" message="tns:IManageTicBal_ViewTic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Fillddlst">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageTicBal/Fillddlst" message="tns:IManageTicBal_Fillddlst_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageTicBal/FillddlstResponse" message="tns:IManageTicBal_Fillddlst_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageDocCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageTicBal/ManageDocCategory" message="tns:IManageTicBal_ManageDocCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageTicBal/ManageDocCategoryResponse" message="tns:IManageTicBal_ManageDocCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewDocCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageTicBal/ViewDocCategory" message="tns:IManageTicBal_ViewDocCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageTicBal/ViewDocCategoryResponse" message="tns:IManageTicBal_ViewDocCategory_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IManageTicBal" type="tns:IManageTicBal">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AddTic">
+      <soap:operation soapAction="http://tempuri.org/IManageTicBal/AddTic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTic">
+      <soap:operation soapAction="http://tempuri.org/IManageTicBal/ViewTic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Fillddlst">
+      <soap:operation soapAction="http://tempuri.org/IManageTicBal/Fillddlst" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageDocCategory">
+      <soap:operation soapAction="http://tempuri.org/IManageTicBal/ManageDocCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewDocCategory">
+      <soap:operation soapAction="http://tempuri.org/IManageTicBal/ViewDocCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ManageTicBal">
+    <wsdl:port name="BasicHttpBinding_IManageTicBal" binding="tns:BasicHttpBinding_IManageTicBal">
+      <soap:address location="http://localhost/JTDC_Service/TIC.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,76 @@
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_Service.dll.config
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_Service.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_Service.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_BLL.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_BLL_MOBILE.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_Entity.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_PHP.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_DAL.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\MailEngine.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_BLL_MOBILE.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_PHP.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_Entity.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_BLL.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\bin\JTDC_DAL.pdb
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\obj\Debug\JTDC_Service.csprojResolveAssemblyReference.cache
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\obj\Debug\JTDC_Service.dll
+D:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local - Copy\JTDC_Service\obj\Debug\JTDC_Service.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_Service.dll.config
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_Service.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_Service.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_BLL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_BLL_MOBILE.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_PHP.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_DAL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\MailEngine.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_BLL_MOBILE.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_PHP.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_Entity.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_BLL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\bin\JTDC_DAL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\obj\Debug\JTDC_Service.csprojResolveAssemblyReference.cache
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\obj\Debug\JTDC_Service.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Service\obj\Debug\JTDC_Service.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.dll.config
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL_MOBILE.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_Entity.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_PHP.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_DAL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\MailEngine.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL_MOBILE.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_PHP.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_Entity.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.dll.config
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\bin\JTDC_DAL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.AssemblyReference.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.CoreCompileInputs.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.CopyComplete
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.dll.config
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_Service.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL_MOBILE.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_PHP.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_DAL.dll
+E:\JTDC FRONT END\JTDC_Service\bin\MailEngine.dll
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL_MOBILE.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_PHP.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.pdb
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_BLL.dll.config
+E:\JTDC FRONT END\JTDC_Service\bin\JTDC_DAL.pdb
+E:\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.AssemblyReference.cache
+E:\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.CoreCompileInputs.cache
+E:\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.csproj.CopyComplete
+E:\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.dll
+E:\JTDC FRONT END\JTDC_Service\obj\Debug\JTDC_Service.pdb
+D:\Backup-old_pc\JTDC FRONT END\JTDC_Service_old\obj\Debug\JTDC_Service.dll
+D:\Backup-old_pc\JTDC FRONT END\JTDC_Service_old\obj\Debug\JTDC_Service.pdb

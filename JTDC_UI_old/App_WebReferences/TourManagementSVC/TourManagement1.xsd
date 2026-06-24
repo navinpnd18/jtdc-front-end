@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" />
+  <xs:element name="AddTourCategory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPkg" nillable="true" type="q1:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTourCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddTourCategoryResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayTourCatrgory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q2:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayTourCatrgoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="DisplayTourCatrgoryResult" nillable="true" type="q3:ArrayOfTourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTour">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="Tourobj" nillable="true" type="q4:TourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTourResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageTourResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourCategoryResult" nillable="true" type="q5:ArrayOfTourCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateTourPlace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="Tourobj" nillable="true" type="q6:TourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateTourPlaceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateTourPlaceResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPlaceList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPlace" nillable="true" type="q7:TourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPlaceListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPlaceListResult" nillable="true" type="q8:ArrayOfTourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPlace">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPlace" nillable="true" type="q9:TourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPlaceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPlaceResult" nillable="true" type="q10:ArrayOfTourManagementE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTourPackage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPkg" nillable="true" type="q11:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTourPackageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddTourPackageResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q12:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPackageResult" nillable="true" type="q13:ArrayOfTourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAccomodation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q14:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAccomodationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetAccomodationResult" nillable="true" type="q15:ArrayOfAccomodation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItinerary">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q16:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItineraryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetItineraryResult" nillable="true" type="q17:ArrayOfItinerary" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVehicle">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q18:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVehicleResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetVehicleResult" nillable="true" type="q19:ArrayOfVehicle" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSiteSeeing">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q20:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSiteSeeingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetSiteSeeingResult" nillable="true" type="q21:ArrayOfSiteSeeing" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageDetail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q22:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageDetailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPackageDetailResult" nillable="true" type="q23:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTax">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q24:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTaxResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTaxResult" nillable="true" type="q25:ArrayOfTaxDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDiscount">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q26:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDiscountResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetDiscountResult" nillable="true" type="q27:ArrayOfDiscountDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageCancel">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q28:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageCancelResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPackageCancelResult" nillable="true" type="q29:ArrayOfTourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageCancelApprovePaid">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q30:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageCancelApprovePaidResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPackageCancelApprovePaidResult" nillable="true" type="q31:ArrayOfTourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q32:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamicResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPaymentDynamicResult" nillable="true" type="q33:ArrayOfTourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddLocalSite">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q34:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddLocalSiteResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddLocalSiteResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPackage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q35:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPackageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPackageResult" nillable="true" type="q36:ArrayOfLocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalPaymentDynamic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q37:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalPaymentDynamicResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLocalPaymentDynamicResult" nillable="true" type="q38:ArrayOfLocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalSiteCancel">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q39:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalSiteCancelResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLocalSiteCancelResult" nillable="true" type="q40:ArrayOfLocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCancelLocalSite">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q41="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objlocal" nillable="true" type="q41:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCancelLocalSiteResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q42="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetCancelLocalSiteResult" nillable="true" type="q42:ArrayOfLocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPickUpPoint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q43="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objPick" nillable="true" type="q43:PickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPickUpPointResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddPickUpPointResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPickUpPoint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q44="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objPick" nillable="true" type="q44:PickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPickUpPointResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q45="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPickUpPointResult" nillable="true" type="q45:ArrayOfPickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamicVehicle">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q46="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q46:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamicVehicleResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q47="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPaymentDynamicVehicleResult" nillable="true" type="q47:ArrayOfVehicle" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageAmountDetail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q48="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q48:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTourPackageAmountDetailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q49="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetTourPackageAmountDetailResult" nillable="true" type="q49:ArrayOfTaxDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalSightSeenAmountDetail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q50="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q50:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocalSightSeenAmountDetailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q51="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLocalSightSeenAmountDetailResult" nillable="true" type="q51:ArrayOfTaxDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPackageDetail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q52="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objTourPackage" nillable="true" type="q52:TourPackage" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPackageDetailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q53="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPackageDetailResult" nillable="true" type="q53:ArrayOfPackageDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDestination">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q54="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q54:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDestinationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q55="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetDestinationResult" nillable="true" type="q55:ArrayOfDestination" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSPickUpPoint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q56="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objPick" nillable="true" type="q56:PickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSPickUpPointResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q57="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLSSPickUpPointResult" nillable="true" type="q57:ArrayOfPickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddLSSPickUpPoint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q58="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objPick" nillable="true" type="q58:PickUp" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddLSSPickUpPointResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddLSSPickUpPointResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamicVehicle_LSS">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q59="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objLocalSite" nillable="true" type="q59:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDynamicVehicle_LSSResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q60="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetPaymentDynamicVehicle_LSSResult" nillable="true" type="q60:ArrayOfVehicle" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSVehiclePrice">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q61="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objlocal" nillable="true" type="q61:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSVehiclePriceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q62="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLSSVehiclePriceResult" nillable="true" type="q62:ArrayOfPackageDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSPrice">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q63="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="objlocal" nillable="true" type="q63:LocalSite" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLSSPriceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q64="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" minOccurs="0" name="GetLSSPriceResult" nillable="true" type="q64:ArrayOfTaxDetail" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

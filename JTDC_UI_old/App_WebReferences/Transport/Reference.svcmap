@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="69ac5836-f4f6-4a52-8114-021f3b809c38" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TransportManagement.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TransportManagement.xsd" MetadataType="Schema" ID="569fb9c4-7cbd-4e39-8237-2c5c198da9ff" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd2" />
+    <MetadataFile FileName="TransportManagement1.xsd" MetadataType="Schema" ID="7612bcff-7ba0-40d6-b698-3b76a1d81c13" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd1" />
+    <MetadataFile FileName="TransportManagement.disco" MetadataType="Disco" ID="aeeee92d-1eb3-4b1e-90fb-dc4d13002dc6" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TransportManagement.svc?disco" />
+    <MetadataFile FileName="TransportManagement2.xsd" MetadataType="Schema" ID="5f4a2763-9b1f-4ab9-9aeb-32f815e9ee9b" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TransportManagement.svc?xsd=xsd0" />
+    <MetadataFile FileName="TransportManagement.wsdl" MetadataType="Wsdl" ID="0ec18110-94ae-4ae9-b7e9-a33081164b55" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TransportManagement.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

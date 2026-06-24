@@ -1,0 +1,131 @@
+﻿<%@ Page Title="" Language="C#" MasterPageFile="~/DefaultMaster.Master" AutoEventWireup="true"
+    CodeFile="EmplyDirectoryRpt.aspx.cs" Inherits="ManageUser_EmplyDirectoryRpt" %>
+
+<%@ Register Src="~/UserControls/Pagingnation.ascx" TagName="Pagingnation" TagPrefix="uc1" %>
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="HeadContent" runat="Server">
+    <script type="text/javascript">
+        printMe = true;
+        backMe = true;
+        MasterTitle = "Employee Directory";
+    </script>
+    <style type="text/css">
+        .page-numbers
+        {
+            border: 1px solid #d4dfe3;
+            color: #2283c5;
+            display: block;
+            float: left;
+            font-size: 9pt;
+            margin-right: 3px;
+            padding: 4px;
+            text-decoration: none;
+            background-color: #fafafa;
+        }
+        .page-numbers.current
+        {
+            background-color: #2283c5;
+            border: 1px solid #d4dfe3;
+            color: white;
+            font-weight: bold;
+        }
+        .page-numbers.next, .page-numbers.prev
+        {
+            border: 1px solid #d4dfe3;
+            font-size: 10pt;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="mainContent" runat="Server">
+    <div class="searchTable">
+        <div class="form-horizontal">
+            <div class="form-group">
+                <label class="col-sm-1">
+                    Search</label>
+                <div class="col-md-3 col-sm-3">
+                    <span class="colon">:</span>
+                    <asp:TextBox ID="txtEmployee" runat="server" CssClass="form-control" value="Enter Name / Mobile No. / Designation"
+                        onfocus="if (this.value == 'Enter Name / Mobile No. / Designation') {this.value=''}"
+                        onblur="if (this.value == '') {this.value='Enter Name / Mobile No. / Designation'}"></asp:TextBox>
+                    <cc1:FilteredTextBoxExtender ID="FilteredTextBoxExtender7" runat="server" TargetControlID="txtEmployee"
+                        FilterType="Numbers,LowercaseLetters,UppercaseLetters,Custom" Enabled="True"
+                        FilterMode="ValidChars" ValidChars=" -/.">
+                    </cc1:FilteredTextBoxExtender>
+                    <span class="requireed">*</span>
+                </div>
+                <div class="col-sm-2 pdl-10">
+                    <asp:Button ID="btnShow" runat="server" Text="Show" CssClass="btn btn-success btn-sm"
+                        OnClick="btnShow_Click" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="clearfix">
+    </div>
+    <div style="float: right" id="divPagingShow" runat="server">
+        <span class="text-muted">
+            <asp:Literal ID="litStart" runat="server">1</asp:Literal>
+            -
+            <asp:Literal ID="litEnd" runat="server">10</asp:Literal>
+            of
+            <asp:Literal ID="litTotalRecord" runat="server"></asp:Literal>
+            <asp:DropDownList ID="ddlsize" runat="server" AutoPostBack="true" OnSelectedIndexChanged="ddlsize_SelectedIndexChanged">
+                <asp:ListItem Value="10" Selected="True">10</asp:ListItem>
+                <asp:ListItem Value="20">20</asp:ListItem>
+                <asp:ListItem Value="50">50</asp:ListItem>
+                <asp:ListItem Value="100">100</asp:ListItem>
+                <asp:ListItem Value="500">500</asp:ListItem>
+            </asp:DropDownList>
+        </span>
+        <asp:HiddenField ID="hdnTotalCount" runat="server" />
+    </div>
+    <div id="viewTable" class="table-responsive">
+        <asp:GridView ID="grdCatgoryDtls" runat="server" AutoGenerateColumns="False" CellPadding="0"
+            ItemStyle-VerticalAlign="Top" PagerStyle-PageButtonCount="10" class="table table-bordered table-responsive"
+            DataKeyNames="CategoryId" HeaderStyle-CssClass="GVHeader" OnRowDataBound="grdCatgoryDtls_RowDataBound">
+            <Columns>
+                <asp:BoundField HeaderText="SL #" ItemStyle-Width="5%">
+                    <HeaderStyle HorizontalAlign="Center" VerticalAlign="Middle" />
+                    <ItemStyle HorizontalAlign="Left" VerticalAlign="Middle" />
+                </asp:BoundField>
+                <asp:BoundField HeaderText="Name" NullDisplayText="-" DataField="CategoryName">
+                    <HeaderStyle HorizontalAlign="Center" VerticalAlign="Middle" />
+                    <ItemStyle HorizontalAlign="Left" VerticalAlign="Middle" />
+                </asp:BoundField>
+                <asp:BoundField HeaderText="Designation" NullDisplayText="-" DataField="ActualUpldFileName">
+                    <HeaderStyle HorizontalAlign="Center" VerticalAlign="Middle" />
+                    <ItemStyle HorizontalAlign="Left" VerticalAlign="Middle" />
+                </asp:BoundField>
+                <asp:BoundField HeaderText="Mobile No." NullDisplayText="-" DataField="Description">
+                    <HeaderStyle HorizontalAlign="Center" VerticalAlign="Middle" />
+                    <ItemStyle HorizontalAlign="Left" VerticalAlign="Middle" />
+                </asp:BoundField>
+                <asp:BoundField HeaderText="Email Id" NullDisplayText="-" DataField="DetailsIds">
+                    <HeaderStyle HorizontalAlign="Center" VerticalAlign="Middle" />
+                    <ItemStyle HorizontalAlign="Left" VerticalAlign="Middle" />
+                </asp:BoundField>
+                <%-- <asp:TemplateField HeaderText="Photo" ItemStyle-Width="8%" HeaderStyle-CssClass="noprint"
+                    ItemStyle-CssClass="noprint">
+                    <ItemTemplate>
+                        <asp:HyperLink ID="hyprLnkDocs" runat="server" Target="_blank" 
+                            ToolTip="Download"></asp:HyperLink>
+                        <asp:HiddenField ID="hdnDoc" runat="server" Value='<%#Bind("UploadFileName") %>' />
+                    </ItemTemplate>
+                    <HeaderStyle CssClass="noprint"></HeaderStyle>
+                    <ItemStyle CssClass="noprint" Width="8%"></ItemStyle>
+                </asp:TemplateField>--%>
+            </Columns>
+            <EmptyDataTemplate>
+                <div class="norecords-found">
+                    No Records Found.
+                </div>
+            </EmptyDataTemplate>
+            <HeaderStyle Font-Bold="True" />
+            <PagerStyle CssClass="paging" />
+        </asp:GridView>
+    </div>
+    <div style="float: right;" class="noPrint" id="divPaging" runat="server">
+        <uc1:Pagingnation ID="uclPager" runat="server" />
+        <asp:HiddenField ID="hdnCurrentIndex" runat="server" Value="Blank Value" />
+    </div>
+</asp:Content>

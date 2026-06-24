@@ -1,0 +1,705 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="TourManagementBAL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.TourManagement" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ITourManagementBAL_AddTourCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTourCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddTourCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTourCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_DisplayTourCatrgory_InputMessage">
+    <wsdl:part name="parameters" element="tns:DisplayTourCatrgory" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_DisplayTourCatrgory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DisplayTourCatrgoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_ManageTour_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTour" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_ManageTour_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageTourResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourCategory" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_UpdateTourPlace_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTourPlace" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_UpdateTourPlace_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTourPlaceResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPlaceList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPlaceList" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPlaceList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPlaceListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPlace_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPlace" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPlace_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPlaceResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddTourPackage_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTourPackage" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddTourPackage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTourPackageResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackage" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetAccomodation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccomodation" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetAccomodation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccomodationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetItinerary_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetItinerary" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetItinerary_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetItineraryResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetVehicle_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicle" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetVehicle_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVehicleResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetSiteSeeing_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSiteSeeing" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetSiteSeeing_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSiteSeeingResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTax_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTax" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTax_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetDiscount_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDiscount" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetDiscount_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDiscountResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageCancel_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageCancel" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageCancel_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageCancelResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageCancelApprovePaid_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageCancelApprovePaid" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageCancelApprovePaid_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageCancelApprovePaidResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamic" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamicResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddLocalSite_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddLocalSite" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddLocalSite_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddLocalSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPackage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPackage" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPackage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPackageResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalPaymentDynamic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalPaymentDynamic" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalPaymentDynamic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalPaymentDynamicResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalSiteCancel_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalSiteCancel" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalSiteCancel_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalSiteCancelResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetCancelLocalSite_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCancelLocalSite" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetCancelLocalSite_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCancelLocalSiteResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddPickUpPoint_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddPickUpPoint" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddPickUpPoint_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddPickUpPointResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPickUpPoint_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPickUpPoint" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPickUpPoint_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPickUpPointResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamicVehicle_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamicVehicle" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamicVehicle_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamicVehicleResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageAmountDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageAmountDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetTourPackageAmountDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTourPackageAmountDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalSightSeenAmountDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalSightSeenAmountDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLocalSightSeenAmountDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLocalSightSeenAmountDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPackageDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPackageDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPackageDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPackageDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetDestination_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDestination" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetDestination_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDestinationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSPickUpPoint_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSPickUpPoint" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSPickUpPoint_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSPickUpPointResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddLSSPickUpPoint_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddLSSPickUpPoint" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_AddLSSPickUpPoint_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddLSSPickUpPointResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamicVehicle_LSS_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamicVehicle_LSS" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetPaymentDynamicVehicle_LSS_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPaymentDynamicVehicle_LSSResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSVehiclePrice_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSVehiclePrice" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSVehiclePrice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSVehiclePriceResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSPrice_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSPrice" />
+  </wsdl:message>
+  <wsdl:message name="ITourManagementBAL_GetLSSPrice_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLSSPriceResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ITourManagementBAL">
+    <wsdl:operation name="AddTourCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/AddTourCategory" message="tns:ITourManagementBAL_AddTourCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/AddTourCategoryResponse" message="tns:ITourManagementBAL_AddTourCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DisplayTourCatrgory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/DisplayTourCatrgory" message="tns:ITourManagementBAL_DisplayTourCatrgory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/DisplayTourCatrgoryResponse" message="tns:ITourManagementBAL_DisplayTourCatrgory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageTour">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/ManageTour" message="tns:ITourManagementBAL_ManageTour_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/ManageTourResponse" message="tns:ITourManagementBAL_ManageTour_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourCategory" message="tns:ITourManagementBAL_GetTourCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourCategoryResponse" message="tns:ITourManagementBAL_GetTourCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTourPlace">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/UpdateTourPlace" message="tns:ITourManagementBAL_UpdateTourPlace_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/UpdateTourPlaceResponse" message="tns:ITourManagementBAL_UpdateTourPlace_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPlaceList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPlaceList" message="tns:ITourManagementBAL_GetTourPlaceList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPlaceListResponse" message="tns:ITourManagementBAL_GetTourPlaceList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPlace">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPlace" message="tns:ITourManagementBAL_GetTourPlace_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPlaceResponse" message="tns:ITourManagementBAL_GetTourPlace_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTourPackage">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/AddTourPackage" message="tns:ITourManagementBAL_AddTourPackage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/AddTourPackageResponse" message="tns:ITourManagementBAL_AddTourPackage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackage">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackage" message="tns:ITourManagementBAL_GetTourPackage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageResponse" message="tns:ITourManagementBAL_GetTourPackage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAccomodation">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetAccomodation" message="tns:ITourManagementBAL_GetAccomodation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetAccomodationResponse" message="tns:ITourManagementBAL_GetAccomodation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetItinerary">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetItinerary" message="tns:ITourManagementBAL_GetItinerary_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetItineraryResponse" message="tns:ITourManagementBAL_GetItinerary_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicle">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetVehicle" message="tns:ITourManagementBAL_GetVehicle_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetVehicleResponse" message="tns:ITourManagementBAL_GetVehicle_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteSeeing">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetSiteSeeing" message="tns:ITourManagementBAL_GetSiteSeeing_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetSiteSeeingResponse" message="tns:ITourManagementBAL_GetSiteSeeing_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageDetail" message="tns:ITourManagementBAL_GetTourPackageDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageDetailResponse" message="tns:ITourManagementBAL_GetTourPackageDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTax">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTax" message="tns:ITourManagementBAL_GetTax_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTaxResponse" message="tns:ITourManagementBAL_GetTax_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDiscount">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetDiscount" message="tns:ITourManagementBAL_GetDiscount_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetDiscountResponse" message="tns:ITourManagementBAL_GetDiscount_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageCancel">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageCancel" message="tns:ITourManagementBAL_GetTourPackageCancel_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageCancelResponse" message="tns:ITourManagementBAL_GetTourPackageCancel_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageCancelApprovePaid">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageCancelApprovePaid" message="tns:ITourManagementBAL_GetTourPackageCancelApprovePaid_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageCancelApprovePaidResponse" message="tns:ITourManagementBAL_GetTourPackageCancelApprovePaid_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamic">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamic" message="tns:ITourManagementBAL_GetPaymentDynamic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicResponse" message="tns:ITourManagementBAL_GetPaymentDynamic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddLocalSite">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/AddLocalSite" message="tns:ITourManagementBAL_AddLocalSite_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/AddLocalSiteResponse" message="tns:ITourManagementBAL_AddLocalSite_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPackage">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPackage" message="tns:ITourManagementBAL_GetPackage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPackageResponse" message="tns:ITourManagementBAL_GetPackage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalPaymentDynamic">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalPaymentDynamic" message="tns:ITourManagementBAL_GetLocalPaymentDynamic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalPaymentDynamicResponse" message="tns:ITourManagementBAL_GetLocalPaymentDynamic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalSiteCancel">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalSiteCancel" message="tns:ITourManagementBAL_GetLocalSiteCancel_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalSiteCancelResponse" message="tns:ITourManagementBAL_GetLocalSiteCancel_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCancelLocalSite">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetCancelLocalSite" message="tns:ITourManagementBAL_GetCancelLocalSite_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetCancelLocalSiteResponse" message="tns:ITourManagementBAL_GetCancelLocalSite_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddPickUpPoint">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/AddPickUpPoint" message="tns:ITourManagementBAL_AddPickUpPoint_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/AddPickUpPointResponse" message="tns:ITourManagementBAL_AddPickUpPoint_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPickUpPoint">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPickUpPoint" message="tns:ITourManagementBAL_GetPickUpPoint_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPickUpPointResponse" message="tns:ITourManagementBAL_GetPickUpPoint_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamicVehicle">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicle" message="tns:ITourManagementBAL_GetPaymentDynamicVehicle_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicleResponse" message="tns:ITourManagementBAL_GetPaymentDynamicVehicle_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageAmountDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageAmountDetail" message="tns:ITourManagementBAL_GetTourPackageAmountDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetTourPackageAmountDetailResponse" message="tns:ITourManagementBAL_GetTourPackageAmountDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalSightSeenAmountDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalSightSeenAmountDetail" message="tns:ITourManagementBAL_GetLocalSightSeenAmountDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLocalSightSeenAmountDetailResponse" message="tns:ITourManagementBAL_GetLocalSightSeenAmountDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPackageDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPackageDetail" message="tns:ITourManagementBAL_GetPackageDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPackageDetailResponse" message="tns:ITourManagementBAL_GetPackageDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDestination">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetDestination" message="tns:ITourManagementBAL_GetDestination_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetDestinationResponse" message="tns:ITourManagementBAL_GetDestination_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSPickUpPoint">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSPickUpPoint" message="tns:ITourManagementBAL_GetLSSPickUpPoint_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSPickUpPointResponse" message="tns:ITourManagementBAL_GetLSSPickUpPoint_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddLSSPickUpPoint">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/AddLSSPickUpPoint" message="tns:ITourManagementBAL_AddLSSPickUpPoint_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/AddLSSPickUpPointResponse" message="tns:ITourManagementBAL_AddLSSPickUpPoint_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamicVehicle_LSS">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicle_LSS" message="tns:ITourManagementBAL_GetPaymentDynamicVehicle_LSS_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicle_LSSResponse" message="tns:ITourManagementBAL_GetPaymentDynamicVehicle_LSS_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSVehiclePrice">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSVehiclePrice" message="tns:ITourManagementBAL_GetLSSVehiclePrice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSVehiclePriceResponse" message="tns:ITourManagementBAL_GetLSSVehiclePrice_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSPrice">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSPrice" message="tns:ITourManagementBAL_GetLSSPrice_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITourManagementBAL/GetLSSPriceResponse" message="tns:ITourManagementBAL_GetLSSPrice_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ITourManagementBAL" type="tns:ITourManagementBAL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AddTourCategory">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/AddTourCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DisplayTourCatrgory">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/DisplayTourCatrgory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageTour">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/ManageTour" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourCategory">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTourPlace">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/UpdateTourPlace" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPlaceList">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPlaceList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPlace">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPlace" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTourPackage">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/AddTourPackage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackage">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPackage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAccomodation">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetAccomodation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetItinerary">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetItinerary" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVehicle">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetVehicle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSiteSeeing">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetSiteSeeing" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageDetail">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPackageDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTax">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTax" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDiscount">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetDiscount" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageCancel">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPackageCancel" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageCancelApprovePaid">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPackageCancelApprovePaid" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamic">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPaymentDynamic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddLocalSite">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/AddLocalSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPackage">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPackage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalPaymentDynamic">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLocalPaymentDynamic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalSiteCancel">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLocalSiteCancel" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCancelLocalSite">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetCancelLocalSite" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddPickUpPoint">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/AddPickUpPoint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPickUpPoint">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPickUpPoint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamicVehicle">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTourPackageAmountDetail">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetTourPackageAmountDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLocalSightSeenAmountDetail">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLocalSightSeenAmountDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPackageDetail">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPackageDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDestination">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetDestination" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSPickUpPoint">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLSSPickUpPoint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddLSSPickUpPoint">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/AddLSSPickUpPoint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPaymentDynamicVehicle_LSS">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetPaymentDynamicVehicle_LSS" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSVehiclePrice">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLSSVehiclePrice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLSSPrice">
+      <soap:operation soapAction="http://tempuri.org/ITourManagementBAL/GetLSSPrice" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TourManagementBAL">
+    <wsdl:port name="BasicHttpBinding_ITourManagementBAL" binding="tns:BasicHttpBinding_ITourManagementBAL">
+      <soap:address location="http://localhost/JTDC_Service/TourManagement.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

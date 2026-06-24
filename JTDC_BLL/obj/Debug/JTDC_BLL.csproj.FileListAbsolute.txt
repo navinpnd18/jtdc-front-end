@@ -1,0 +1,37 @@
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\Properties\AssemblyInfo.cs
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_BLL.dll.config
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_BLL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_BLL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_DAL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_DAL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Debug\JTDC_Entity.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Debug\JTDC_BLL.csprojResolveAssemblyReference.cache
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Debug\JTDC_BLL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Debug\JTDC_BLL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\Properties\AssemblyInfo.cs
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.dll.config
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_DAL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_Entity.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_DAL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_Entity.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.AssemblyReference.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.CoreCompileInputs.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.CopyComplete
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.pdb
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\Properties\AssemblyInfo.cs
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.dll.config
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_BLL.pdb
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_DAL.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_DAL.pdb
+E:\JTDC FRONT END\JTDC_BLL\bin\Debug\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.CoreCompileInputs.cache
+E:\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.CopyComplete
+E:\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.dll
+E:\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.pdb
+E:\JTDC FRONT END\JTDC_BLL\obj\Debug\JTDC_BLL.csproj.AssemblyReference.cache

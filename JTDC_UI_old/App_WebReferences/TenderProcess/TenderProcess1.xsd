@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="Tender">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AttachMntCatG" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AttachMntCatId" type="xs:int" />
+          <xs:element minOccurs="0" name="AttachMntNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AuthenticationStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="AuthorizedDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AwrdStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="BOQCreation" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BOQStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="BOQTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BidClar" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BidClarTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BidId" type="xs:int" />
+          <xs:element minOccurs="0" name="BidType" type="xs:int" />
+          <xs:element minOccurs="0" name="COT" type="xs:int" />
+          <xs:element minOccurs="0" name="COTDesc" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CancelTender" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConfirmStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="CostBidOpen" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CostBidOpenTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CostofBOQ" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DocCategory" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DocCategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="DocumentName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EMD" type="xs:decimal" />
+          <xs:element minOccurs="0" name="EMDStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EstimatedCost" type="xs:decimal" />
+          <xs:element minOccurs="0" name="FileId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FileType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FilesName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FinishStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="GenBidOpen" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GenBidOpenTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GenDocReq" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GenUploadDocReq" type="xs:int" />
+          <xs:element minOccurs="0" name="GroupId" type="xs:int" />
+          <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MulSubmission" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MultipleSubmission" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofStage" type="xs:int" />
+          <xs:element minOccurs="0" name="OpenStage" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhoneNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Procurement" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ProcurementId" type="xs:int" />
+          <xs:element minOccurs="0" name="RefNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Region" type="xs:int" />
+          <xs:element minOccurs="0" name="RegionName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RequestId" type="xs:int" />
+          <xs:element minOccurs="0" name="RequestTimeFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RequestTimeTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SeqNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ServiceCharge" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Status" type="xs:int" />
+          <xs:element minOccurs="0" name="TechBidOpen" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TechBidOpenTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderCalledFor" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderClosingFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderClosingTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderCreationDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderCreationTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderId" type="xs:int" />
+          <xs:element minOccurs="0" name="TenderList" nillable="true" type="tns:ArrayOfTender" />
+          <xs:element minOccurs="0" name="TenderNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderRequestTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderRequstFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TenderType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TotCount" type="xs:int" />
+          <xs:element minOccurs="0" name="UploadDocId" type="xs:int" />
+          <xs:element minOccurs="0" name="UploadDocIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UploadFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WithdrawStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="WorkDec" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="commitdesc" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="commitmembers" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="commitsetid" type="xs:int" />
+          <xs:element minOccurs="0" name="commitsetids" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="committype" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intBOQDocuId" type="xs:int" />
+          <xs:element minOccurs="0" name="intGenDocuId" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoOfStages" type="xs:int" />
+          <xs:element minOccurs="0" name="received" type="xs:int" />
+          <xs:element minOccurs="0" name="rejected" type="xs:int" />
+          <xs:element minOccurs="0" name="requested" type="xs:int" />
+          <xs:element minOccurs="0" name="submitted" type="xs:int" />
+          <xs:element minOccurs="0" name="vchGenTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchGenUploadFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUploadFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="withdraw" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Tender" nillable="true" type="tns:Tender" />
+  <xs:complexType name="CommonProp">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="bitStatus" type="xs:int" />
+      <xs:element minOccurs="0" name="dtmUpdatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="maxId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CommonProp" nillable="true" type="tns:CommonProp" />
+  <xs:complexType name="ArrayOfTender">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Tender" nillable="true" type="tns:Tender" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTender" nillable="true" type="tns:ArrayOfTender" />
+  <xs:complexType name="CurTender">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:Tender">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BOQAuth" type="xs:int" />
+          <xs:element minOccurs="0" name="BidderId" type="xs:int" />
+          <xs:element minOccurs="0" name="Disqualify" type="xs:int" />
+          <xs:element minOccurs="0" name="EMDAuth" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofVenderReceived" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofVenderRejected" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofVenderRequested" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofVenderSubmitted" type="xs:int" />
+          <xs:element minOccurs="0" name="NoofVenderWithdraw" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="CurTender" nillable="true" type="tns:CurTender" />
+  <xs:complexType name="Bidders">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:Tender">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Answer" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AwardedRemarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AwardedeBidderIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BidCategory" type="xs:int" />
+          <xs:element minOccurs="0" name="BidderId" type="xs:int" />
+          <xs:element minOccurs="0" name="BidderName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherAuthCAIssuer" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherCertSlno" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherClass" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherExpiry" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherOwner" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CepherUserName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CertAuthCAIssuer" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CertClass" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CertExpiry" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CertOwner" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CertUserName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Currency" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Designation" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="National" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Nationality" type="xs:int" />
+          <xs:element minOccurs="0" name="OrgName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OrgType" type="xs:int" />
+          <xs:element minOccurs="0" name="Password" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="QuestionId" type="xs:int" />
+          <xs:element minOccurs="0" name="RejectedBidderIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RejectedRemarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SignCertSlno" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Status" type="xs:int" />
+          <xs:element minOccurs="0" name="TendId" type="xs:int" />
+          <xs:element minOccurs="0" name="UserId" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Bidders" nillable="true" type="tns:Bidders" />
+  <xs:complexType name="ArrayOfBidders">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Bidders" nillable="true" type="tns:Bidders" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBidders" nillable="true" type="tns:ArrayOfBidders" />
+  <xs:complexType name="MandatoryDoc">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="DocId" type="xs:int" />
+          <xs:element minOccurs="0" name="DocName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MandatoryDocId" type="xs:int" />
+          <xs:element minOccurs="0" name="TenId" type="xs:int" />
+          <xs:element minOccurs="0" name="Title" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="MandatoryDoc" nillable="true" type="tns:MandatoryDoc" />
+  <xs:complexType name="ArrayOfMandatoryDoc">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MandatoryDoc" nillable="true" type="tns:MandatoryDoc" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMandatoryDoc" nillable="true" type="tns:ArrayOfMandatoryDoc" />
+</xs:schema>

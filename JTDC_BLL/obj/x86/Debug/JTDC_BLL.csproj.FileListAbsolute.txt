@@ -1,0 +1,10 @@
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_BLL.dll.config
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_BLL.dll
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_BLL.pdb
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_DAL.dll
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_Entity.dll
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_DAL.pdb
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\bin\x86\Debug\JTDC_Entity.pdb
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\obj\x86\Debug\JTDC_BLL.csprojResolveAssemblyReference.cache
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\obj\x86\Debug\JTDC_BLL.dll
+E:\Siddhartha\backup 16 09\Dot Net 16 08 2019 Local\JTDC_BLL\obj\x86\Debug\JTDC_BLL.pdb

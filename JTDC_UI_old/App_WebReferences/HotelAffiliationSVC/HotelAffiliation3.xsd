@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" />
+  <xs:element name="GetHotelAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q1:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetHotelAffiliationResult" nillable="true" type="q2:ArrayOfHotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelAffiliationRoom">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q3:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelAffiliationRoomResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetHotelAffiliationRoomResult" nillable="true" type="q4:ArrayOfRoomType_Tariff" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageHotelAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q5:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageHotelAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageHotelAffiliationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetState">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q6:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetStateResult" nillable="true" type="q7:ArrayOfstate" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDistrict">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q8:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDistrictResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetDistrictResult" nillable="true" type="q9:ArrayOfDistrict" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q10:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetLocationResult" nillable="true" type="q11:ArrayOfLocation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRoomType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q12:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRoomTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetRoomTypeResult" nillable="true" type="q13:ArrayOfRoomType_Tariff" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBank">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q14:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetBankResult" nillable="true" type="q15:ArrayOfBank" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTransportAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q16:TransportAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTransportAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetTransportAffiliationResult" nillable="true" type="q17:ArrayOfTransportAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTransportAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q18:TransportAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTransportAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageTransportAffiliationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q19:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetAgentAffiliationResult" nillable="true" type="q20:ArrayOfAgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentAffiliation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q21:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentAffiliationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageAgentAffiliationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentBlockUnblock">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAgent" nillable="true" type="q22:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentBlockUnblockResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageAgentBlockUnblockResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAffiliationConfiguration">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q23:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAffiliationConfigurationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageAffiliationConfigurationResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAffiliationConfiguration">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q24:HotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAffiliationConfigurationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetAffiliationConfigurationResult" nillable="true" type="q25:ArrayOfHotelAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgencyRegistration">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAgent" nillable="true" type="q26:AgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgencyRegistrationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetAgencyRegistrationResult" nillable="true" type="q27:ArrayOfAgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgencyRegd">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAgency" nillable="true" type="q28:AgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgencyRegdResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageAgencyRegdResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTouristStatistic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAgncy" nillable="true" type="q29:AgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageTouristStatisticResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageTouristStatisticResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTouristStatistic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAgent" nillable="true" type="q30:AgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTouristStatisticResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetTouristStatisticResult" nillable="true" type="q31:ArrayOfAgencyRegistration" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliationPaymentDtl">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q32:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliationPaymentDtlResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetAgentAffiliationPaymentDtlResult" nillable="true" type="q33:ArrayOfAgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageDeemedApproval">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q34:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageDeemedApprovalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageDeemedApprovalResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliationForProfileEditPermit">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q35:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgentAffiliationForProfileEditPermitResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="GetAgentAffiliationForProfileEditPermitResult" nillable="true" type="q36:ArrayOfAgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentAffiliationProfile">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" minOccurs="0" name="objAffl" nillable="true" type="q37:AgentAffiliationE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageAgentAffiliationProfileResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageAgentAffiliationProfileResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

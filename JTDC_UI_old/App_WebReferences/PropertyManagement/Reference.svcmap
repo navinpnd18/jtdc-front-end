@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="d73fc6cf-69c3-4666-98d0-76797f4fba30" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/PropertyManagement.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="PropertyManagement.disco" MetadataType="Disco" ID="f49930ad-1e53-46d3-8426-5d63eddadea3" SourceId="1" SourceUrl="http://localhost/JTDC_Service/PropertyManagement.svc?disco" />
+    <MetadataFile FileName="PropertyManageBL.wsdl" MetadataType="Wsdl" ID="d4ebd154-07cd-49b3-ac39-d7ceafd0dbb8" SourceId="1" SourceUrl="http://localhost/JTDC_Service/PropertyManagement.svc?wsdl" />
+    <MetadataFile FileName="PropertyManagement.xsd" MetadataType="Schema" ID="69c72d2f-595b-423e-891b-a927b82da9dc" SourceId="1" SourceUrl="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd0" />
+    <MetadataFile FileName="PropertyManagement2.xsd" MetadataType="Schema" ID="9bb2ff73-7c87-4a1c-8521-84baf44c474c" SourceId="1" SourceUrl="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd1" />
+    <MetadataFile FileName="PropertyManagement3.xsd" MetadataType="Schema" ID="ee96ccf8-a892-4d33-ad64-fade6d95cbad" SourceId="1" SourceUrl="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

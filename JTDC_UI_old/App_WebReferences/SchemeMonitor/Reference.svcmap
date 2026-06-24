@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="2b01aec7-86a3-41e8-a9a9-2f30bb1e9363" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/SchemeMonitor.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="SchemeMonitor.disco" MetadataType="Disco" ID="1be51c37-f45d-41d8-8024-492fca69507f" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?disco" />
+    <MetadataFile FileName="SchemeMonitor.xsd" MetadataType="Schema" ID="6a4317ce-26a5-4592-97c8-02050d1bead3" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd3" />
+    <MetadataFile FileName="SchemeMonitorBLL.wsdl" MetadataType="Wsdl" ID="858f07a8-9296-46de-9aee-768cda8e1f8d" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?wsdl" />
+    <MetadataFile FileName="SchemeMonitor1.xsd" MetadataType="Schema" ID="8032fe4b-ac4a-4a78-9409-f1a0ef0f441f" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd1" />
+    <MetadataFile FileName="SchemeMonitor2.xsd" MetadataType="Schema" ID="34a243de-eed1-4a04-9e8e-a366b4877f05" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd2" />
+    <MetadataFile FileName="SchemeMonitor3.xsd" MetadataType="Schema" ID="1f334ab6-c312-4cb5-b6b9-1aa1c7152282" SourceId="1" SourceUrl="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

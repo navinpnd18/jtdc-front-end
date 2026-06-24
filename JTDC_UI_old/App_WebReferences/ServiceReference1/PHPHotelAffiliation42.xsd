@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Affiliation" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/PHPHotelAffiliation.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:complexType name="HotelAffiliationE">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q1:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AddValue" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CAFNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CheckedInTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CheckedOutTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CreatedOnn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DistrictID" type="xs:int" />
+          <xs:element minOccurs="0" name="DistrictNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DocumentXML" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmailID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FAXNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FAXSTDCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FacilityDetailID" type="xs:int" />
+          <xs:element minOccurs="0" name="FacilityXML" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LabourLicenseNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LabourLicenseNoFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LandLineNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LandlineSTDCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+          <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PANNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PANNoFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PIN" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Photo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhotoXML" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+          <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RegistrationNoFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RoomTariffXML" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ServiceTAXNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ServiceTAXNoFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="StateID" type="xs:int" />
+          <xs:element minOccurs="0" name="StateNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Status" type="xs:int" />
+          <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="User" type="xs:int" />
+          <xs:element minOccurs="0" name="amount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="bitstatus" type="xs:boolean" />
+          <xs:element minOccurs="0" name="dcmExtraPersonRate" type="xs:decimal" />
+          <xs:element minOccurs="0" name="dcmPricePerDay" type="xs:decimal" />
+          <xs:element minOccurs="0" name="dtBlockedEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtUnBlockedEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmPaymentdt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmapproveddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractendeddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractstarteddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="facility" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intAfflSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intApprovalSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intBankId" type="xs:int" />
+          <xs:element minOccurs="0" name="intBlockSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intCheckInTime" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intCheckInType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intCountryId" type="xs:int" />
+          <xs:element minOccurs="0" name="intDefault" type="xs:int" />
+          <xs:element minOccurs="0" name="intDocumentType" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="intExtraBed" type="xs:int" />
+          <xs:element minOccurs="0" name="intExtraPerson" type="xs:int" />
+          <xs:element minOccurs="0" name="intFacilityID" type="xs:int" />
+          <xs:element minOccurs="0" name="intHotelRoomID" type="xs:int" />
+          <xs:element minOccurs="0" name="intID" type="xs:int" />
+          <xs:element minOccurs="0" name="intIsRegistered" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoofApproval" type="xs:int" />
+          <xs:element minOccurs="0" name="intPaymentSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intPhotoTypeID" type="xs:int" />
+          <xs:element minOccurs="0" name="intPropertyTypeID" type="xs:int" />
+          <xs:element minOccurs="0" name="intTariffConfigID" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontobetakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intaffilid" type="xs:int" />
+          <xs:element minOccurs="0" name="intdesigid" type="xs:int" />
+          <xs:element minOccurs="0" name="intlevelid" type="xs:int" />
+          <xs:element minOccurs="0" name="intlocationid" type="xs:int" />
+          <xs:element minOccurs="0" name="listDocumnt" nillable="true" type="tns:ArrayOfDocument" />
+          <xs:element minOccurs="0" name="listFacility" nillable="true" type="tns:ArrayOfFacility" />
+          <xs:element minOccurs="0" name="listPhoto" nillable="true" type="tns:ArrayOfPhoto" />
+          <xs:element minOccurs="0" name="listRoomType_Tariff" nillable="true" type="tns:ArrayOfRoomType_Tariff" />
+          <xs:element minOccurs="0" name="vchAcccountNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAccountHolderName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchApprovests" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBlockRemrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBranchName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCity" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDescription" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDocumentType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEPFNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchESICNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFacilityTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchIFSCCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLatitude" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLongitude" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLuxuryTaxNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchNoOfPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchNoOfRoomsAvailable" type="xs:int" />
+          <xs:element minOccurs="0" name="vchOther" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPaymentSts" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPropertyInfoDetails" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPropertyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRemark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRoomType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRoomTypeDesc" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchSnippet" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUnblockRmrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontakenby" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontobetakenby" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchapplicationno" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchfacilitydescription" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="HotelAffiliationE" nillable="true" type="tns:HotelAffiliationE" />
+  <xs:complexType name="ArrayOfDocument">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Document" nillable="true" type="tns:Document" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDocument" nillable="true" type="tns:ArrayOfDocument" />
+  <xs:complexType name="Document">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intDocumentType" type="xs:int" />
+      <xs:element minOccurs="0" name="intPhotoTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="intUploadSts" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDocNm" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDocuDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDocumentNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDocumentType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Document" nillable="true" type="tns:Document" />
+  <xs:complexType name="ArrayOfFacility">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Facility" nillable="true" type="tns:Facility" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfFacility" nillable="true" type="tns:ArrayOfFacility" />
+  <xs:complexType name="Facility">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FacilityDetailID" type="xs:int" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="intFacilityID" type="xs:int" />
+      <xs:element minOccurs="0" name="vchFacilityTitle" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Facility" nillable="true" type="tns:Facility" />
+  <xs:complexType name="ArrayOfPhoto">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Photo" nillable="true" type="tns:Photo" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPhoto" nillable="true" type="tns:ArrayOfPhoto" />
+  <xs:complexType name="Photo">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intPhotoTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="intUploadSts" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Photo" nillable="true" type="tns:Photo" />
+  <xs:complexType name="ArrayOfRoomType_Tariff">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="RoomType_Tariff" nillable="true" type="tns:RoomType_Tariff" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfRoomType_Tariff" nillable="true" type="tns:ArrayOfRoomType_Tariff" />
+  <xs:complexType name="RoomType_Tariff">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AddValue" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="dcmExtraPersonRate" type="xs:decimal" />
+      <xs:element minOccurs="0" name="dcmPricePerDay" type="xs:decimal" />
+      <xs:element minOccurs="0" name="intExtraBed" type="xs:int" />
+      <xs:element minOccurs="0" name="intExtraPerson" type="xs:int" />
+      <xs:element minOccurs="0" name="intHotelRoomID" type="xs:int" />
+      <xs:element minOccurs="0" name="intID" type="xs:int" />
+      <xs:element minOccurs="0" name="intTariffConfigID" type="xs:int" />
+      <xs:element minOccurs="0" name="vchNoOfPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchNoOfRoomsAvailable" type="xs:int" />
+      <xs:element minOccurs="0" name="vchRoomType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchRoomTypeDesc" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="RoomType_Tariff" nillable="true" type="tns:RoomType_Tariff" />
+  <xs:complexType name="ArrayOfstate">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="state" nillable="true" type="tns:state" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfstate" nillable="true" type="tns:ArrayOfstate" />
+  <xs:complexType name="state">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="StateCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StateID" type="xs:int" />
+      <xs:element minOccurs="0" name="StateNm" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="state" nillable="true" type="tns:state" />
+  <xs:complexType name="ArrayOfDistrict">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="District" nillable="true" type="tns:District" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDistrict" nillable="true" type="tns:ArrayOfDistrict" />
+  <xs:complexType name="District">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DistrictID" type="xs:int" />
+      <xs:element minOccurs="0" name="DistrictNm" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="District" nillable="true" type="tns:District" />
+  <xs:complexType name="ArrayOfLocation">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Location" nillable="true" type="tns:Location" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLocation" nillable="true" type="tns:ArrayOfLocation" />
+  <xs:complexType name="Location">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Location" nillable="true" type="tns:Location" />
+  <xs:complexType name="ArrayOfBank">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Bank" nillable="true" type="tns:Bank" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBank" nillable="true" type="tns:ArrayOfBank" />
+  <xs:complexType name="Bank">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intBankId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Bank" nillable="true" type="tns:Bank" />
+  <xs:complexType name="ArrayOfHotelAffiliationE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="HotelAffiliationE" nillable="true" type="tns:HotelAffiliationE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfHotelAffiliationE" nillable="true" type="tns:ArrayOfHotelAffiliationE" />
+  <xs:complexType name="TransportAffiliationE">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q2:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Approvests" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CityNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CreatedOnn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PaymentSts" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+          <xs:element minOccurs="0" name="StateID" type="xs:int" />
+          <xs:element minOccurs="0" name="StateNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="amount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="bitstatus" type="xs:boolean" />
+          <xs:element minOccurs="0" name="dtmPaymentdt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmapproveddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractendeddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractstarteddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intAfflSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intApprovalSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intBankId" type="xs:int" />
+          <xs:element minOccurs="0" name="intBlockSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intCategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="intCity" type="xs:int" />
+          <xs:element minOccurs="0" name="intCountryId" type="xs:int" />
+          <xs:element minOccurs="0" name="intDocumentType" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="intFuleType" type="xs:int" />
+          <xs:element minOccurs="0" name="intIfCertified" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoofApproval" type="xs:int" />
+          <xs:element minOccurs="0" name="intOperationStatus" type="xs:int" />
+          <xs:element minOccurs="0" name="intPaymentSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intPin" type="xs:int" />
+          <xs:element minOccurs="0" name="intSubCategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="intTransporterType" type="xs:int" />
+          <xs:element minOccurs="0" name="intVehicleDtlId" type="xs:int" />
+          <xs:element minOccurs="0" name="intVehicleType" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontobetakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intaffilId" type="xs:int" />
+          <xs:element minOccurs="0" name="intdesigid" type="xs:int" />
+          <xs:element minOccurs="0" name="intlevelid" type="xs:int" />
+          <xs:element minOccurs="0" name="listDocumnt" nillable="true" type="tns:ArrayOfDocument" />
+          <xs:element minOccurs="0" name="listVehicel" nillable="true" type="tns:ArrayOfVehicle" />
+          <xs:element minOccurs="0" name="vchAccountNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAdditionalDocNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAdditionalDocNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAggrementNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchApplicationNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchApprovests" type="xs:int" />
+          <xs:element minOccurs="0" name="vchBlockRemrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBranchNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCAFNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCategory" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCity" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContactPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContractFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContractTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDescp" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDocNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDocuDescription" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDocumentNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDocumentType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFax" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFuleType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchIFSC" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLabourDocNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLabourDocNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchMob" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchModel" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchNoOfSeats" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPIN" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPanCardDocNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPanCardDocNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPaymentSts" type="xs:int" />
+          <xs:element minOccurs="0" name="vchPhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPropertyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegdNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRemark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchSTDF" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchSTDPho" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchServiceTaxDocNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchServiceTaxDocNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchSubCategory" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTransporterName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUnblockRmrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVehicleNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVehicleType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontakenby" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontobetakenby" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="TransportAffiliationE" nillable="true" type="tns:TransportAffiliationE" />
+  <xs:complexType name="ArrayOfVehicle">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Vehicle" nillable="true" type="tns:Vehicle" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfVehicle" nillable="true" type="tns:ArrayOfVehicle" />
+  <xs:complexType name="Vehicle">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intCategoryId" type="xs:int" />
+      <xs:element minOccurs="0" name="intFuleType" type="xs:int" />
+      <xs:element minOccurs="0" name="intSubCategoryId" type="xs:int" />
+      <xs:element minOccurs="0" name="intUploadSts" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intVehicleType" type="xs:int" />
+      <xs:element minOccurs="0" name="vchCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchDescp" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchModel" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchNoOfSeats" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchPhoto" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchSubCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchVehicleNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Vehicle" nillable="true" type="tns:Vehicle" />
+  <xs:complexType name="ArrayOfCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Category" nillable="true" type="tns:Category" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCategory" nillable="true" type="tns:ArrayOfCategory" />
+  <xs:complexType name="Category">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intCategoryId" type="xs:int" />
+      <xs:element minOccurs="0" name="vchCategory" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Category" nillable="true" type="tns:Category" />
+  <xs:complexType name="ArrayOfSubCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SubCategory" nillable="true" type="tns:SubCategory" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSubCategory" nillable="true" type="tns:ArrayOfSubCategory" />
+  <xs:complexType name="SubCategory">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="intSubCategoryId" type="xs:int" />
+      <xs:element minOccurs="0" name="vchSubCategory" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SubCategory" nillable="true" type="tns:SubCategory" />
+  <xs:complexType name="ArrayOfCity">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="City" nillable="true" type="tns:City" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCity" nillable="true" type="tns:ArrayOfCity" />
+  <xs:complexType name="City">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CityNm" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intCity" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="City" nillable="true" type="tns:City" />
+  <xs:complexType name="ArrayOfTransportAffiliationE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransportAffiliationE" nillable="true" type="tns:TransportAffiliationE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransportAffiliationE" nillable="true" type="tns:ArrayOfTransportAffiliationE" />
+  <xs:complexType name="AgentAffiliationE">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q3:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Approvests" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CreatedOnn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LocationNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PaymentSts" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+          <xs:element minOccurs="0" name="StateID" type="xs:int" />
+          <xs:element minOccurs="0" name="StateNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="User" type="xs:int" />
+          <xs:element minOccurs="0" name="amount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="bitUnderDeptTourism" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitstatus" type="xs:boolean" />
+          <xs:element minOccurs="0" name="dtmPaymentdt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmapproveddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractendeddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmcontractstarteddt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intAfflSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intAgentID" type="xs:int" />
+          <xs:element minOccurs="0" name="intAgentTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="intBankID" type="xs:int" />
+          <xs:element minOccurs="0" name="intBlockSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intCancelSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intCityID" type="xs:int" />
+          <xs:element minOccurs="0" name="intCountryId" type="xs:int" />
+          <xs:element minOccurs="0" name="intDistrictID" type="xs:int" />
+          <xs:element minOccurs="0" name="intEditPermission" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="intGenerateCertiSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intGstinStateId" type="xs:int" />
+          <xs:element minOccurs="0" name="intLocationID" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoofApproval" type="xs:int" />
+          <xs:element minOccurs="0" name="intRegUnderDeptTourismStateId" type="xs:int" />
+          <xs:element minOccurs="0" name="intSignedCertiSts" type="xs:int" />
+          <xs:element minOccurs="0" name="intVerifySts" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intactiontobetakenby" type="xs:int" />
+          <xs:element minOccurs="0" name="intaffilId" type="xs:int" />
+          <xs:element minOccurs="0" name="intdesigid" type="xs:int" />
+          <xs:element minOccurs="0" name="intlevelid" type="xs:int" />
+          <xs:element minOccurs="0" name="numAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="vchAadharNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAccountNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAgentName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchApprovests" type="xs:int" />
+          <xs:element minOccurs="0" name="vchBankReferenceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBlockEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBlockRemarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBlockRemrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBranchName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBref" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCAFNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchChequeDDNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCity" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContactPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContractAgreementNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContractFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchContractTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDeptTourStateNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEffectiveDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEmailID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFacilityProvidedToTourist" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFaxNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchFaxSTDCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchGSTINFileNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchGSTINNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchGSTINst" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchIFSC" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLabourLicDocuNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLabourLicFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLandLineNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchLandLineSTDCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchMobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOfceAddressProofFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOtherDocuNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOtherFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPIN" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPanCardDocuNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPanCardFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchPaymentSts" type="xs:int" />
+          <xs:element minOccurs="0" name="vchRegUnderDeptTourismFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegUnderDeptTourismNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegUnderShpEstabFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegUnderShpEstabNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegistrationNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRemark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchServiceTaxDocuNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchServiceTaxFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchSignedCertiNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchStateCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchStatusReason" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTMessage" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTxnDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTxnReferenceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUnBlockRemarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUnblockRmrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVehicleFleetDetails" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontakenby" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchactiontobetakenby" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchapplicationNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchcancelremark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchintDistrict" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="AgentAffiliationE" nillable="true" type="tns:AgentAffiliationE" />
+  <xs:complexType name="ArrayOfAgentAffiliationE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="AgentAffiliationE" nillable="true" type="tns:AgentAffiliationE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAgentAffiliationE" nillable="true" type="tns:ArrayOfAgentAffiliationE" />
+  <xs:complexType name="SingleWindowTrackSts">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ListTrackSts" nillable="true" type="tns:ArrayOfTrackSts" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SingleWindowTrackSts" nillable="true" type="tns:SingleWindowTrackSts" />
+  <xs:complexType name="ArrayOfTrackSts">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TrackSts" nillable="true" type="tns:TrackSts" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTrackSts" nillable="true" type="tns:ArrayOfTrackSts" />
+  <xs:complexType name="TrackSts">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Actiontakenby" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Actiontobetakenby" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="ApplicationNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AppliedOn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ApprovalCode" type="xs:int" />
+      <xs:element minOccurs="0" name="ApprovalStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ApprovedDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PIN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PaymentCode" type="xs:int" />
+      <xs:element minOccurs="0" name="PaymentStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TrackSts" nillable="true" type="tns:TrackSts" />
+  <xs:complexType name="AgencyRegistration">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q4="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q4:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="bitGuide" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitIsIssued" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitIsVeriReport" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitRegisterAvailble" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitReportSent" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitSeatingArrng" type="xs:boolean" />
+          <xs:element minOccurs="0" name="bitVehicleHired" type="xs:boolean" />
+          <xs:element minOccurs="0" name="dtmContractFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmContractTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtmEstablishDt" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intAgencyId" type="xs:int" />
+          <xs:element minOccurs="0" name="intApprove" type="xs:int" />
+          <xs:element minOccurs="0" name="intBankId" type="xs:int" />
+          <xs:element minOccurs="0" name="intDesignationId" type="xs:int" />
+          <xs:element minOccurs="0" name="intDomesticVisitor" type="xs:int" />
+          <xs:element minOccurs="0" name="intIdRegShopAndEstabAct" type="xs:int" />
+          <xs:element minOccurs="0" name="intInterVisitor" type="xs:int" />
+          <xs:element minOccurs="0" name="intIssuedTo" type="xs:int" />
+          <xs:element minOccurs="0" name="intMonth" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoofSeatingArrng" type="xs:int" />
+          <xs:element minOccurs="0" name="intNoofVisitation" type="xs:int" />
+          <xs:element minOccurs="0" name="intStatisticId" type="xs:int" />
+          <xs:element minOccurs="0" name="intUserId" type="xs:int" />
+          <xs:element minOccurs="0" name="intYear" type="xs:int" />
+          <xs:element minOccurs="0" name="listOff" nillable="true" type="tns:ArrayOfIssueOfficer" />
+          <xs:element minOccurs="0" name="vchAccHolderNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAccountNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAgencyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchAgencyRegNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchApproveRemark" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchCertNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDirectrNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDistFrmAirPort" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDistFrmBusStand" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchDistFromRailwayStatn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEduQualifDirectr" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchIFSCCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOfficeOrderNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOtherInfo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchRegNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTelNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVehcleJustifctn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVehicleDtl" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVerifiedFile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchVerifiedRemark" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="AgencyRegistration" nillable="true" type="tns:AgencyRegistration" />
+  <xs:complexType name="ArrayOfIssueOfficer">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="IssueOfficer" nillable="true" type="tns:IssueOfficer" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfIssueOfficer" nillable="true" type="tns:ArrayOfIssueOfficer" />
+  <xs:complexType name="IssueOfficer">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q5="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q5:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+          <xs:element minOccurs="0" name="intDesigId" type="xs:int" />
+          <xs:element minOccurs="0" name="intOffId" type="xs:int" />
+          <xs:element minOccurs="0" name="vchDesig" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOfficerName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="IssueOfficer" nillable="true" type="tns:IssueOfficer" />
+</xs:schema>

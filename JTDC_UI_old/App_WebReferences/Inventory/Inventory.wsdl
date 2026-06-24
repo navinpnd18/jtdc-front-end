@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="Inventory" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/Inventory.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/Inventory.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/Inventory.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Inventory" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/Inventory.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IInventory_ViewItemCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemCategory" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItemCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemCategory" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItemSubCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemSubCategory" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItemSubCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemSubCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemSubCategory_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemSubCategory" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemSubCategory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemSubCategoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItem" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddItem" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewReqIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewReqIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewReqIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewReqIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddReqIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddReqIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddReqIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddReqIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewDispIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDispIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewDispIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDispIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddDispIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDispIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddDispIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDispIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewRecvIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewRecvIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewRecvIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewRecvIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddRecvIndent_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddRecvIndent" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddRecvIndent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddRecvIndentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItemStock_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemStock" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_ViewItemStock_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewItemStockResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemStock_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemStock" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_AddItemStock_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddItemStockResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_UnitWiseStockDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:UnitWiseStockDetails" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_UnitWiseStockDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UnitWiseStockDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_InventoryReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:InventoryReport" />
+  </wsdl:message>
+  <wsdl:message name="IInventory_InventoryReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:InventoryReportResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IInventory">
+    <wsdl:operation name="ViewItemCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewItemCategory" message="tns:IInventory_ViewItemCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewItemCategoryResponse" message="tns:IInventory_ViewItemCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddItemCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddItemCategory" message="tns:IInventory_AddItemCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddItemCategoryResponse" message="tns:IInventory_AddItemCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewItemSubCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewItemSubCategory" message="tns:IInventory_ViewItemSubCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewItemSubCategoryResponse" message="tns:IInventory_ViewItemSubCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddItemSubCategory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddItemSubCategory" message="tns:IInventory_AddItemSubCategory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddItemSubCategoryResponse" message="tns:IInventory_AddItemSubCategory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewItem" message="tns:IInventory_ViewItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewItemResponse" message="tns:IInventory_ViewItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddItem" message="tns:IInventory_AddItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddItemResponse" message="tns:IInventory_AddItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewReqIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewReqIndent" message="tns:IInventory_ViewReqIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewReqIndentResponse" message="tns:IInventory_ViewReqIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddReqIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddReqIndent" message="tns:IInventory_AddReqIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddReqIndentResponse" message="tns:IInventory_AddReqIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewDispIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewDispIndent" message="tns:IInventory_ViewDispIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewDispIndentResponse" message="tns:IInventory_ViewDispIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDispIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddDispIndent" message="tns:IInventory_AddDispIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddDispIndentResponse" message="tns:IInventory_AddDispIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewRecvIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewRecvIndent" message="tns:IInventory_ViewRecvIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewRecvIndentResponse" message="tns:IInventory_ViewRecvIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddRecvIndent">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddRecvIndent" message="tns:IInventory_AddRecvIndent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddRecvIndentResponse" message="tns:IInventory_AddRecvIndent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewItemStock">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/ViewItemStock" message="tns:IInventory_ViewItemStock_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/ViewItemStockResponse" message="tns:IInventory_ViewItemStock_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddItemStock">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/AddItemStock" message="tns:IInventory_AddItemStock_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/AddItemStockResponse" message="tns:IInventory_AddItemStock_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UnitWiseStockDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/UnitWiseStockDetails" message="tns:IInventory_UnitWiseStockDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/UnitWiseStockDetailsResponse" message="tns:IInventory_UnitWiseStockDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="InventoryReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IInventory/InventoryReport" message="tns:IInventory_InventoryReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IInventory/InventoryReportResponse" message="tns:IInventory_InventoryReport_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IInventory" type="tns:IInventory">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ViewItemCategory">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewItemCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddItemCategory">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddItemCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewItemSubCategory">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewItemSubCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddItemSubCategory">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddItemSubCategory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewItem">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddItem">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewReqIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewReqIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddReqIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddReqIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewDispIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewDispIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDispIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddDispIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewRecvIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewRecvIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddRecvIndent">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddRecvIndent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewItemStock">
+      <soap:operation soapAction="http://tempuri.org/IInventory/ViewItemStock" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddItemStock">
+      <soap:operation soapAction="http://tempuri.org/IInventory/AddItemStock" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UnitWiseStockDetails">
+      <soap:operation soapAction="http://tempuri.org/IInventory/UnitWiseStockDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InventoryReport">
+      <soap:operation soapAction="http://tempuri.org/IInventory/InventoryReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="Inventory">
+    <wsdl:port name="BasicHttpBinding_IInventory" binding="tns:BasicHttpBinding_IInventory">
+      <soap:address location="http://localhost/JTDC_Service/Inventory.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

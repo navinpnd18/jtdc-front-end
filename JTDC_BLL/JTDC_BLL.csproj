@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{35D378CE-A964-463A-B86B-66A966A0E8EA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>JTDC_BLL</RootNamespace>
+    <AssemblyName>JTDC_BLL</AssemblyName>
+    <ProjectTypeGuids>{3D9AD99F-2412-4246-B90B-4EAA41C64699};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <StartArguments>/client:"WcfTestClient.exe"</StartArguments>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="JTDC_DAL, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\JTDC_DAL\bin\Debug\JTDC_DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="JTDC_Entity, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\JTDC_Entity\bin\Debug\JTDC_Entity.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Office.Interop.Word, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\JTDCSolution\packages\Microsoft.Office.Interop.Word.15.0.4797.1003\lib\net20\Microsoft.Office.Interop.Word.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Affiliation\HotelAffiliationBal.cs" />
+    <Compile Include="Affiliation\IHotelAffiliationBal.cs" />
+    <Compile Include="Common\ICommonBL.cs" />
+    <Compile Include="CustomerCare\CustomerCareBLL.cs" />
+    <Compile Include="CustomerCare\ICustomerCareBLL.cs" />
+    <Compile Include="Fault\CustomExceptionBL.cs" />
+    <Compile Include="Fault\ICustomExceptionBL.cs" />
+    <Compile Include="HotelManagement\FoodItem.cs" />
+    <Compile Include="HotelManagement\HotelManagement.cs" />
+    <Compile Include="HotelManagement\IFoodItem.cs" />
+    <Compile Include="HotelManagement\IHotelManagement.cs" />
+    <Compile Include="HotelManagement\IOfflineHotelBookingBLL.cs" />
+    <Compile Include="HotelManagement\OfflineHotelBookingBLL.cs" />
+    <Compile Include="Inventory\IInventory.cs" />
+    <Compile Include="Inventory\Inventory.cs" />
+    <Compile Include="ManageDoc\IManageDocBAL.cs" />
+    <Compile Include="ManageDoc\ManageDocumentBAL.cs" />
+    <Compile Include="ManageUser\IManageUserBal.cs" />
+    <Compile Include="ManageUser\ManageUserBal.cs" />
+    <Compile Include="OnlineBooking\HotelBooking.cs" />
+    <Compile Include="OnlineBooking\IHotelBooking.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="Common\CommonBL.cs" />
+    <Compile Include="PropertyManagement\ILeasePropertyBLL.cs" />
+    <Compile Include="PropertyManagement\IMessageAlertBLL.cs" />
+    <Compile Include="PropertyManagement\IPropertyManageBL.cs" />
+    <Compile Include="PropertyManagement\IPropertyMISBLL.cs" />
+    <Compile Include="PropertyManagement\IShoppingComplexBLL.cs" />
+    <Compile Include="PropertyManagement\LeasePropertyBLL.cs" />
+    <Compile Include="PropertyManagement\MessageAlertBLL.cs" />
+    <Compile Include="PropertyManagement\PropertyManageBL.cs" />
+    <Compile Include="PropertyManagement\PropertyMISBLL.cs" />
+    <Compile Include="PropertyManagement\ShoppingComplexBLL.cs" />
+    <Compile Include="SchemeMonitor\ISchemeMonitorBLL.cs" />
+    <Compile Include="SchemeMonitor\SchemeMonitorBLL.cs" />
+    <Compile Include="TaxRevenue\ConfigCommissionBLL.cs" />
+    <Compile Include="TaxRevenue\IConfigCommissionBLL.cs" />
+    <Compile Include="TaxRevenue\ITaxRevenue.cs" />
+    <Compile Include="TaxRevenue\TaxRevenue.cs" />
+    <Compile Include="Tender\CustomFault.cs" />
+    <Compile Include="Tender\ITenderBL.cs" />
+    <Compile Include="Tender\TenderBL.cs" />
+    <Compile Include="TouristInfoCenter\IManageTicBal.cs" />
+    <Compile Include="TouristInfoCenter\ITouristInfoCenter.cs" />
+    <Compile Include="TouristInfoCenter\ManageTicBal.cs" />
+    <Compile Include="TouristInfoCenter\TouristInfoCenter.cs" />
+    <Compile Include="TourManagement\ITourManagementBAL.cs" />
+    <Compile Include="TourManagement\TourManagementBAL.cs" />
+    <Compile Include="TransportManagement\ITransportManagement.cs" />
+    <Compile Include="TransportManagement\TransportManagement.cs" />
+    <Compile Include="TravelAgent\ITravelAgentBL.cs" />
+    <Compile Include="TravelAgent\TravelAgentBL.cs" />
+    <Compile Include="UserRegistration\IUserRegistrationBAL.cs" />
+    <Compile Include="UserRegistration\UserRegistrationBAL.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\JTDC_BLL.dll" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{3D9AD99F-2412-4246-B90B-4EAA41C64699}">
+        <WcfProjectProperties>
+          <AutoStart>True</AutoStart>
+        </WcfProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

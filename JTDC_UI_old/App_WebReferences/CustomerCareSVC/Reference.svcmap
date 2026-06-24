@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="a673934c-205e-4dda-946d-49453624c6a8" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/CustomerCare.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="CustomerCare.disco" MetadataType="Disco" ID="c28bc04d-0897-4890-98af-415b9062b435" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?disco" />
+    <MetadataFile FileName="CustomerCare.xsd" MetadataType="Schema" ID="4597857b-c9c4-4f25-9c38-f138f565b6e5" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd0" />
+    <MetadataFile FileName="CustomerCare1.xsd" MetadataType="Schema" ID="a4318dea-6e65-4485-aa8a-d3f391705bfa" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd4" />
+    <MetadataFile FileName="CustomerCare2.xsd" MetadataType="Schema" ID="5d5fffde-5c10-4e2f-ae8a-c7d8e2303a14" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd5" />
+    <MetadataFile FileName="CustomerCare3.xsd" MetadataType="Schema" ID="a735a44b-9bd6-49e5-b02e-e3d518717ead" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd1" />
+    <MetadataFile FileName="CustomerCareBLL.wsdl" MetadataType="Wsdl" ID="cce5f434-ee79-4c20-be25-cdf480be81ae" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?wsdl" />
+    <MetadataFile FileName="CustomerCare4.xsd" MetadataType="Schema" ID="34e8c162-c447-4f28-b109-c4e3d11b2bcf" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd2" />
+    <MetadataFile FileName="CustomerCare5.xsd" MetadataType="Schema" ID="9359eff0-fe61-4988-b3da-c63d6b3244af" SourceId="1" SourceUrl="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd3" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

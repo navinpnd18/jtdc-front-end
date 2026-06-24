@@ -1,0 +1,44 @@
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_BLL.dll.config
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_BLL.dll
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_BLL.pdb
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_DAL.dll
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_Entity.dll
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_DAL.pdb
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\bin\Release\JTDC_Entity.pdb
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\obj\Release\JTDC_BLL.csprojResolveAssemblyReference.cache
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\obj\Release\JTDC_BLL.dll
+G:\JTDC\JTDCL PORTAL SOURCE CODE\ITA-JTMS_source code\Dot Net\JTDC_BLL\obj\Release\JTDC_BLL.pdb
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_BLL.dll.config
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_BLL.dll
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_BLL.pdb
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_DAL.dll
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_Entity.dll
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_DAL.pdb
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\bin\Release\JTDC_Entity.pdb
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\obj\Release\JTDC_BLL.csprojResolveAssemblyReference.cache
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\obj\Release\JTDC_BLL.dll
+D:\Siddhartha\Dot Net 16 08 2019 Local\JTDC_BLL\obj\Release\JTDC_BLL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\Properties\AssemblyInfo.cs
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_BLL.dll.config
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_BLL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_BLL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_DAL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_DAL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\bin\Release\JTDC_Entity.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Release\JTDC_BLL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Release\JTDC_BLL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_BLL\obj\Release\JTDC_BLL.csprojResolveAssemblyReference.cache
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\Properties\AssemblyInfo.cs
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_BLL.dll.config
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_BLL.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_BLL.pdb
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_DAL.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_DAL.pdb
+E:\JTDC FRONT END\JTDC_BLL\bin\Release\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_BLL\obj\Release\JTDC_BLL.csproj.AssemblyReference.cache
+E:\JTDC FRONT END\JTDC_BLL\obj\Release\JTDC_BLL.csproj.CoreCompileInputs.cache
+E:\JTDC FRONT END\JTDC_BLL\obj\Release\JTDC_BLL.csproj.CopyComplete
+E:\JTDC FRONT END\JTDC_BLL\obj\Release\JTDC_BLL.dll
+E:\JTDC FRONT END\JTDC_BLL\obj\Release\JTDC_BLL.pdb

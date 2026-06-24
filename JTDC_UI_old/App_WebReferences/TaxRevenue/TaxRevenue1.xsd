@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ConfigCommission">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AmountToBePaid" type="xs:decimal" />
+          <xs:element minOccurs="0" name="BookingAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="BookingServiceTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="BookingServiceTypeName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ChequeDDDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="ChequeDDNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ComisonInvocId" type="xs:int" />
+          <xs:element minOccurs="0" name="ComisonInvocSts" type="xs:int" />
+          <xs:element minOccurs="0" name="CommissionAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="CommissionConfigDetails" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CommissionConfigId" type="xs:int" />
+          <xs:element minOccurs="0" name="CommissionEntityId" type="xs:int" />
+          <xs:element minOccurs="0" name="CommissionEntityName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CommissionEntityTypeId" type="xs:int" />
+          <xs:element minOccurs="0" name="EffectOn" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EffectTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GnrtComisonXMLDtls" nillable="true" type="tns:ArrayOfGenerateCommissionXMLDetails" />
+          <xs:element minOccurs="0" name="ModeOfPymnt" type="xs:int" />
+          <xs:element minOccurs="0" name="Month" type="xs:int" />
+          <xs:element minOccurs="0" name="PreviousDueAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="PymntDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="SharingPercentage" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Year" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ConfigCommission" nillable="true" type="tns:ConfigCommission" />
+  <xs:complexType name="CommonProp">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="bitStatus" type="xs:int" />
+      <xs:element minOccurs="0" name="dtmUpdatedOn" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="maxId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CommonProp" nillable="true" type="tns:CommonProp" />
+  <xs:complexType name="ArrayOfGenerateCommissionXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GenerateCommissionXMLDetails" nillable="true" type="tns:GenerateCommissionXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGenerateCommissionXMLDetails" nillable="true" type="tns:ArrayOfGenerateCommissionXMLDetails" />
+  <xs:complexType name="GenerateCommissionXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AgntBaseBookingAmt" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CommissionPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CommissionSharing" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DetailsId" type="xs:int" />
+      <xs:element minOccurs="0" name="EffectFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EffectFromDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ServiceTypId" type="xs:int" />
+      <xs:element minOccurs="0" name="ServiceTypName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GenerateCommissionXMLDetails" nillable="true" type="tns:GenerateCommissionXMLDetails" />
+  <xs:complexType name="ArrayOfConfigCommission">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ConfigCommission" nillable="true" type="tns:ConfigCommission" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfConfigCommission" nillable="true" type="tns:ArrayOfConfigCommission" />
+</xs:schema>

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="TaxRevenue" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ITaxRevenue_ViewConfigCommission_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigCommission" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewConfigCommission_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigCommissionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_MngConfigCommission_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngConfigCommission" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_MngConfigCommission_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngConfigCommissionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewComisonPymntDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewComisonPymntDtls" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewComisonPymntDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewComisonPymntDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_MngComisonPymnt_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngComisonPymnt" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_MngComisonPymnt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngComisonPymntResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddRevenueHead_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddRevenueHead" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddRevenueHead_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddRevenueHeadResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewManageRevenue_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewManageRevenue" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewManageRevenue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewManageRevenueResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddTaxConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTaxConfig" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddTaxConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTaxConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewTaxConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTaxConfig" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewTaxConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewTaxConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddMiscRev_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddMiscRev" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddMiscRev_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddMiscRevResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewMiscRev_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMiscRev" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewMiscRev_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewMiscRevResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddConfigComm_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddConfigComm" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddConfigComm_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddConfigCommResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewConfigComm_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigComm" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewConfigComm_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigCommResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddConfigTaxValue_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddConfigTaxValue" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddConfigTaxValue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddConfigTaxValueResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewConfigTaxValue_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigTaxValue" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewConfigTaxValue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewConfigTaxValueResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddChildBookingPol_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddChildBookingPol" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_AddChildBookingPol_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddChildBookingPolResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewChildBookingPol_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewChildBookingPol" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_ViewChildBookingPol_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewChildBookingPolResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_GetRevenueRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRevenueRpt" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_GetRevenueRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRevenueRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_GetRevenueRptDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRevenueRptDetail" />
+  </wsdl:message>
+  <wsdl:message name="ITaxRevenue_GetRevenueRptDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRevenueRptDetailResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ITaxRevenue">
+    <wsdl:operation name="ViewConfigCommission">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigCommission" message="tns:ITaxRevenue_ViewConfigCommission_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigCommissionResponse" message="tns:ITaxRevenue_ViewConfigCommission_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngConfigCommission">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/MngConfigCommission" message="tns:ITaxRevenue_MngConfigCommission_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/MngConfigCommissionResponse" message="tns:ITaxRevenue_MngConfigCommission_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewComisonPymntDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewComisonPymntDtls" message="tns:ITaxRevenue_ViewComisonPymntDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewComisonPymntDtlsResponse" message="tns:ITaxRevenue_ViewComisonPymntDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngComisonPymnt">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/MngComisonPymnt" message="tns:ITaxRevenue_MngComisonPymnt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/MngComisonPymntResponse" message="tns:ITaxRevenue_MngComisonPymnt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddRevenueHead">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddRevenueHead" message="tns:ITaxRevenue_AddRevenueHead_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddRevenueHeadResponse" message="tns:ITaxRevenue_AddRevenueHead_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewManageRevenue">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewManageRevenue" message="tns:ITaxRevenue_ViewManageRevenue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewManageRevenueResponse" message="tns:ITaxRevenue_ViewManageRevenue_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTaxConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddTaxConfig" message="tns:ITaxRevenue_AddTaxConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddTaxConfigResponse" message="tns:ITaxRevenue_AddTaxConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewTaxConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewTaxConfig" message="tns:ITaxRevenue_ViewTaxConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewTaxConfigResponse" message="tns:ITaxRevenue_ViewTaxConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddMiscRev">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddMiscRev" message="tns:ITaxRevenue_AddMiscRev_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddMiscRevResponse" message="tns:ITaxRevenue_AddMiscRev_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewMiscRev">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewMiscRev" message="tns:ITaxRevenue_ViewMiscRev_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewMiscRevResponse" message="tns:ITaxRevenue_ViewMiscRev_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddConfigComm">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddConfigComm" message="tns:ITaxRevenue_AddConfigComm_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddConfigCommResponse" message="tns:ITaxRevenue_AddConfigComm_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewConfigComm">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigComm" message="tns:ITaxRevenue_ViewConfigComm_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigCommResponse" message="tns:ITaxRevenue_ViewConfigComm_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddConfigTaxValue">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddConfigTaxValue" message="tns:ITaxRevenue_AddConfigTaxValue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddConfigTaxValueResponse" message="tns:ITaxRevenue_AddConfigTaxValue_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewConfigTaxValue">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigTaxValue" message="tns:ITaxRevenue_ViewConfigTaxValue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewConfigTaxValueResponse" message="tns:ITaxRevenue_ViewConfigTaxValue_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddChildBookingPol">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/AddChildBookingPol" message="tns:ITaxRevenue_AddChildBookingPol_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/AddChildBookingPolResponse" message="tns:ITaxRevenue_AddChildBookingPol_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewChildBookingPol">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/ViewChildBookingPol" message="tns:ITaxRevenue_ViewChildBookingPol_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/ViewChildBookingPolResponse" message="tns:ITaxRevenue_ViewChildBookingPol_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRevenueRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/GetRevenueRpt" message="tns:ITaxRevenue_GetRevenueRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/GetRevenueRptResponse" message="tns:ITaxRevenue_GetRevenueRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRevenueRptDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/ITaxRevenue/GetRevenueRptDetail" message="tns:ITaxRevenue_GetRevenueRptDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ITaxRevenue/GetRevenueRptDetailResponse" message="tns:ITaxRevenue_GetRevenueRptDetail_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ITaxRevenue" type="tns:ITaxRevenue">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ViewConfigCommission">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewConfigCommission" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngConfigCommission">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/MngConfigCommission" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewComisonPymntDtls">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewComisonPymntDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngComisonPymnt">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/MngComisonPymnt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddRevenueHead">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddRevenueHead" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewManageRevenue">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewManageRevenue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTaxConfig">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddTaxConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewTaxConfig">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewTaxConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddMiscRev">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddMiscRev" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewMiscRev">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewMiscRev" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddConfigComm">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddConfigComm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewConfigComm">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewConfigComm" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddConfigTaxValue">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddConfigTaxValue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewConfigTaxValue">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewConfigTaxValue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddChildBookingPol">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/AddChildBookingPol" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewChildBookingPol">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/ViewChildBookingPol" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRevenueRpt">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/GetRevenueRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRevenueRptDetail">
+      <soap:operation soapAction="http://tempuri.org/ITaxRevenue/GetRevenueRptDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="TaxRevenue">
+    <wsdl:port name="BasicHttpBinding_ITaxRevenue" binding="tns:BasicHttpBinding_ITaxRevenue">
+      <soap:address location="http://localhost/JTDC_Service/TaxRevenue.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

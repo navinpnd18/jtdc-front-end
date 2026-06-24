@@ -1,0 +1,113 @@
+<div>
+	<table cellspacing="0" rules="all" border="1" id="grdRptRom" style="width:100%;border-collapse:collapse;">
+		<tbody><tr>
+			<th scope="col" style="width:3%;">Sl#</th><th scope="col">Name of the Student</th><th scope="col">Roll No</th><th scope="col">Category</th><th scope="col">Gender</th>
+		</tr><tr bgcolor="#F7F7F7">
+			<td class="">1</td><td class="">RUPAM PRIYADARSHINI SAHU</td><td class="">IS15-001</td><td class="">General</td><td class="">Female</td>
+		</tr><tr>
+			<td>2</td><td>PRITIRISHMA PRADHAN</td><td>IS15-002</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>3</td><td>SIMRAN MAHANTA</td><td>IS15-003</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>4</td><td>KARISHMA BISWAL</td><td>IS15-004</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>5</td><td>SUSHREE SNIGDHAMAYEE BEHERA</td><td>IS15-005</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>6</td><td>MONALISHA SUNDHI</td><td>IS15-006</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>7</td><td>SUSHREE SUBHADRA SAHOO</td><td>IS15-007</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>8</td><td>SHIBANI BISWAL</td><td>IS15-008</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>9</td><td>GAYATRI SAHU</td><td>IS15-009</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>10</td><td>ALOK PRAKASH SHARMA</td><td>IS15-010</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>11</td><td>PANKAJINEE KISHAN</td><td>IS15-011</td><td>ST</td><td>Female</td>
+		</tr><tr>
+			<td>12</td><td>SMRUTI PRAJNA BISWAL</td><td>IS15-012</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>13</td><td>PRAJUKTA PRAJANYA SAHOO</td><td>IS15-013</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>14</td><td>RITUSHREE BEHERA</td><td>IS15-014</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>15</td><td>URMILA BEHERA</td><td>IS15-015</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>16</td><td>SUBHADRA PRADHAN</td><td>IS15-016</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>17</td><td>PRAJNAPARAMITA SAHU</td><td>IS15-017</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>18</td><td>SHRITEJ TRIPATHY</td><td>IS15-018</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>19</td><td>LITUN KUMAR SAHU</td><td>IS15-019</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>20</td><td>LINU SAHOO</td><td>IS15-020</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>21</td><td>LAXMI PRIYA SAYA</td><td>IS15-021</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>22</td><td>SATYAJEET ROUT</td><td>IS15-022</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>23</td><td>HIMANSHU SEKHAR SAHOO</td><td>IS15-023</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>24</td><td>LUCKY SAMAL</td><td>IS15-024</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>25</td><td>SUBHALAXMI MOHANTY</td><td>IS15-025</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>26</td><td>JASMIN BISWAL</td><td>IS15-026</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>27</td><td>LILY MANJARI SAHU</td><td>IS15-027</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>28</td><td>SONALIKA PRADHAN</td><td>IS15-028</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>29</td><td>JAGNYASENI BISWAL</td><td>IS15-029</td><td>General</td><td>Female</td>
+		</tr><tr>
+			<td>30</td><td>DEBASISH SAHOO</td><td>IS15-030</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>31</td><td>SRIKANTA SAHOO</td><td>IS15-031</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>32</td><td>JYOTIRMAYEE SATAPATHY</td><td>IS15-032</td><td>General</td><td>Female</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>33</td><td>ANSHUMAN GARNAIK</td><td>IS15-033</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>34</td><td>NAREN PRADHAN</td><td>IS15-034</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>35</td><td>ISTAPRASAD SAHOO</td><td>IS15-035</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>36</td><td>SURYAKANTA SINGH</td><td>IS15-036</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>37</td><td>RAJEEB LOCHAN NANDA</td><td>IS15-037</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>38</td><td>JYOTIRANJAN PRADHAN</td><td>IS15-038</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>39</td><td>MANORANJAN PRADHAN</td><td>IS15-039</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>40</td><td>LIPUN KUMAR SAHOO</td><td>IS15-040</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>41</td><td>ASHISH KUMAR PANIGRAHI</td><td>IS15-041</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>42</td><td>MALAYARANJAN SAHU</td><td>IS15-042</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>43</td><td>ABINASH MOHAPATRA</td><td>IS15-043</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>44</td><td>RAJESH KUMAR MOHARANA</td><td>IS15-044</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>45</td><td>ASHESH DANDAPAT</td><td>IS15-045</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>46</td><td>SOUMYA RANJAN NAYAK</td><td>IS15-046</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>47</td><td>RAKESH MISHRA</td><td>IS15-047</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>48</td><td>TAPAN KUMAR SAHOO</td><td>IS15-048</td><td>General</td><td>Male</td>
+		</tr><tr bgcolor="#F7F7F7">
+			<td>49</td><td>KAUSHIKA MOHANTY</td><td>IS15-049</td><td>General</td><td>Male</td>
+		</tr><tr>
+			<td>50</td><td>RANJIT KUMAR BEHERA</td><td>IS15-050</td><td>General</td><td>Male</td>
+		</tr><tr class="paging NOPRINT" align="right" bgcolor="#F7F7F7">
+			<td colspan="5"><table border="0">
+				<tbody><tr>
+					<td><span>1</span></td><td><a href="javascript:__doPostBack('grdRptRom','Page$2')">2</a></td><td><a href="javascript:__doPostBack('grdRptRom','Page$3')">3</a></td>
+				</tr>
+			</tbody></table></td>
+		</tr>
+	</tbody></table>
+</div>

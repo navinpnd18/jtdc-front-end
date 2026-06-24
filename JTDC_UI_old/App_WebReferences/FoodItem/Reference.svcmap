@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="24a38fc0-a5f8-42e1-8d0b-700e73edb317" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/FoodItem.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="FoodItem1.xsd" MetadataType="Schema" ID="d9426227-c5a5-4a3b-9bbb-7c0ed1b416db" SourceId="1" SourceUrl="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd1" />
+    <MetadataFile FileName="FoodItem.xsd" MetadataType="Schema" ID="a6ad6628-2d1c-4b3c-aea1-d4295826f6da" SourceId="1" SourceUrl="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd2" />
+    <MetadataFile FileName="FoodItem.disco" MetadataType="Disco" ID="0b0e28b0-da45-4469-aca5-f3734e8fa6ff" SourceId="1" SourceUrl="http://localhost/JTDC_Service/FoodItem.svc?disco" />
+    <MetadataFile FileName="FoodItem2.xsd" MetadataType="Schema" ID="dea78bd8-a086-4d0e-9d16-b667ad225be0" SourceId="1" SourceUrl="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd0" />
+    <MetadataFile FileName="FoodItem.wsdl" MetadataType="Wsdl" ID="abdace8c-cd69-4739-b86b-9168a8940a2c" SourceId="1" SourceUrl="http://localhost/JTDC_Service/FoodItem.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

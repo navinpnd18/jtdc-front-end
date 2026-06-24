@@ -1,0 +1,257 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.IO;
+using System.Threading;
+
+
+    public partial class CustomFileUpload : System.Web.UI.UserControl
+    {
+        private int _Rows = 6;
+        public int Rows
+        {
+            get { return _Rows; }
+            set { _Rows = value < 6 ? 6 : value; }
+        }
+
+
+        private int _UpperLimit = 0;
+        public int UpperLimit
+        {
+            get { return _UpperLimit; }
+            set { _UpperLimit = value; }
+        }
+        private bool _MultipleFile = false;
+        public bool MultipleFile
+        {
+            get { return _MultipleFile; }
+            set { _MultipleFile = value; }
+        }
+
+        public int FileCount
+        {
+            get { return ViewState[StateName] != null ? ((List<KeyValuePair<string, Stream>>)ViewState[StateName]).Count : 0; }
+            //private set{};
+        }
+
+
+        public string StateName
+        {
+            get { return "Files"; }
+
+        }
+
+        public List<KeyValuePair<string, Stream>> FileValue
+        {
+            get { return (List<KeyValuePair<string, Stream>>)ViewState[StateName]; }
+            set { ViewState[StateName] = value; }
+        }
+
+        private int LastIndex
+        {
+            get { return ViewState[StateName] != null ? ((List<KeyValuePair<string, Stream>>)ViewState[StateName]).Count - 1 : -1; }
+        }
+
+        public string CurrentFileName
+        {
+            get { return ((List<KeyValuePair<string, Stream>>)ViewState[StateName])[LastIndex].Key; }
+            private set { ViewState[StateName] = value; }
+        }
+
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                ClearContents(GlobalFlup);
+                ScriptManager.RegisterStartupScript(GlobalFlup, GlobalFlup.GetType(), "clear", "uploadComplete();", true);
+
+            }
+            if (!MultipleFile)
+            {
+                GlobalFlup.OnClientUploadComplete = "uploadComplete1";
+                GlobalFlup.UploadedComplete += new EventHandler<AjaxControlToolkit.AsyncFileUploadEventArgs>(GlobalFlup_UploadedComplete);
+            }
+            lblFileCount.Text = FileCount.ToString();
+        }
+
+        protected void GlobalFlup_UploadedComplete(object sender, AjaxControlToolkit.AsyncFileUploadEventArgs e)
+        {
+            ViewState[StateName] = MultipleFile == false ? null : FileValue;
+
+            if (FileValue == null)
+                FileValue = new List<KeyValuePair<string, Stream>>();
+
+
+            HttpPostedFile oHttpPostedFile = GlobalFlup.PostedFile;
+            if (GlobalFlup.HasFile)
+            {
+                Stream s = new System.IO.MemoryStream(oHttpPostedFile.ContentLength);
+                oHttpPostedFile.InputStream.CopyTo(s);
+
+                FileValue.Add(new KeyValuePair<string, Stream>(GlobalFlup.FileName, s));
+            }
+
+            if (MultipleFile)
+                lblFileCount.Text = FileCount.ToString();
+            else
+                lblFileCount.Text = CurrentFileName;
+        }
+
+
+
+
+
+
+        public void AddFile()
+        {
+
+
+
+
+
+            ViewState[StateName] = MultipleFile == false ? null : FileValue;
+
+            if (FileValue == null)
+                FileValue = new List<KeyValuePair<string, Stream>>();
+
+
+            HttpPostedFile oHttpPostedFile = GlobalFlup.PostedFile;
+            if (GlobalFlup.HasFile)
+            {
+                //string tempPath = Path.GetTempFileName();
+                //oHttpPostedFile.SaveAs(tempPath);
+                Stream s = new System.IO.MemoryStream(oHttpPostedFile.ContentLength);
+                oHttpPostedFile.InputStream.CopyTo(s);
+
+                //using (FileStream ss = File.OpenRead(tempPath))
+                //{
+                //    ss.CopyTo(s);
+                //    s.Flush();
+                FileValue.Add(new KeyValuePair<string, Stream>(GlobalFlup.FileName, s));
+                //}
+                //File.Delete(tempPath);
+            }
+
+
+            //ViewState[StateName] = MultipleFile == false ? null : FileValue;
+
+            //if (FileValue == null)
+            //    FileValue = new List<KeyValuePair<string, Stream>>();
+
+
+            //HttpPostedFile oHttpPostedFile = GlobalFlup.PostedFile;
+            //if (GlobalFlup.HasFile)
+            //{
+            //    string tempPath = Path.GetTempFileName();
+            //    oHttpPostedFile.SaveAs(tempPath);
+            //    Stream s = new System.IO.MemoryStream(oHttpPostedFile.ContentLength);
+
+
+            //    using (FileStream ss = File.OpenRead(tempPath))
+            //    {
+            //        ss.CopyTo(s);
+            //        s.Flush();
+            //        FileValue.Add(new KeyValuePair<string, Stream>(GlobalFlup.FileName, s));
+            //    }
+            //    File.Delete(tempPath);
+            //}
+
+
+            if(MultipleFile)
+            lblFileCount.Text = FileCount.ToString();
+            else
+                lblFileCount.Text = CurrentFileName;
+        }
+
+        public void AddFile(string setFileName)
+        {
+
+            ViewState[StateName] = MultipleFile == false ? null : FileValue;
+
+            if (FileValue == null)
+                FileValue = new List<KeyValuePair<string, Stream>>();
+
+
+            HttpPostedFile oHttpPostedFile = GlobalFlup.PostedFile;
+            if (GlobalFlup.HasFile)
+            {
+                string tempPath = Path.GetTempFileName();
+                oHttpPostedFile.SaveAs(tempPath);
+                Stream s = new System.IO.MemoryStream(oHttpPostedFile.ContentLength);
+
+
+                using (FileStream ss = File.OpenRead(tempPath))
+                {
+                    FileInfo fi = new FileInfo(oHttpPostedFile.FileName);
+                    ss.CopyTo(s);
+                    s.Flush();
+                    FileValue.Add(new KeyValuePair<string, Stream>(setFileName + fi.Extension, s));
+                }
+                File.Delete(tempPath);
+            }
+            if (MultipleFile)
+                lblFileCount.Text = FileCount.ToString();
+            else
+                lblFileCount.Text = CurrentFileName;
+        }
+
+
+        //private void CreateDiv(string fileNm, int index)
+        //{
+
+        //    System.Web.UI.HtmlControls.HtmlGenericControl createDiv =
+        //          new System.Web.UI.HtmlControls.HtmlGenericControl("DIV");
+        //    createDiv.ID = "createDiv" + index;
+        //    createDiv.InnerHtml = fileNm;
+        //    pnlListBox.Controls.Add(createDiv);
+        //}
+
+
+        public void UploadFile(string path, Stream stream)
+        {
+            using (var file = File.Create(path))
+            {
+                stream.Position = 0;
+                stream.CopyTo(file);
+            }
+        }
+
+
+        public bool SaveFiles(string DestinationPath)
+        {
+
+            FileValue = ViewState[StateName] as List<KeyValuePair<string, Stream>>;
+            if (FileValue != null)
+            {
+                foreach (KeyValuePair<string, Stream> s in FileValue)
+                {
+                    UploadFile(DestinationPath + s.Key, s.Value);
+                }
+            }
+            FileValue = null;
+            lblFileCount.Text = FileCount.ToString();
+
+            ClearContents(GlobalFlup);
+            ScriptManager.RegisterStartupScript(GlobalFlup, GlobalFlup.GetType(), "clear", "uploadComplete();", true);
+
+            return true;
+        }
+
+        private void ClearContents(Control control)
+        {
+            for (var i = 0; i < Session.Keys.Count; i++)
+            {
+                if (Session.Keys[i].Contains(control.ClientID))
+                {
+                    Session.Remove(Session.Keys[i]);
+                    break;
+                }
+            }
+        }
+
+        
+    }

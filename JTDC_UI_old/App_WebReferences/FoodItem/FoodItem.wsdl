@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="FoodItem" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/FoodItem.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IFoodItem_ViewFoodItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFoodItem" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_ViewFoodItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFoodItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_AddFoodItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddFoodItem" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_AddFoodItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddFoodItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_AddFoodItemRate_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddFoodItemRate" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_AddFoodItemRate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddFoodItemRateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_ViewFoodItemRate_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFoodItemRate" />
+  </wsdl:message>
+  <wsdl:message name="IFoodItem_ViewFoodItemRate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFoodItemRateResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IFoodItem">
+    <wsdl:operation name="ViewFoodItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IFoodItem/ViewFoodItem" message="tns:IFoodItem_ViewFoodItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IFoodItem/ViewFoodItemResponse" message="tns:IFoodItem_ViewFoodItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddFoodItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IFoodItem/AddFoodItem" message="tns:IFoodItem_AddFoodItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IFoodItem/AddFoodItemResponse" message="tns:IFoodItem_AddFoodItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddFoodItemRate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IFoodItem/AddFoodItemRate" message="tns:IFoodItem_AddFoodItemRate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IFoodItem/AddFoodItemRateResponse" message="tns:IFoodItem_AddFoodItemRate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewFoodItemRate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IFoodItem/ViewFoodItemRate" message="tns:IFoodItem_ViewFoodItemRate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IFoodItem/ViewFoodItemRateResponse" message="tns:IFoodItem_ViewFoodItemRate_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IFoodItem" type="tns:IFoodItem">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ViewFoodItem">
+      <soap:operation soapAction="http://tempuri.org/IFoodItem/ViewFoodItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddFoodItem">
+      <soap:operation soapAction="http://tempuri.org/IFoodItem/AddFoodItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddFoodItemRate">
+      <soap:operation soapAction="http://tempuri.org/IFoodItem/AddFoodItemRate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewFoodItemRate">
+      <soap:operation soapAction="http://tempuri.org/IFoodItem/ViewFoodItemRate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="FoodItem">
+    <wsdl:port name="BasicHttpBinding_IFoodItem" binding="tns:BasicHttpBinding_IFoodItem">
+      <soap:address location="http://localhost/JTDC_Service/FoodItem.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

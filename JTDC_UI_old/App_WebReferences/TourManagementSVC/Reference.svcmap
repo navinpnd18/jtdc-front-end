@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="84ccd137-6cc2-40c2-bf90-14afb53ea24f" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TourManagement.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TourManagementBAL.wsdl" MetadataType="Wsdl" ID="61b4b0a9-d000-4ab1-a5dd-0a43246109e5" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?wsdl" />
+    <MetadataFile FileName="TourManagement.xsd" MetadataType="Schema" ID="0ab4a5a7-1f03-4f03-865b-5b57cadeedf7" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd1" />
+    <MetadataFile FileName="TourManagement1.xsd" MetadataType="Schema" ID="c4c1573a-f1ed-4ac1-84a0-0836abe609da" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd0" />
+    <MetadataFile FileName="TourManagement2.xsd" MetadataType="Schema" ID="1676dfc9-fbfb-4979-bb06-61456e60f06c" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd3" />
+    <MetadataFile FileName="TourManagement3.xsd" MetadataType="Schema" ID="cc2d01d1-eeaa-45c6-9e79-2ce701d2b478" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?xsd=xsd2" />
+    <MetadataFile FileName="TourManagement.disco" MetadataType="Disco" ID="3c73e29d-eb52-4acd-85d5-5bcec1656ec1" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TourManagement.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,114 @@
+﻿<%--#region Page Info
+//**********************************************************************************************
+// File Name             : viewAffiFeeConfig.aspx
+// Description           : This page view Affiliation Fee Configuration
+// Created by            :  Subhashree Chinaray
+// Created on            :  07/12/2016
+// Modification History  :
+//                           <CR no.>                      <Date>             <Modified by>                    <Modification Summary>' 
+//Function Name          : 
+// Procedures Used       : [USP_JTDC_Aff_ManageAffFeeConfig]
+// **********************************************************************************************'*****************
+#endregion--%>
+
+<%@ Page Title="" Language="C#" MasterPageFile="~/DefaultMaster.Master" AutoEventWireup="true"
+    CodeFile="viewAffiFeeConfig.aspx.cs" Inherits="TaxesRevenue_viewAffiFeeConfig" %>
+
+<%@ Register Src="~/UserControls/Pagingnation.ascx" TagName="Pagingnation" TagPrefix="uc1" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="HeadContent" runat="Server">
+    <script type="text/javascript" language="javascript">
+
+        MasterTitle = "View Affiliation Configuration";
+        printMe = true;
+    
+    </script>
+    <style type="text/css">
+        .page-numbers
+        {
+            border: 1px solid #d4dfe3;
+            color: #2283c5;
+            display: block;
+            float: left;
+            font-size: 9pt;
+            margin-right: 3px;
+            padding: 4px;
+            text-decoration: none;
+            background-color: #fafafa;
+        }
+        
+        .page-numbers.current
+        {
+            background-color: #2283c5;
+            border: 1px solid #d4dfe3;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .page-numbers.next, .page-numbers.prev
+        {
+            border: 1px solid #d4dfe3;
+            font-size: 10pt;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="mainContent" runat="Server">
+    <div style="float: right" id="divPagingShow" runat="server">
+        <span class="text-muted">
+            <asp:Literal ID="litStart" runat="server">1</asp:Literal>
+            -
+            <asp:Literal ID="litEnd" runat="server">10</asp:Literal>
+            of
+            <asp:Literal ID="litTotalRecord" runat="server"></asp:Literal>
+            <asp:DropDownList ID="ddlsize" runat="server" OnSelectedIndexChanged="ddlsize_SelectedIndexChanged"
+                AutoPostBack="true">
+                <asp:ListItem Value="10" Selected="True">10</asp:ListItem>
+                <asp:ListItem Value="20">20</asp:ListItem>
+                <asp:ListItem Value="50">50</asp:ListItem>
+                <asp:ListItem Value="100">100</asp:ListItem>
+                <asp:ListItem Value="500">500</asp:ListItem>
+            </asp:DropDownList>
+        </span>
+        <asp:HiddenField ID="hdnTotalCount" runat="server" />
+    </div>
+    <div id="viewTable" class="table-responsive">
+        <asp:GridView ID="grdDriver" runat="server" AutoGenerateColumns="False" CellPadding="0"
+            ItemStyle-VerticalAlign="Top" PagerStyle-PageButtonCount="10" class="table table-bordered table-responsive"
+            DataKeyNames="intaffilid" HeaderStyle-CssClass="GVHeader" OnRowDataBound="grdDriver_RowDataBound">
+            <Columns>
+                <asp:BoundField HeaderText="Sl #">
+                    <HeaderStyle Width="55px" />
+                    <ItemStyle Width="55px" />
+                </asp:BoundField>
+                <asp:BoundField HeaderText="Affiliation" DataField="vchDocumentType"></asp:BoundField>
+                <asp:BoundField HeaderText="Effective From" DataField="dtmcontractstarteddt"></asp:BoundField>
+                <asp:BoundField HeaderText="Effective To" DataField="dtmcontractendeddt"></asp:BoundField>
+                <asp:BoundField HeaderText="Amount" DataField="amount"></asp:BoundField>
+                <asp:TemplateField HeaderStyle-CssClass="noPrint" ControlStyle-CssClass="noPrint"
+                    FooterStyle-CssClass="noPrint" ItemStyle-CssClass="noPrint">
+                    <HeaderTemplate>
+                        Action</HeaderTemplate>
+                    <ItemTemplate>
+                        
+                            <asp:LinkButton ID="anchAction" Font-Underline="false" OnClick="Action_Click" Text="Cancel" runat="server" CommandName='<%#Eval("intaffilid") %>'
+                                    ToolTip="Action" ><i class="btn  btn-xs bigger btn-danger  btn-primary ace-icon fa fa-pencil-square-o icon-only bigger-110 "></i></asp:LinkButton>
+                            <%--PostBackUrl='<%# "~/TaxesRevenue/addAffiFeeConfig.aspx?CId="+Eval("intaffilid")+ "&linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"]  + "&PageSize=" + Request.QueryString["PageSize"] %>'--%>
+                        <asp:HiddenField ID="hdnEffectTo"  runat="server" Value='<%#Eval("dtmcontractendeddt") %>' />
+                   </ItemTemplate>
+                    <HeaderStyle Width="75px" />
+                    <ItemStyle Width="75px" />
+                </asp:TemplateField>
+            </Columns>
+            <EmptyDataTemplate>
+                <div style="height: 20px; padding: 5px; font-weight: bold; font-size: medium; color: silver">
+                    No Records Found.
+                </div>
+            </EmptyDataTemplate>
+            <HeaderStyle Font-Bold="True" />
+            <PagerStyle CssClass="paging" />
+        </asp:GridView>
+    </div>
+    <div style="float: right;" class="noPrint" id="divPaging" runat="server">
+        <uc1:Pagingnation ID="uclPager" runat="server" />
+        <asp:HiddenField ID="hdnCurrentIndex" runat="server" Value="Blank Value" />
+    </div>
+</asp:Content>

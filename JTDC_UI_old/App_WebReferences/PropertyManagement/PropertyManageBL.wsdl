@@ -1,0 +1,818 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="PropertyManageBL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IPropertyManageBL_MngLeaseLicense_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngLeaseLicense" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngLeaseLicense_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngLeaseLicenseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLesseeDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLesseeDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLesseeDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLesseeDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngLeasePaymentConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngLeasePaymentConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngLeasePaymentConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngLeasePaymentConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPaymentConfigDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPaymentConfigDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPaymentConfigDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPaymentConfigDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetTaxValue_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxValue" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetTaxValue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTaxValueResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLeasePropertyDueMsgAlrtDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLeasePropertyDueMsgAlrtDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLeasePropertyDueMsgAlrtDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLeasePropertyDueMsgAlrtDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyManage_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyManage" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyManage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyManageResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddPropertyDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddPropertyDetails" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddPropertyDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddPropertyDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewFacilityMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFacilityMaster" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewFacilityMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewFacilityMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddFacilityMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddFacilityMaster" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddFacilityMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddFacilityMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewDhabaFoodItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDhabaFoodItem" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewDhabaFoodItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewDhabaFoodItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddDhabaFoodItem_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddDhabaFoodItem" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddDhabaFoodItem_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddDhabaFoodItemResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ManagePropertyDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManagePropertyDocument" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ManagePropertyDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManagePropertyDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyDocument_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyDocument" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyDocument_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewHotelRoomConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelRoomConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewHotelRoomConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelRoomConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddRoomConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddRoomConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddRoomConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddRoomConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewHotelTariffConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelTariffConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewHotelTariffConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewHotelTariffConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddTariffConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTariffConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddTariffConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTariffConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewCancellationPolicy_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCancellationPolicy" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewCancellationPolicy_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewCancellationPolicyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddCancellationPolicy_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCancellationPolicy" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddCancellationPolicy_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCancellationPolicyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetCustomerReview_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomerReview" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetCustomerReview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustomerReviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddCustomerReview_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomerReview" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_AddCustomerReview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddCustomerReviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ManageUpdateHotelProfile_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUpdateHotelProfile" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ManageUpdateHotelProfile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUpdateHotelProfileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetUpdateHotelProfile_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUpdateHotelProfile" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetUpdateHotelProfile_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUpdateHotelProfileResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotlOcupncyData_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotlOcupncyData" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotlOcupncyData_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotlOcupncyDataResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetBookingHistory_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBookingHistory" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetBookingHistory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBookingHistoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotelBookingPayment_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelBookingPayment" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotelBookingPayment_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelBookingPaymentResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotelBookingRoom_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelBookingRoom" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetHotelBookingRoom_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelBookingRoomResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_CancelCounterBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:CancelCounterBooking" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_CancelCounterBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CancelCounterBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_SaveLeasedProperty_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveLeasedProperty" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_SaveLeasedProperty_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveLeasedPropertyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetLeasedPropertyDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLeasedPropertyDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetLeasedPropertyDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLeasedPropertyDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetSchedule_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSchedule" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetSchedule_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetScheduleResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetLeasedPropertyDtlsByPropertyId_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLeasedPropertyDtlsByPropertyId" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetLeasedPropertyDtlsByPropertyId_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLeasedPropertyDtlsByPropertyIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyMisDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyMisDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewPropertyMisDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewPropertyMisDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLeasePropertyMisDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLeasePropertyMisDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewLeasePropertyMisDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewLeasePropertyMisDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShoppingComplxMisDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShoppingComplxMisDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShoppingComplxMisDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShoppingComplxMisDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShop_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngShop" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShop_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngShopResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShopDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShopDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShopDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShopDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShopOwnerShip_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngShopOwnerShip" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShopOwnerShip_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngShopOwnerShipResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShopPaymentConfig_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngShopPaymentConfig" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_MngShopPaymentConfig_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngShopPaymentConfigResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShopPaymentConfigDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShopPaymentConfigDtls" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_ViewShopPaymentConfigDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewShopPaymentConfigDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetShopTaxValue_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetShopTaxValue" />
+  </wsdl:message>
+  <wsdl:message name="IPropertyManageBL_GetShopTaxValue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetShopTaxValueResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IPropertyManageBL">
+    <wsdl:operation name="MngLeaseLicense">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/MngLeaseLicense" message="tns:IPropertyManageBL_MngLeaseLicense_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/MngLeaseLicenseResponse" message="tns:IPropertyManageBL_MngLeaseLicense_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewLesseeDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLesseeDtls" message="tns:IPropertyManageBL_ViewLesseeDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLesseeDtlsResponse" message="tns:IPropertyManageBL_ViewLesseeDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngLeasePaymentConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/MngLeasePaymentConfig" message="tns:IPropertyManageBL_MngLeasePaymentConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/MngLeasePaymentConfigResponse" message="tns:IPropertyManageBL_MngLeasePaymentConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewPaymentConfigDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPaymentConfigDtls" message="tns:IPropertyManageBL_ViewPaymentConfigDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPaymentConfigDtlsResponse" message="tns:IPropertyManageBL_ViewPaymentConfigDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxValue">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetTaxValue" message="tns:IPropertyManageBL_GetTaxValue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetTaxValueResponse" message="tns:IPropertyManageBL_GetTaxValue_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewLeasePropertyDueMsgAlrtDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyDueMsgAlrtDtls" message="tns:IPropertyManageBL_ViewLeasePropertyDueMsgAlrtDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyDueMsgAlrtDtlsResponse" message="tns:IPropertyManageBL_ViewLeasePropertyDueMsgAlrtDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyManage">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyManage" message="tns:IPropertyManageBL_ViewPropertyManage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyManageResponse" message="tns:IPropertyManageBL_ViewPropertyManage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddPropertyDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddPropertyDetails" message="tns:IPropertyManageBL_AddPropertyDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddPropertyDetailsResponse" message="tns:IPropertyManageBL_AddPropertyDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewFacilityMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewFacilityMaster" message="tns:IPropertyManageBL_ViewFacilityMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewFacilityMasterResponse" message="tns:IPropertyManageBL_ViewFacilityMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddFacilityMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddFacilityMaster" message="tns:IPropertyManageBL_AddFacilityMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddFacilityMasterResponse" message="tns:IPropertyManageBL_AddFacilityMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewDhabaFoodItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewDhabaFoodItem" message="tns:IPropertyManageBL_ViewDhabaFoodItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewDhabaFoodItemResponse" message="tns:IPropertyManageBL_ViewDhabaFoodItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddDhabaFoodItem">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddDhabaFoodItem" message="tns:IPropertyManageBL_AddDhabaFoodItem_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddDhabaFoodItemResponse" message="tns:IPropertyManageBL_AddDhabaFoodItem_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManagePropertyDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ManagePropertyDocument" message="tns:IPropertyManageBL_ManagePropertyDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ManagePropertyDocumentResponse" message="tns:IPropertyManageBL_ManagePropertyDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyDocument">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyDocument" message="tns:IPropertyManageBL_ViewPropertyDocument_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyDocumentResponse" message="tns:IPropertyManageBL_ViewPropertyDocument_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelRoomConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewHotelRoomConfig" message="tns:IPropertyManageBL_ViewHotelRoomConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewHotelRoomConfigResponse" message="tns:IPropertyManageBL_ViewHotelRoomConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddRoomConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddRoomConfig" message="tns:IPropertyManageBL_AddRoomConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddRoomConfigResponse" message="tns:IPropertyManageBL_AddRoomConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelTariffConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewHotelTariffConfig" message="tns:IPropertyManageBL_ViewHotelTariffConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewHotelTariffConfigResponse" message="tns:IPropertyManageBL_ViewHotelTariffConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTariffConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddTariffConfig" message="tns:IPropertyManageBL_AddTariffConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddTariffConfigResponse" message="tns:IPropertyManageBL_AddTariffConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewCancellationPolicy">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewCancellationPolicy" message="tns:IPropertyManageBL_ViewCancellationPolicy_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewCancellationPolicyResponse" message="tns:IPropertyManageBL_ViewCancellationPolicy_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCancellationPolicy">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddCancellationPolicy" message="tns:IPropertyManageBL_AddCancellationPolicy_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddCancellationPolicyResponse" message="tns:IPropertyManageBL_AddCancellationPolicy_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomerReview">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetCustomerReview" message="tns:IPropertyManageBL_GetCustomerReview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetCustomerReviewResponse" message="tns:IPropertyManageBL_GetCustomerReview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomerReview">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/AddCustomerReview" message="tns:IPropertyManageBL_AddCustomerReview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/AddCustomerReviewResponse" message="tns:IPropertyManageBL_AddCustomerReview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageUpdateHotelProfile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ManageUpdateHotelProfile" message="tns:IPropertyManageBL_ManageUpdateHotelProfile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ManageUpdateHotelProfileResponse" message="tns:IPropertyManageBL_ManageUpdateHotelProfile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUpdateHotelProfile">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetUpdateHotelProfile" message="tns:IPropertyManageBL_GetUpdateHotelProfile_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetUpdateHotelProfileResponse" message="tns:IPropertyManageBL_GetUpdateHotelProfile_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotlOcupncyData">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotlOcupncyData" message="tns:IPropertyManageBL_GetHotlOcupncyData_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotlOcupncyDataResponse" message="tns:IPropertyManageBL_GetHotlOcupncyData_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBookingHistory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetBookingHistory" message="tns:IPropertyManageBL_GetBookingHistory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetBookingHistoryResponse" message="tns:IPropertyManageBL_GetBookingHistory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelBookingPayment">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotelBookingPayment" message="tns:IPropertyManageBL_GetHotelBookingPayment_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotelBookingPaymentResponse" message="tns:IPropertyManageBL_GetHotelBookingPayment_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelBookingRoom">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotelBookingRoom" message="tns:IPropertyManageBL_GetHotelBookingRoom_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetHotelBookingRoomResponse" message="tns:IPropertyManageBL_GetHotelBookingRoom_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CancelCounterBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/CancelCounterBooking" message="tns:IPropertyManageBL_CancelCounterBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/CancelCounterBookingResponse" message="tns:IPropertyManageBL_CancelCounterBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveLeasedProperty">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/SaveLeasedProperty" message="tns:IPropertyManageBL_SaveLeasedProperty_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/SaveLeasedPropertyResponse" message="tns:IPropertyManageBL_SaveLeasedProperty_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLeasedPropertyDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtls" message="tns:IPropertyManageBL_GetLeasedPropertyDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtlsResponse" message="tns:IPropertyManageBL_GetLeasedPropertyDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSchedule">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetSchedule" message="tns:IPropertyManageBL_GetSchedule_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetScheduleResponse" message="tns:IPropertyManageBL_GetSchedule_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLeasedPropertyDtlsByPropertyId">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtlsByPropertyId" message="tns:IPropertyManageBL_GetLeasedPropertyDtlsByPropertyId_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtlsByPropertyIdResponse" message="tns:IPropertyManageBL_GetLeasedPropertyDtlsByPropertyId_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyMisDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyMisDtls" message="tns:IPropertyManageBL_ViewPropertyMisDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewPropertyMisDtlsResponse" message="tns:IPropertyManageBL_ViewPropertyMisDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewLeasePropertyMisDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyMisDtls" message="tns:IPropertyManageBL_ViewLeasePropertyMisDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyMisDtlsResponse" message="tns:IPropertyManageBL_ViewLeasePropertyMisDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewShoppingComplxMisDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShoppingComplxMisDtls" message="tns:IPropertyManageBL_ViewShoppingComplxMisDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShoppingComplxMisDtlsResponse" message="tns:IPropertyManageBL_ViewShoppingComplxMisDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngShop">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShop" message="tns:IPropertyManageBL_MngShop_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShopResponse" message="tns:IPropertyManageBL_MngShop_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewShopDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShopDtls" message="tns:IPropertyManageBL_ViewShopDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShopDtlsResponse" message="tns:IPropertyManageBL_ViewShopDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngShopOwnerShip">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShopOwnerShip" message="tns:IPropertyManageBL_MngShopOwnerShip_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShopOwnerShipResponse" message="tns:IPropertyManageBL_MngShopOwnerShip_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngShopPaymentConfig">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShopPaymentConfig" message="tns:IPropertyManageBL_MngShopPaymentConfig_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/MngShopPaymentConfigResponse" message="tns:IPropertyManageBL_MngShopPaymentConfig_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewShopPaymentConfigDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShopPaymentConfigDtls" message="tns:IPropertyManageBL_ViewShopPaymentConfigDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/ViewShopPaymentConfigDtlsResponse" message="tns:IPropertyManageBL_ViewShopPaymentConfigDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetShopTaxValue">
+      <wsdl:input wsaw:Action="http://tempuri.org/IPropertyManageBL/GetShopTaxValue" message="tns:IPropertyManageBL_GetShopTaxValue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IPropertyManageBL/GetShopTaxValueResponse" message="tns:IPropertyManageBL_GetShopTaxValue_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IPropertyManageBL" type="tns:IPropertyManageBL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="MngLeaseLicense">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/MngLeaseLicense" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewLesseeDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewLesseeDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngLeasePaymentConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/MngLeasePaymentConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewPaymentConfigDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewPaymentConfigDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTaxValue">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetTaxValue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewLeasePropertyDueMsgAlrtDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyDueMsgAlrtDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyManage">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewPropertyManage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddPropertyDetails">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddPropertyDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewFacilityMaster">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewFacilityMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddFacilityMaster">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddFacilityMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewDhabaFoodItem">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewDhabaFoodItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddDhabaFoodItem">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddDhabaFoodItem" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManagePropertyDocument">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ManagePropertyDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyDocument">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewPropertyDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelRoomConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewHotelRoomConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddRoomConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddRoomConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewHotelTariffConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewHotelTariffConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTariffConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddTariffConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewCancellationPolicy">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewCancellationPolicy" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCancellationPolicy">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddCancellationPolicy" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustomerReview">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetCustomerReview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddCustomerReview">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/AddCustomerReview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageUpdateHotelProfile">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ManageUpdateHotelProfile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUpdateHotelProfile">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetUpdateHotelProfile" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotlOcupncyData">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetHotlOcupncyData" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBookingHistory">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetBookingHistory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelBookingPayment">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetHotelBookingPayment" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelBookingRoom">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetHotelBookingRoom" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelCounterBooking">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/CancelCounterBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveLeasedProperty">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/SaveLeasedProperty" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLeasedPropertyDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSchedule">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetSchedule" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLeasedPropertyDtlsByPropertyId">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetLeasedPropertyDtlsByPropertyId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewPropertyMisDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewPropertyMisDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewLeasePropertyMisDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewLeasePropertyMisDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewShoppingComplxMisDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewShoppingComplxMisDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngShop">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/MngShop" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewShopDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewShopDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngShopOwnerShip">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/MngShopOwnerShip" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngShopPaymentConfig">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/MngShopPaymentConfig" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewShopPaymentConfigDtls">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/ViewShopPaymentConfigDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetShopTaxValue">
+      <soap:operation soapAction="http://tempuri.org/IPropertyManageBL/GetShopTaxValue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="PropertyManageBL">
+    <wsdl:port name="BasicHttpBinding_IPropertyManageBL" binding="tns:BasicHttpBinding_IPropertyManageBL">
+      <soap:address location="http://localhost/JTDC_Service/PropertyManagement.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

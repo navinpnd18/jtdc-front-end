@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<preserve resultType="8" virtualPath="/SendSMS/global.asax" hash="64216e7f" filehash="3431c494063d" flags="150000" assembly="App_global.asax" type="ASP.global_asax">
+    <filedeps>
+        <filedep name="/SendSMS/global.asax" />
+    </filedeps>
+</preserve>

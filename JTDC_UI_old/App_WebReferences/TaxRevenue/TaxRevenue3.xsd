@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" />
+  <xs:element name="ViewConfigCommission">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objConfigComisonPrpty" nillable="true" type="q1:ConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewConfigCommissionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewConfigCommissionResult" nillable="true" type="q2:ArrayOfConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngConfigCommission">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objConfigComisonPrpty" nillable="true" type="q3:ConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngConfigCommissionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngConfigCommissionResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewComisonPymntDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objConfigComisonPrpty" nillable="true" type="q4:ConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewComisonPymntDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewComisonPymntDtlsResult" nillable="true" type="q5:ArrayOfConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngComisonPymnt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPymntComisonPrpty" nillable="true" type="q6:ConfigCommission" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngComisonPymntResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngComisonPymntResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRevenueHead">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="mr" nillable="true" type="q7:ManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRevenueHeadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddRevenueHeadResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewManageRevenue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objMngRev" nillable="true" type="q8:ManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewManageRevenueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewManageRevenueResult" nillable="true" type="q9:ArrayOfManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTaxConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="mr" nillable="true" type="q10:ManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTaxConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddTaxConfigResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewTaxConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objMngRev" nillable="true" type="q11:ManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewTaxConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewTaxConfigResult" nillable="true" type="q12:ArrayOfManageRavenueE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddMiscRev">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="entMiscRev" nillable="true" type="q13:MiscRev" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddMiscRevResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddMiscRevResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewMiscRev">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objMngRev" nillable="true" type="q14:MiscRev" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewMiscRevResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewMiscRevResult" nillable="true" type="q15:ArrayOfMiscRev" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddConfigComm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="enConfigComm" nillable="true" type="q16:ConfigComm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddConfigCommResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddConfigCommResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewConfigComm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objConfigComm" nillable="true" type="q17:ConfigComm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewConfigCommResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewConfigCommResult" nillable="true" type="q18:ArrayOfConfigComm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddConfigTaxValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="enConfigTaxVal" nillable="true" type="q19:ConfigTaxVal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddConfigTaxValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddConfigTaxValueResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewConfigTaxValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="enConfigTaxVal" nillable="true" type="q20:ConfigTaxVal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewConfigTaxValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewConfigTaxValueResult" nillable="true" type="q21:ArrayOfConfigTaxVal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddChildBookingPol">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="enChildBokng" nillable="true" type="q22:ChildBooking" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddChildBookingPolResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddChildBookingPolResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewChildBookingPol">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="enChildBooking" nillable="true" type="q23:ChildBooking" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewChildBookingPolResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="ViewChildBookingPolResult" nillable="true" type="q24:ArrayOfChildBooking" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueRpt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objRevenue" nillable="true" type="q25:ReportRavenue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueRptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="GetRevenueRptResult" nillable="true" type="q26:ArrayOfReportRavenue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueRptDetail">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="objRevenue" nillable="true" type="q27:ReportRavenue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueRptDetailResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" minOccurs="0" name="GetRevenueRptDetailResult" nillable="true" type="q28:ArrayOfReportRavenue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

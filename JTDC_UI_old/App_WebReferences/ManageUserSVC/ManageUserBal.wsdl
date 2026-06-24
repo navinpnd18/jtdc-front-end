@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="ManageUserBal" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.ManageUser" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IManageUserBal_GetList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetList" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_GetList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ManageUser_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUser" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ManageUser_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageUserResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ViewSMSEmail_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewSMSEmail" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ViewSMSEmail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewSMSEmailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_LoginCrediantial_InputMessage">
+    <wsdl:part name="parameters" element="tns:LoginCrediantial" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_LoginCrediantial_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoginCrediantialResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ExecuteQuery_InputMessage">
+    <wsdl:part name="parameters" element="tns:ExecuteQuery" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ExecuteQuery_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ExecuteQueryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ExecuteCUDQuery_InputMessage">
+    <wsdl:part name="parameters" element="tns:ExecuteCUDQuery" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ExecuteCUDQuery_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ExecuteCUDQueryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_GetVisitor_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVisitor" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_GetVisitor_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVisitorResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ManageVisitor_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageVisitor" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ManageVisitor_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageVisitorResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_MngNotficCatgory_InputMessage">
+    <wsdl:part name="parameters" element="tns:MngNotficCatgory" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_MngNotficCatgory_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MngNotficCatgoryResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ViewNotficCatgoryDtls_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewNotficCatgoryDtls" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_ViewNotficCatgoryDtls_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewNotficCatgoryDtlsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_GetDashBoardNotific_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDashBoardNotific" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_GetDashBoardNotific_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDashBoardNotificResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_CreatePassword_InputMessage">
+    <wsdl:part name="parameters" element="tns:CreatePassword" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_CreatePassword_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CreatePasswordResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_Get_User_SMS_MAIL_InputMessage">
+    <wsdl:part name="parameters" element="tns:Get_User_SMS_MAIL" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_Get_User_SMS_MAIL_OutputMessage">
+    <wsdl:part name="parameters" element="tns:Get_User_SMS_MAILResponse" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_SendUserSMSEmail_InputMessage">
+    <wsdl:part name="parameters" element="tns:SendUserSMSEmail" />
+  </wsdl:message>
+  <wsdl:message name="IManageUserBal_SendUserSMSEmail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SendUserSMSEmailResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IManageUserBal">
+    <wsdl:operation name="GetList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/GetList" message="tns:IManageUserBal_GetList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/GetListResponse" message="tns:IManageUserBal_GetList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageUser">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ManageUser" message="tns:IManageUserBal_ManageUser_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ManageUserResponse" message="tns:IManageUserBal_ManageUser_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewSMSEmail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ViewSMSEmail" message="tns:IManageUserBal_ViewSMSEmail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ViewSMSEmailResponse" message="tns:IManageUserBal_ViewSMSEmail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LoginCrediantial">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/LoginCrediantial" message="tns:IManageUserBal_LoginCrediantial_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/LoginCrediantialResponse" message="tns:IManageUserBal_LoginCrediantial_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ExecuteQuery">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ExecuteQuery" message="tns:IManageUserBal_ExecuteQuery_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ExecuteQueryResponse" message="tns:IManageUserBal_ExecuteQuery_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ExecuteCUDQuery">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ExecuteCUDQuery" message="tns:IManageUserBal_ExecuteCUDQuery_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ExecuteCUDQueryResponse" message="tns:IManageUserBal_ExecuteCUDQuery_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitor">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/GetVisitor" message="tns:IManageUserBal_GetVisitor_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/GetVisitorResponse" message="tns:IManageUserBal_GetVisitor_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageVisitor">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ManageVisitor" message="tns:IManageUserBal_ManageVisitor_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ManageVisitorResponse" message="tns:IManageUserBal_ManageVisitor_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MngNotficCatgory">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/MngNotficCatgory" message="tns:IManageUserBal_MngNotficCatgory_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/MngNotficCatgoryResponse" message="tns:IManageUserBal_MngNotficCatgory_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewNotficCatgoryDtls">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/ViewNotficCatgoryDtls" message="tns:IManageUserBal_ViewNotficCatgoryDtls_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/ViewNotficCatgoryDtlsResponse" message="tns:IManageUserBal_ViewNotficCatgoryDtls_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDashBoardNotific">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/GetDashBoardNotific" message="tns:IManageUserBal_GetDashBoardNotific_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/GetDashBoardNotificResponse" message="tns:IManageUserBal_GetDashBoardNotific_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CreatePassword">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/CreatePassword" message="tns:IManageUserBal_CreatePassword_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/CreatePasswordResponse" message="tns:IManageUserBal_CreatePassword_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="Get_User_SMS_MAIL">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/Get_User_SMS_MAIL" message="tns:IManageUserBal_Get_User_SMS_MAIL_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/Get_User_SMS_MAILResponse" message="tns:IManageUserBal_Get_User_SMS_MAIL_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SendUserSMSEmail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IManageUserBal/SendUserSMSEmail" message="tns:IManageUserBal_SendUserSMSEmail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IManageUserBal/SendUserSMSEmailResponse" message="tns:IManageUserBal_SendUserSMSEmail_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IManageUserBal" type="tns:IManageUserBal">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetList">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/GetList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageUser">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ManageUser" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewSMSEmail">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ViewSMSEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoginCrediantial">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/LoginCrediantial" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExecuteQuery">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ExecuteQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ExecuteCUDQuery">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ExecuteCUDQuery" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVisitor">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/GetVisitor" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageVisitor">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ManageVisitor" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MngNotficCatgory">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/MngNotficCatgory" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewNotficCatgoryDtls">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/ViewNotficCatgoryDtls" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDashBoardNotific">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/GetDashBoardNotific" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreatePassword">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/CreatePassword" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Get_User_SMS_MAIL">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/Get_User_SMS_MAIL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SendUserSMSEmail">
+      <soap:operation soapAction="http://tempuri.org/IManageUserBal/SendUserSMSEmail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ManageUserBal">
+    <wsdl:port name="BasicHttpBinding_IManageUserBal" binding="tns:BasicHttpBinding_IManageUserBal">
+      <soap:address location="http://localhost/JTDC_Service/ManageUser.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

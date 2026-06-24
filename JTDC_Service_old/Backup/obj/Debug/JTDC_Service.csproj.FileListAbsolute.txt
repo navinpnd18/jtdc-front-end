@@ -1,0 +1,16 @@
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_Service.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_Service.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_BLL.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_BLL_MOBILE.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_Entity.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_PHP.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_DAL.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\MailEngine.dll
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_BLL_MOBILE.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_PHP.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_Entity.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_BLL.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\bin\JTDC_DAL.pdb
+E:\ITA-JTMS_DEV\JTDC_Service\obj\Debug\JTDC_Service.csprojResolveAssemblyReference.cache
+E:\ITA-JTMS_DEV\JTDC_Service\obj\Debug\JTDC_Service.dll
+E:\ITA-JTMS_DEV\JTDC_Service\obj\Debug\JTDC_Service.pdb

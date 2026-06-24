@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="OfflineHotelBookingBLL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOfflineHotelBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOfflineHotelBooking" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOfflineHotelBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOfflineHotelBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_AddOfflineHotelDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddOfflineHotelDetails" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_AddOfflineHotelDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddOfflineHotelDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_CancelHotelBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:CancelHotelBooking" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_CancelHotelBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CancelHotelBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetCancelHotelBooking_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCancelHotelBooking" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetCancelHotelBooking_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCancelHotelBookingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetRestaurantBillDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRestaurantBillDetails" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetRestaurantBillDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRestaurantBillDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GenerateRestaurantBill_InputMessage">
+    <wsdl:part name="parameters" element="tns:GenerateRestaurantBill" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GenerateRestaurantBill_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GenerateRestaurantBillResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetHotelReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelReport" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetHotelReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetHotelRoomDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelRoomDetails" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetHotelRoomDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetHotelRoomDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_AddBlockHotelRooms_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddBlockHotelRooms" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_AddBlockHotelRooms_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddBlockHotelRoomsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetRateBreakUp_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRateBreakUp" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetRateBreakUp_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRateBreakUpResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetDetailsToCancelByDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailsToCancelByDept" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetDetailsToCancelByDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailsToCancelByDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOfflineBookingToCancelByDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOfflineBookingToCancelByDept" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOfflineBookingToCancelByDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOfflineBookingToCancelByDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOverBookingHotelReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOverBookingHotelReport" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetOverBookingHotelReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOverBookingHotelReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetUnitWiseBookingReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnitWiseBookingReport" />
+  </wsdl:message>
+  <wsdl:message name="IOfflineHotelBookingBLL_GetUnitWiseBookingReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetUnitWiseBookingReportResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IOfflineHotelBookingBLL">
+    <wsdl:operation name="GetOfflineHotelBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineHotelBooking" message="tns:IOfflineHotelBookingBLL_GetOfflineHotelBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineHotelBookingResponse" message="tns:IOfflineHotelBookingBLL_GetOfflineHotelBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddOfflineHotelDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/AddOfflineHotelDetails" message="tns:IOfflineHotelBookingBLL_AddOfflineHotelDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/AddOfflineHotelDetailsResponse" message="tns:IOfflineHotelBookingBLL_AddOfflineHotelDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CancelHotelBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/CancelHotelBooking" message="tns:IOfflineHotelBookingBLL_CancelHotelBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/CancelHotelBookingResponse" message="tns:IOfflineHotelBookingBLL_CancelHotelBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCancelHotelBooking">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetCancelHotelBooking" message="tns:IOfflineHotelBookingBLL_GetCancelHotelBooking_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetCancelHotelBookingResponse" message="tns:IOfflineHotelBookingBLL_GetCancelHotelBooking_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRestaurantBillDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetRestaurantBillDetails" message="tns:IOfflineHotelBookingBLL_GetRestaurantBillDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetRestaurantBillDetailsResponse" message="tns:IOfflineHotelBookingBLL_GetRestaurantBillDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GenerateRestaurantBill">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GenerateRestaurantBill" message="tns:IOfflineHotelBookingBLL_GenerateRestaurantBill_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GenerateRestaurantBillResponse" message="tns:IOfflineHotelBookingBLL_GenerateRestaurantBill_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelReport" message="tns:IOfflineHotelBookingBLL_GetHotelReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelReportResponse" message="tns:IOfflineHotelBookingBLL_GetHotelReport_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelRoomDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelRoomDetails" message="tns:IOfflineHotelBookingBLL_GetHotelRoomDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelRoomDetailsResponse" message="tns:IOfflineHotelBookingBLL_GetHotelRoomDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddBlockHotelRooms">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/AddBlockHotelRooms" message="tns:IOfflineHotelBookingBLL_AddBlockHotelRooms_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/AddBlockHotelRoomsResponse" message="tns:IOfflineHotelBookingBLL_AddBlockHotelRooms_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRateBreakUp">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetRateBreakUp" message="tns:IOfflineHotelBookingBLL_GetRateBreakUp_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetRateBreakUpResponse" message="tns:IOfflineHotelBookingBLL_GetRateBreakUp_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailsToCancelByDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetDetailsToCancelByDept" message="tns:IOfflineHotelBookingBLL_GetDetailsToCancelByDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetDetailsToCancelByDeptResponse" message="tns:IOfflineHotelBookingBLL_GetDetailsToCancelByDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOfflineBookingToCancelByDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineBookingToCancelByDept" message="tns:IOfflineHotelBookingBLL_GetOfflineBookingToCancelByDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineBookingToCancelByDeptResponse" message="tns:IOfflineHotelBookingBLL_GetOfflineBookingToCancelByDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOverBookingHotelReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOverBookingHotelReport" message="tns:IOfflineHotelBookingBLL_GetOverBookingHotelReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetOverBookingHotelReportResponse" message="tns:IOfflineHotelBookingBLL_GetOverBookingHotelReport_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetUnitWiseBookingReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetUnitWiseBookingReport" message="tns:IOfflineHotelBookingBLL_GetUnitWiseBookingReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IOfflineHotelBookingBLL/GetUnitWiseBookingReportResponse" message="tns:IOfflineHotelBookingBLL_GetUnitWiseBookingReport_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IOfflineHotelBookingBLL" type="tns:IOfflineHotelBookingBLL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetOfflineHotelBooking">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineHotelBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddOfflineHotelDetails">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/AddOfflineHotelDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelHotelBooking">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/CancelHotelBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCancelHotelBooking">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetCancelHotelBooking" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRestaurantBillDetails">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetRestaurantBillDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GenerateRestaurantBill">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GenerateRestaurantBill" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelReport">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetHotelRoomDetails">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetHotelRoomDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddBlockHotelRooms">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/AddBlockHotelRooms" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRateBreakUp">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetRateBreakUp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailsToCancelByDept">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetDetailsToCancelByDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOfflineBookingToCancelByDept">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetOfflineBookingToCancelByDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOverBookingHotelReport">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetOverBookingHotelReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetUnitWiseBookingReport">
+      <soap:operation soapAction="http://tempuri.org/IOfflineHotelBookingBLL/GetUnitWiseBookingReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="OfflineHotelBookingBLL">
+    <wsdl:port name="BasicHttpBinding_IOfflineHotelBookingBLL" binding="tns:BasicHttpBinding_IOfflineHotelBookingBLL">
+      <soap:address location="http://localhost/JTDC_Service/HotelManagement.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

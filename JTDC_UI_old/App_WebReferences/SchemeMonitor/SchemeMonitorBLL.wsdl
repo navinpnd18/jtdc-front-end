@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="SchemeMonitorBLL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.SchemeMonitor" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ISchemeMonitorBLL_AddScheme_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddScheme" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_AddScheme_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddSchemeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewScheme_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewScheme" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewScheme_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewSchemeResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_AddSchemeAllotment_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddSchemeAllotment" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_AddSchemeAllotment_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddSchemeAllotmentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewSchemeAllotment_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewSchemeAllotment" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewSchemeAllotment_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewSchemeAllotmentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_AddStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddStatus" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_AddStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewStatus_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewStatus" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewStatus_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:ViewReport" />
+  </wsdl:message>
+  <wsdl:message name="ISchemeMonitorBLL_ViewReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ViewReportResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ISchemeMonitorBLL">
+    <wsdl:operation name="AddScheme">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddScheme" message="tns:ISchemeMonitorBLL_AddScheme_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddSchemeResponse" message="tns:ISchemeMonitorBLL_AddScheme_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewScheme">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewScheme" message="tns:ISchemeMonitorBLL_ViewScheme_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewSchemeResponse" message="tns:ISchemeMonitorBLL_ViewScheme_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddSchemeAllotment">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddSchemeAllotment" message="tns:ISchemeMonitorBLL_AddSchemeAllotment_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddSchemeAllotmentResponse" message="tns:ISchemeMonitorBLL_AddSchemeAllotment_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewSchemeAllotment">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewSchemeAllotment" message="tns:ISchemeMonitorBLL_ViewSchemeAllotment_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewSchemeAllotmentResponse" message="tns:ISchemeMonitorBLL_ViewSchemeAllotment_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddStatus" message="tns:ISchemeMonitorBLL_AddStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/AddStatusResponse" message="tns:ISchemeMonitorBLL_AddStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewStatus">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewStatus" message="tns:ISchemeMonitorBLL_ViewStatus_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewStatusResponse" message="tns:ISchemeMonitorBLL_ViewStatus_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ViewReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewReport" message="tns:ISchemeMonitorBLL_ViewReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ISchemeMonitorBLL/ViewReportResponse" message="tns:ISchemeMonitorBLL_ViewReport_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ISchemeMonitorBLL" type="tns:ISchemeMonitorBLL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="AddScheme">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/AddScheme" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewScheme">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/ViewScheme" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddSchemeAllotment">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/AddSchemeAllotment" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewSchemeAllotment">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/ViewSchemeAllotment" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddStatus">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/AddStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewStatus">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/ViewStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ViewReport">
+      <soap:operation soapAction="http://tempuri.org/ISchemeMonitorBLL/ViewReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SchemeMonitorBLL">
+    <wsdl:port name="BasicHttpBinding_ISchemeMonitorBLL" binding="tns:BasicHttpBinding_ISchemeMonitorBLL">
+      <soap:address location="http://localhost/JTDC_Service/SchemeMonitor.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

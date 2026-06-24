@@ -1,0 +1,114 @@
+﻿#region Page Info
+//**********************************************************************************************
+// File Name             : RptShoppingComplexPaymentSchedulePopUp.aspx.cs
+// Description           : To view Payment Schedule Details of a particular Agreement
+
+// Created by            : Gaytri Prasad Das
+// Created on            : 20-Apr-2016
+// Modification History  :
+//                           <CR no.>                      <Date>             <Modified by>                    <Modification Summary>' 
+// Procedures Used       : USP_JTDC_PRO_MIS_REPORT
+// **********************************************************************************************'*****************
+#endregion
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using CommonService;
+using PropertyManagement;
+using System.ServiceModel;
+using System.Globalization;
+using System.Collections;
+using System.Diagnostics;
+using System.IO;
+using System.IO.Compression;
+
+public partial class PropertyMgmt_RptShoppingComplexPaymentSchedulePopUp : System.Web.UI.Page
+{
+    protected void Page_Init(object sender, EventArgs e)
+    {
+
+        Page.ViewStateUserKey = Session.SessionID;
+
+    }
+    #region "Page Load Event"
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        FillGridView();
+    }
+    #endregion
+    #region "Fill Payemnt Schedule GridView"
+    private void FillGridView()
+    {
+        ShopPaymentConfig objShopPrpty = new ShopPaymentConfig();
+        List<ClsShopPropertyDtls> objLst = new List<ClsShopPropertyDtls>();
+        try
+        {
+            objShopPrpty.Action = "SAS";
+            objShopPrpty.PaymentConfigId = Convert.ToInt32(Request.QueryString["ConFgDtlId"].ToString());
+            using (PropertyManageBLClient proxy = new PropertyManageBLClient())
+            {
+                objLst = proxy.ViewShoppingComplxMisDtls(objShopPrpty);
+            }
+            if (objLst.Count != 0)
+            {
+
+                lblShopComplx.Text = objLst[0].ConfigDtls[0].DueDate;
+                lblShopNo.Text = objLst[0].ConfigDtls[0].ShopNo;
+                lblShopOwner.Text = objLst[0].ConfigDtls[0].ShopOwnerName;
+                lblAgrmntPrd.Text = objLst[0].ConfigDtls[0].AgreementPeriod;
+                lblShopArea.Text = objLst[0].ConfigDtls[0].ShopArea.ToString();
+                lblRntPerSqrFt.Text = objLst[0].ConfigDtls[0].RentPerSqrFeet.ToString();
+                lblPymntFrqncy.Text = objLst[0].ConfigDtls[0].PaymentFrequency;
+                if (objLst[0].ConfigDtls[0].LatePaymentInterestType == 1)
+                {
+                    lblLatePymntIntrstTyp.Text = "Monthly";
+                }
+                else
+                {
+                    lblLatePymntIntrstTyp.Text = "Yearly";
+                }
+                lblLatePymntIntrst.Text = objLst[0].ConfigDtls[0].LatePaymentInterestPrcnt.ToString();
+                lblSrvcTax.Text = objLst[0].ConfigDtls[0].ServiceTax.ToString();
+                lblAnualIncrmnt.Text = objLst[0].ConfigDtls[0].AnnualIncrement.ToString();
+                if (objLst[0].ConfigDtls[0].AutoAlertType == 1)
+                {
+                    lblAutoAlrt.Text = "Yes";
+                    lblDaysAlrt.Visible = true;
+                    divDaysAlrt.Visible = true;
+                    lblAlrtBfrDys.Text = objLst[0].ConfigDtls[0].AlertBeforeDays.ToString();
+                }
+                else
+                {
+                    lblAutoAlrt.Text = "No";
+                    lblDaysAlrt.Visible = false;
+                    divDaysAlrt.Visible = false;
+                    lblAlrtBfrDys.Text = "";
+                }
+                lblheading.Text = "Payment Schedule details From " + objLst[0].ConfigDtls[0].AgreementPeriod + " (As on Agreement Start Date)";
+                grdPaymentScdulDtls.DataSource = objLst[0].PaymentScheduleDtls;
+                grdPaymentScdulDtls.DataBind();
+            }
+            else
+            {
+                grdPaymentScdulDtls.DataSource = null;
+                grdPaymentScdulDtls.DataBind();
+
+            }
+
+        }
+        catch (Exception ex)
+        {
+            throw new Exception(ex.Message);
+        }
+        finally
+        {
+            objShopPrpty = null;
+            objLst = null;
+        }
+
+    }
+    #endregion
+}

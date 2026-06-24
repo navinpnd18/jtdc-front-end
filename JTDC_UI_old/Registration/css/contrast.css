@@ -1,0 +1,12 @@
+body {background-color:#000; color:#FFF;}
+#partner-sec {background-color:#000; color:#FFF;}
+a {color:#FFED00;}
+.navigation {color:#FFF;}
+.bg-ltgary {background-color:#000; color:#FFF;}
+.bg-white {
+    background-color: #505050;
+}
+.language_chng .bg-white {
+    background-color: #FFF;
+}
+.bg-white:hover {background-color:transparent !important;}

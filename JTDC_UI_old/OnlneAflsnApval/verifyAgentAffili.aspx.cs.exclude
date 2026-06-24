@@ -1,0 +1,25 @@
+﻿//**********************************************************************************************
+// File Name             : verifyAgentAffili.aspx.cs
+// Description           : This page verify Agent Affiliation detail
+// Created by            :  Subhashree Chinaray
+// Created on            :  14/08/2017
+// Modification History  :
+//                           <CR no.>                      <Date>             <Modified by>                    <Modification Summary>' 
+//Function Name          : 
+// Procedures Used       :  USP_JTDC_AFF_VIEW_AGENT_AFFILIATION_DETAILS
+// **********************************************************************************************'*****************
+//#endregion
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+
+public partial class OnlneAflsnApval_verifyAgentAffili : System.Web.UI.Page
+{
+    protected void Page_Load(object sender, EventArgs e)
+    {
+
+    }
+}

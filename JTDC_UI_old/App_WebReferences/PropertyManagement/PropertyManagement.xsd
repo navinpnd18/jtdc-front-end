@@ -1,0 +1,592 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/PropertyManagement.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:element name="MngLeaseLicense">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPrpty" nillable="true" type="q1:LeaseProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngLeaseLicenseResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngLeaseLicenseResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLesseeDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPrpty" nillable="true" type="q2:LeaseProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLesseeDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewLesseeDtlsResult" nillable="true" type="q3:ArrayOfLeaseProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngLeasePaymentConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPymntPrpty" nillable="true" type="q4:LeasePaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngLeasePaymentConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngLeasePaymentConfigResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPaymentConfigDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPymntPrpty" nillable="true" type="q5:LeasePaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPaymentConfigDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewPaymentConfigDtlsResult" nillable="true" type="q6:ArrayOfClsLeasePropertyDtls" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTaxValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPymntPrpty" nillable="true" type="q7:LeasePaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTaxValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetTaxValueResult" nillable="true" type="q8:ArrayOfGenerateXMLDetails" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLeasePropertyDueMsgAlrtDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPrptyMsgAlrt" nillable="true" type="q9:MessageAlert" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLeasePropertyDueMsgAlrtDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewLeasePropertyDueMsgAlrtDtlsResult" nillable="true" type="q10:ArrayOfMessageAlert" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyManage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objProperty" nillable="true" type="q11:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyManageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewPropertyManageResult" nillable="true" type="q12:ArrayOfManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPropertyDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objProperty" nillable="true" type="q13:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddPropertyDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddPropertyDetailsResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewFacilityMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objFacility" nillable="true" type="q14:FacilityMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewFacilityMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewFacilityMasterResult" nillable="true" type="q15:ArrayOfFacilityMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddFacilityMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objFacility" nillable="true" type="q16:FacilityMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddFacilityMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddFacilityMasterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewDhabaFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objFacility" nillable="true" type="q17:DhabaFoodItemTag" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewDhabaFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewDhabaFoodItemResult" nillable="true" type="q18:ArrayOfDhabaFoodItemTag" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddDhabaFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objFacility" nillable="true" type="q19:DhabaFoodItemTag" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddDhabaFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddDhabaFoodItemResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManagePropertyDocument">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objDocument" nillable="true" type="q20:UploadDocument" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManagePropertyDocumentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManagePropertyDocumentResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyDocument">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objProperty" nillable="true" type="q21:UploadDocument" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyDocumentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewPropertyDocumentResult" nillable="true" type="q22:ArrayOfUploadDocument" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewHotelRoomConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objHotelRoomConfig" nillable="true" type="q23:HotelRoomConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewHotelRoomConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewHotelRoomConfigResult" nillable="true" type="q24:ArrayOfHotelRoomConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRoomConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objRoomConfig" nillable="true" type="q25:HotelRoomConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddRoomConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddRoomConfigResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewHotelTariffConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objHotelTariffConfig" nillable="true" type="q26:HotelTariffConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewHotelTariffConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewHotelTariffConfigResult" nillable="true" type="q27:ArrayOfHotelTariffConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTariffConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objTariffConfig" nillable="true" type="q28:HotelTariffConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddTariffConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddTariffConfigResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewCancellationPolicy">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPolicy" nillable="true" type="q29:CancellationPolicy" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewCancellationPolicyResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewCancellationPolicyResult" nillable="true" type="q30:ArrayOfCancellationPolicy" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddCancellationPolicy">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPolicy" nillable="true" type="q31:CancellationPolicy" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddCancellationPolicyResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddCancellationPolicyResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCustomerReview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objCust" nillable="true" type="q32:CustomerReviewE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCustomerReviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetCustomerReviewResult" nillable="true" type="q33:ArrayOfCustomerReviewE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddCustomerReview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objCustR" nillable="true" type="q34:CustomerReviewE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AddCustomerReviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="AddCustomerReviewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageUpdateHotelProfile">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objProperty" nillable="true" type="q35:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ManageUpdateHotelProfileResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ManageUpdateHotelProfileResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetUpdateHotelProfile">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objProperty" nillable="true" type="q36:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetUpdateHotelProfileResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetUpdateHotelProfileResult" nillable="true" type="q37:ArrayOfManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotlOcupncyData">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPrpty" nillable="true" type="q38:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotlOcupncyDataResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetHotlOcupncyDataResult" nillable="true" type="q39:ArrayOfManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBookingHistory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objBook" nillable="true" type="q40:BookingHistoryE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBookingHistoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q41="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetBookingHistoryResult" nillable="true" type="q41:ArrayOfBookingHistoryE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelBookingPayment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q42="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objBook" nillable="true" type="q42:BookingHistoryE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelBookingPaymentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q43="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetHotelBookingPaymentResult" nillable="true" type="q43:ArrayOfAmount" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelBookingRoom">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q44="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objBook" nillable="true" type="q44:BookingHistoryE" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHotelBookingRoomResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q45="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetHotelBookingRoomResult" nillable="true" type="q45:ArrayOfRoom" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CancelCounterBooking">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q46="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPrpty" nillable="true" type="q46:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CancelCounterBookingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q47="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="CancelCounterBookingResult" nillable="true" type="q47:ArrayOfManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLeasedProperty">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q48="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="foLeasedPropertyModel" nillable="true" type="q48:LeasedPropertyModel" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLeasedPropertyResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveLeasedPropertyResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLeasedPropertyDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fiPropertyId" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLeasedPropertyDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q49="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetLeasedPropertyDtlsResult" nillable="true" type="q49:ArrayOfLeasedPropertyModel" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSchedule">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fiPropertyId" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetScheduleResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q50="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetScheduleResult" nillable="true" type="q50:ArrayOfLeasedPropertyModel.Schedule" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLeasedPropertyDtlsByPropertyId">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fiPropertyId" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLeasedPropertyDtlsByPropertyIdResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q51="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetLeasedPropertyDtlsByPropertyIdResult" nillable="true" type="q51:LeasedPropertyDls" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyMisDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q52="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objPrpty" nillable="true" type="q52:ManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewPropertyMisDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q53="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewPropertyMisDtlsResult" nillable="true" type="q53:ArrayOfManageProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLeasePropertyMisDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q54="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objLeasPymntPrpty" nillable="true" type="q54:LeasePaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewLeasePropertyMisDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q55="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewLeasePropertyMisDtlsResult" nillable="true" type="q55:ArrayOfClsLeasePropertyDtls" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShoppingComplxMisDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q56="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopPymntPrpty" nillable="true" type="q56:ShopPaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShoppingComplxMisDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q57="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewShoppingComplxMisDtlsResult" nillable="true" type="q57:ArrayOfClsShopPropertyDtls" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShop">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q58="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopComplx" nillable="true" type="q58:ShoppingComplex" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShopResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngShopResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShopDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q59="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopComplx" nillable="true" type="q59:ShoppingComplex" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShopDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q60="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewShopDtlsResult" nillable="true" type="q60:ArrayOfShoppingComplex" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShopOwnerShip">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q61="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopComplx" nillable="true" type="q61:ShoppingComplex" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShopOwnerShipResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngShopOwnerShipResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShopPaymentConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q62="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopPymntPrpty" nillable="true" type="q62:ShopPaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MngShopPaymentConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MngShopPaymentConfigResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShopPaymentConfigDtls">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q63="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopPymntPrpty" nillable="true" type="q63:ShopPaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ViewShopPaymentConfigDtlsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q64="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="ViewShopPaymentConfigDtlsResult" nillable="true" type="q64:ArrayOfClsShopPropertyDtls" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetShopTaxValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q65="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="objShopPymntPrpty" nillable="true" type="q65:ShopPaymentConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetShopTaxValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q66="http://schemas.datacontract.org/2004/07/JTDC_Entity" minOccurs="0" name="GetShopTaxValueResult" nillable="true" type="q66:ArrayOfGenerateShopXMLDetails" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

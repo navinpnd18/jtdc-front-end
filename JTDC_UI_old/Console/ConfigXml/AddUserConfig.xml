@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<PageConfig>
+  <DomainUser Name="DomainUser" Value="True" />
+  <OfficeType Name="OfficeType" Value="True" />
+  <ProbComp Name="ProbComp" Value="True" />
+  <Grade Name="Grade" Value="True" />
+  <SuperPrevil Name="SuperPrevil" Value="True" />
+  <Attendance Name="Attendance" Value="True" />
+  <Payroll Name="Payroll" Value="True" />
+  <EPF Name="EPF" Value="True" />
+  <Telephone Name="Telephone" Value="True" />
+  <Mobile Name="Mobile" Value="True" />
+  <PAddr Name="PAddr" Value="True" />
+  <RA Name="RA" Value="True" />
+</PageConfig>

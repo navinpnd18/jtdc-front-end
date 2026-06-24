@@ -1,0 +1,529 @@
+﻿<%--'******************************************************************************
+' File Name             :   DefaultMaster.Master
+' Description           :   Master Page
+' Created by            :   
+' Created On            :   
+' Modification History  :
+'                           <CR no.>                      <Date>                <Modified by>                        <Modification Summary>'                                                         
+'
+' Register File Name    :   header.ascx,left_panel.ascx,footer.ascx
+' Style sheet           :   bootstrap.min.css,font-awesome.min.css,ace.min.css,custom.css,ace-skins.min.css,ace-rtl.min.css
+' JavaScript            :   jquery-1.10.2.min.js,kcounter.js,jquery-ui.min.js,ace-extra.min.js,custom.js,loadComponent.js,bootstrap.min.js
+'**************************************************************************************/--%>
+
+<%@ master language="C#" autoeventwireup="true" inherits="DefaultMaster, App_Web_defaultmaster.master.cdcab7d2" %>
+
+<%@ Register Assembly="AjaxControlToolkit" Namespace="AjaxControlToolkit" TagPrefix="cc1" %>
+<!DOCTYPE html>
+<script runat="server">
+
+    protected void hdnBtn_ValueChanged(object sender, EventArgs e)
+    {
+
+    }
+</script>
+
+<html lang="en">
+<head>
+    <style type="text/css">
+        body {
+            font-family: Arial;
+            font-size: 10pt;
+            margin-top: 2;
+        }
+
+        .modalBackground {
+            background-color: Black;
+            filter: alpha(opacity=60);
+            opacity: 0.6;
+        }
+
+        .modalPopup {
+            background-color: #FFFFFF;
+            width: 400px;
+            height: 150px;
+            border: 3px solid #ec4444;
+            border-radius: 12px;
+            padding: 0;
+        }
+
+            .modalPopup .header {
+                background-color: #ec4444;
+                height: 30px;
+                color: White;
+                line-height: 30px;
+                text-align: center;
+                font-weight: bold;
+                border-top-left-radius: 6px;
+                border-top-right-radius: 6px;
+                padding-top: 0px;
+                margin-top: 0;
+            }
+
+            .modalPopup .body {
+                padding: 10px;
+                min-height: 50px;
+                text-align: center;
+                font-weight: bold;
+            }
+
+            .modalPopup .footer {
+                padding: 0px;
+            }
+
+            .modalPopup .yes, .modalPopup .no {
+                height: 23px;
+                color: White;
+                line-height: 23px;
+                text-align: center;
+                font-weight: bold;
+                cursor: pointer;
+                border-radius: 4px;
+            }
+
+            .modalPopup .yes {
+                background-color: #ec4444;
+                border: 1px solid #0DA9D0;
+            }
+
+            .modalPopup .no {
+                background-color: #ec4444;
+                border: 1px solid #5C5C5C;
+            }
+    </style>
+    <%
+        string btn = Request.QueryString["btn"];
+        string tab = Request.QueryString["tab"];
+        string linkm = Request.QueryString["linkm"];
+        string linkn = Request.QueryString["linkn"];
+        this.ContentPageNm.Value = this.mainContent.Page.GetType().FullName;
+        this.GID.Value = linkm;
+        this.PID.Value = linkn;
+    %>
+    <title>Dashboard - Jharkhand Tourism Development Corporation Ltd.</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta content="utf-8" />
+    <meta name="description" content="overview &amp; stats" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <!--HEADER BEGINS-->
+    <!--[if lte IE 8]>
+    <script src="~/js/html5shiv.js"></script>
+    <script src="~/js/respond.min.js"></script>
+<![endif]-->
+    <!-- bootstrap & fontawesome -->
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/font-awesome.min.css")%>" />
+    <!-- text fonts -->
+    <link type='text/css' href='http://fonts.googleapis.com/css?family=Open+Sans:300,400,400italic,600'
+        rel='stylesheet'>
+    <!-- ace styles -->
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/bootstrap.min.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/ace.min.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/ace-skins.min.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/datepicker.min.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/bootstrap-timepicker.min.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/style.css")%>" />
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/css/custom.css")%>" />
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/jquery-1.10.2.min.js")%>"></script>
+    <%-- <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/jquery-3.0.0.min.js")%>"></script>--%>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/bootstrap.min.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/bootstrap-datepicker.min.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/bootstrap-timepicker.min.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/jQuery.print.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/custom.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/loadComponent.js")%>"></script>
+    <link type="text/css" rel="stylesheet" href="<%=Page.ResolveUrl("~/chosen/chosen.css")%>" />
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/chosen/chosen.jquery.min.js")%>"></script>
+    <script type="text/javascript" language="javascript">
+        var MasterTitle = "";
+
+    </script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="no-skin">
+    <%--  <h1>
+        Session Idle:&nbsp;<span id="secondsIdle"></span>&nbsp;seconds.</h1>--%>
+    <form id="Form1" runat="server">
+        <div id="navbar" class="navbar navbar-default">
+            <div class="navbar-container" id="navbar-container">
+                <button type="button" class="navbar-toggle menu-toggler pull-left" id="menu-toggler">
+                    <span class="sr-only">Toggle sidebar</span> <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                </button>
+                <div class="navbar-header pull-left mrgn_020">
+                    <a class="navbar-brand">
+                        <img src="../img/jtdclogo.png" height="60" />
+                    </a>
+                </div>
+                <div class="pull-left text_logo">
+                    <h1>Jharkhand Tourism Development Corporation Ltd.</h1>
+                    <small>Govt. of Jharkhand</small>
+                </div>
+                <div class="navbar-buttons navbar-header pull-right" role="navigation">
+                    <ul class="nav ace-nav hdrUser-nav">
+                        <li class="light-blue"><a data-toggle="dropdown" href="javascript: void(0);" class="dropdown-toggle">
+                            <i class="fa fa-cog"></i>
+                            <%--<span class="user-info"><small>Welcome, Administration </small></span>--%><i
+                                class="fa fa-angle-down"></i></a>
+                            <ul class="user-menu dropdown-menu-right dropdown-menu dropdown-caret dropdown-close">
+                                <%--<li><a href="<%=Page.ResolveUrl("~/ChangePassword.aspx")%>"><i class="ace-icon fa fa-key"></i>Change Password </a></li>--%>
+                                <li><a href="<%=Page.ResolveUrl("~/Dashboard/ChangePassword.aspx?linkm=0&linkn=0")%>"><i class="ace-icon fa fa-key"></i>Change Password </a></li>
+                                <li id="liAdminConsole" runat="server"><a href="../Console/AdminDefault.aspx?dwXb=<%=Session["RandomNo"]%>"><i class="ace-icon fa fa-user"></i>Admin Console </a></li>
+                            </ul>
+                        </li>
+                        <li class="light-blue drak-bg"><a href="<%=Page.ResolveUrl("~/Logout.aspx")%>" title="Logout">
+                            <i class="fa fa-power-off"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!--MAIN CONTAINER BEGINS-->
+        <div class="main-container" id="main-container">
+            <!--LEFT PANNEL BEGINS-->
+            <div id="sidebar" class="sidebar responsive">
+                <div class="sidebar-toggle sidebar-collapse" id="sidebar-collapse">
+                    <i class="ace-icon fa fa-outdent" data-icon1="ace-icon fa fa-outdent" data-icon2="ace-icon fa fa-indent"></i>
+                </div>
+                <div class="widget">
+                    <div class="widget-body">
+                        <div class="userinfo">
+                            <div class="avatar" title='<%=strTitle %>'>
+                                <%-- <img src="../img/noimage.jpg" class="img-responsive img-circle">--%>
+                                <img runat="server" id="ImgPath" src="" class="img-responsive img-circle" alt="" />
+                            </div>
+                            <div class="info">
+                                <span class="username">Welcome</span><br />
+                                <span class="useremail">
+                                    <%=strLogdInUsrName%></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <ul class="nav nav-list leftNavbar" style="top: 0px;">
+                    <asp:Literal ID="litMenuStr" runat="server"></asp:Literal>
+                </ul>
+            </div>
+            <!--MAIN CONTENT BEGINS-->
+            <div class="main-content">
+                <!--NAVIGATION BEGINS-->
+                <div class="breadcrumbs" id="breadcrumbs">
+                    <ul class="breadcrumb" id="navigation">
+                    </ul>
+                </div>
+                <div class="page-content">
+                    <div class="row">
+                        <div class="col-xs-12">
+                            <div class="page-header pull-left">
+                                <h1 id="title"></h1>
+                            </div>
+                            <div class="srvc_hdr_nav pull-right" id="myButton">
+                            </div>
+                            <div class="clearfix">
+                            </div>
+                            <!-- PAGE CONTENT BEGINS -->
+                            <div class="top_tab_container" id="myTab">
+                                <div id="tblControl" runat="server">
+                                    <asp:HiddenField ID="hdnBtn" runat="server" OnValueChanged="hdnBtn_ValueChanged" />
+                                    <asp:HiddenField ID="hdnTabVal" runat="server" />
+                                    <asp:HiddenField ID="hdnTime" runat="server" />
+                                    <asp:HiddenField ID="ContentPageNm" runat="server" />
+                                    <asp:HiddenField ID="GID" runat="server" />
+                                    <asp:HiddenField ID="PID" runat="server" />
+                                </div>
+                            </div>
+                            <div id="loadComponents">
+                            </div>
+                            <div class="hr hrLine">
+                            </div>
+                            <asp:ScriptManager ID="ScriptManager1" runat="server" EnablePageMethods="true">
+                            </asp:ScriptManager>
+                            <asp:UpdatePanel runat="server" ID="UPNL">
+                                <ContentTemplate>
+                                    <script type="text/javascript">
+
+                          
+                                    </script>
+                                    <asp:ContentPlaceHolder ID="mainContent" runat="server">
+                                    </asp:ContentPlaceHolder>
+                                </ContentTemplate>
+                            </asp:UpdatePanel>
+                        </div>
+                    </div>
+                </div>
+                <!-- FOOTER  AREA BEGINS-->
+                <a href="#" id="btn-scroll-up" class="btn-scroll-up btn btn-sm btn-inverse" style="position: fixed!important; right: 2px!important; bottom: 2px!important;"><i class="ace-icon fa fa-angle-double-up icon-only bigger-110"></i></a>
+                <div class="footer">
+                    <div class="footer-inner">
+                        <div class="footer-content">
+                            <span id="copy"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Large Modal Window Panel -->
+        <div class="modal fade bs-example-modal" id="pageModal" tabindex="-1" role="dialog"
+            aria-labelledby="myModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <img src="<%=Page.ResolveUrl("~/img/jtdc-logo-new.png")%>" width="250" class="pull-left"
+                            alt="" />
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">
+                            &times;</button>
+                        <div class="clearfix">
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                    </div>
+                    <%--<div class="modal-footer"></div>--%>
+                </div>
+            </div>
+        </div>
+        <!-- Large Modal Window Panel -->
+        <div class="modal fade bs-example-modal-lg" id="pageModal-md" tabindex="-1" role="dialog"
+            aria-labelledby="myModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <img src="<%=Page.ResolveUrl("~/img/jtdc-logo-new.png")%>" width="250" class="pull-left"
+                            alt="" />
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">
+                            &times;</button>
+                        <div class="clearfix">
+                        </div>
+                    </div>
+                    <div class="modal-body">
+                    </div>
+                    <%--<div class="modal-footer"></div>--%>
+                </div>
+            </div>
+        </div>
+        <asp:LinkButton ID="lnkFake" runat="server" />
+        <cc1:ModalPopupExtender ID="mpeTimeout" BehaviorID="mpeTimeout" runat="server" PopupControlID="pnlPopup"
+            TargetControlID="lnkFake" OkControlID="btnYes" CancelControlID="btnNo" BackgroundCssClass="modalBackground"
+            OnOkScript="CurrSession()" OnCancelScript="ResetSession()">
+        </cc1:ModalPopupExtender>
+        <asp:Panel ID="pnlPopup" runat="server" CssClass="modalPopup" Style="display: none">
+            <div class="header">
+                Session Expiring!
+            </div>
+            <div class="body">
+                <div class="text-center">
+                    Your Session will expire in&nbsp;<span id="seconds"></span>&nbsp;seconds.<br />
+                </div>
+                <div class="text-center">
+                    Do you want to stay with current session ?
+                </div>
+                <br />
+                <asp:Button ID="btnYes" runat="server" Text="Yes" CssClass="yes" />
+                <asp:Button ID="btnNo" runat="server" Text="No" CssClass="no" />
+                <asp:Button ID="Button1" Style="display: none;" runat="server" Text="No" CssClass="no" />
+            </div>
+        </asp:Panel>
+        <script type="text/javascript">
+            function SessionExpireAlert(timeout) {
+                var seconds = timeout / 1000;
+                //            document.getElementsByName("secondsIdle").innerHTML = seconds;
+                document.getElementsByName("seconds").innerHTML = seconds;
+                setInterval(function () {
+                    seconds--;
+                    document.getElementById("seconds").innerHTML = seconds;
+                    //               document.getElementById("secondsIdle").innerHTML = seconds;
+                }, 1000);
+                setTimeout(function () {
+                    //Show Popup before 20 seconds of timeout.
+                    $find("mpeTimeout").show();
+                }, timeout - 20 * 1000);
+                setTimeout(function () {
+                    var WebsiteUrl = location.protocol + '//' + location.host;
+                    //window.location = "http://localhost/JTDC_UI/SessionTimeout.aspx";
+                    window.location = WebsiteUrl + "/JTDCPORTAL/SessionTimeout.aspx";
+                    //window.location = "Logout.aspx";
+                }, timeout);
+            };
+            function CurrSession() {
+                //Redirect to refresh Session.
+                document.getElementById("Button1").click();
+            }
+            function ResetSession() {
+                //Redirect to refresh Session.
+                var WebsiteUrl = location.protocol + '//' + location.host;
+
+                //window.location = "http://localhost/JTDC_UI/Logout.aspx"; 
+                window.location = WebsiteUrl + "/JTDCPORTAL/Logout.aspx";
+            }
+        </script>
+    </form>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/ace.min.js")%>"></script>
+    <script type="text/javascript" src="<%=Page.ResolveUrl("~/js/ace-extra.min.js")%>"></script>
+    <script type="text/javascript">
+
+        $(document).ready(function () {
+
+            configButton();
+            configTab();
+            //debugger;
+
+            //  alert(document.getElementById('GID').value);
+            var id1 = document.getElementById('GID').value;
+            id1 = id1 + "0"
+            //  alert(id1);
+            //alert(document.getElementById(id1).innerText);
+            // alert(document.getElementById('PID').value);
+
+            var id2 = document.getElementById('PID').value;
+            //id2 = id2 + "0"
+            id2 = id2
+            //alert(document.getElementById(id2).innerText);
+
+            var PageNM = document.getElementById('ContentPageNm').value.split("_");
+
+            var GID = document.getElementById('GID').value;
+            var PID = document.getElementById('PID').value;
+            var FolderNm = PageNM[PageNM.length - 2];
+            //   alert(FolderNm);
+            if ((document.getElementById('ContentPageNm').value.indexOf("changepassword")) > 0) {
+                loadNavigation('dashboard', 'dashboard', 'slHMMaster', "Change Password", '', '');
+            }
+            else if ((document.getElementById('ContentPageNm').value.indexOf("dashboard")) > 0) {
+                loadNavigation('dashboard', 'dashboard', 'slHMMaster', "Dashboard", '', '');
+            }
+            else {
+                loadNavigation(FolderNm, GID, PID, document.getElementById(id1).innerText, document.getElementById(id2).innerText, MasterTitle); //document.getElementById(id2).innerText
+            }
+
+            $.fillCopyright('copy', 'JTDC');
+
+        });
+
+        $('.timepicker1').timepicker();
+
+        $(function () {
+            try {
+                ace.settings.check('sidebar', 'collapsed');
+            } catch (e) { }
+        });
+
+
+        $('.date-picker').datepicker({
+            autoclose: true,
+            todayHighlight: true
+        });
+
+
+    </script>
+    <script type="text/javascript" language="javascript">
+        var RedURL;
+        var activeTab;
+        var activeButton;
+
+
+
+
+        function configButton() {
+            //debugger;
+            var i;
+            var strRetVal = document.getElementById('hdnBtn').value;
+
+            var Arr = new Array();
+            var button = document.getElementById('myButton');
+
+            ul = document.createElement('ul')
+
+            Arr = strRetVal.split('|');
+            var Btn = Arr[0].split(',');
+            RedURL = Btn[0];
+
+                <%
+        if (btn == "")
+        {
+                %>
+	           window.location.href = RedURL;
+                <%
+        }
+                %>
+
+
+	           for (i = 0; i < Arr.length - 1; i++) {
+	               var Vals = Arr[i].split(',');
+
+	               li = document.createElement('li')
+	               li.innerHTML = '<a class="btn btn-info btn-sm" style="margin-right: 1px;" href=' + Vals[0] + '>' + Vals[2] + '</a>';
+	               li.setAttribute("id", Vals[1]);
+	               ul.appendChild(li);
+	           }
+
+	           button.appendChild(ul);
+	           var buttons = button.getElementsByTagName('li')
+
+	           for (i = 0; i < buttons.length; i++) {
+
+	               if (buttons[i].id == '<%=btn%>') {
+
+	                    activeButton = i;
+
+	                    buttons[activeButton].className = "btnActive";
+
+	                }
+	            }
+            }
+
+            function configTab() {
+                //debugger;
+                var i;
+                var strRetVal = document.getElementById('hdnTabVal').value;
+                var Arr1 = new Array();
+
+                var tab = document.getElementById('myTab');
+
+                ul = document.createElement('ul');
+                Arr1 = strRetVal.split('|');
+                var Tab = Arr1[0].split(',');
+
+                   <%
+        if (btn != "" && tab == "")
+        {
+
+                %>
+	       window.location.href += "&tab=" + Tab[1];
+                <%
+        }
+                %>
+
+
+
+	       for (i = 0; i < Arr1.length - 1; i++) {
+	           var Vals = Arr1[i].split(',');
+	           li = document.createElement('li');
+	           li.innerHTML = '<a href=' + Vals[0] + ' class="btn btn-info">' + Vals[2] + '</a><div></div>';
+	           li.setAttribute("id", Vals[1]);
+	           ul.appendChild(li);
+	       }
+	       var iil = document.createElement('li');
+	       iil.innerHTML = '<a href="#" class="btn btn-info">' + $('#hdnTime').val() + '</a><div></div>';
+	       //ul.appendChild(iil);
+	       tab.appendChild(ul);
+
+
+	       var tabs = tab.getElementsByTagName('li')
+	       for (j = 0; j < tabs.length; j++) {
+	           if (tabs[j].id == '<%=tab%>') {
+
+		                activeTab = j;
+		                tabs[activeTab].className = "active";
+		            }
+		        }
+
+            }
+            function ToRedirect() {
+                window.location.href = RedURL;
+
+                return false;
+            }
+            //      $(function() {
+            //  $("form:not(.filter) :input:visible:enabled:first").focus();
+            //});
+    </script>
+</body>
+</html>

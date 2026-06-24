@@ -1,0 +1,13 @@
+[USP_JTDC_HM_OFFLINE_HOTELBOOKING_VIEW]
+
+[T_ADM_ACCOUNT_LOCK]
+create passord through md5 and change it to upper case 
+update M_POR_User set vchPassWord='300dda5553bced277e64d0c52d293fce' where intUserId=5 and vchUserName='gmjtdc'
+update M_POR_User set vchPassWord='300DDA5553BCED277E64D0C52D293FCE' where intUserId=5 and vchUserName='gmjtdc'
+select * from M_JTDC_USER_UserRegistration
+select intWAttemp * from M_POR_User where vchUsername like '%m%'
+RajivRanjan
+update M_POR_User set vchPassWord='' where intUserId=5 
+select * from [T_ADM_ACCOUNT_LOCK]
+rajivranjan
+select Upper('300dda5553bced277e64d0c52d293fce')

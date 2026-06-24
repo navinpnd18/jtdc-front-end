@@ -1,0 +1,174 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Text;
+using System.Security.Cryptography;
+using proxyHotelBooking;
+
+public partial class WebPortal_Payment_PaymentResponse : System.Web.UI.Page
+{
+    String hash = String.Empty;
+    string strMessage = string.Empty;
+    string strTxnReferenceNo = string.Empty;
+    string strBankReferenceNo = string.Empty;
+    string strTxnAmount = string.Empty;
+    string strTxnStatus = string.Empty;
+    string strReqId = string.Empty;
+    string fpath = string.Empty;
+    string strMSG = string.Empty;
+    //string strTxnDate;
+    string msg = null;
+    //PaymentDetails objPay = new PaymentDetails();
+    //HotelBooking_BLLClient proxy = null;
+
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        try
+        {
+            //strMSG = Request.Form["msg"].ToString();
+            //lbl.Text = strMSG;
+            lblMessage.Text = "Transaction Sucess";
+        }
+        catch (Exception ex)
+        {
+
+            lbl.Text = ex.Message.ToString();
+            
+        }
+        //string strMSG = Request.Form["msg"];
+        //txtRtnMsg.Text = strMSG;
+        //if (!IsPostBack)
+        //{
+            //strMSG = Request.QueryString["msg"];
+            //string script = "$(document).ready(function () { $('[id*=btnSubmit]').click(); });";
+            //ClientScript.RegisterStartupScript(this.GetType(), "load", script, true);
+           
+
+            //Response.Write((Request.Form["msg"] == null ? "invalid data" : Request.Form["msg"].ToString()));
+            //txtRtnMsg.Text = strMSG;
+            //txtRtnMsg.Text = "XNSJHMINES|456|FCIT4311504904|350959-053117|1.00|CIT|451456|03|NA|DIRECT|NA|NA|NA|23-02-2016 16:50:58|0300|NA|071856016801|Rungta Mines Ltd. Jajanga|Joda|7|NA|TTD2041324|14785232302201600002|NA|Success|15A30EF5A9A223504DC887D60FF01C028B9E1F0956A9A58EC63B5DC96C067560";
+            //string strMSG = "XNSJHMINES|456|FCIT4311504904|350959-053117|1.00|CIT|451456|03|NA|DIRECT|NA|NA|NA|23-02-2016 16:50:58|0300|NA|071856016801|Rungta Mines Ltd. Jajanga|Joda|7|NA|TTD2041324|14785232302201600002|NA|Success|15A30EF5A9A223504DC887D60FF01C028B9E1F0956A9A58EC63B5DC96C067560";
+        //    if (!string.IsNullOrEmpty(strMSG))
+        //    {
+        //       System.IO.File.WriteAllText(Server.MapPath(".") + DateTime.Now.ToString("dd-MMM-yyyy-hh-mm-ss-tt") + ".txt", strMSG);
+        //        string strCheckSumKey = "JUjycAsB6PYk";
+        //        strTxnReferenceNo = strMSG.ToString();
+        //        string[] strValue = strTxnReferenceNo.Split('|');
+        //        string strMessage2 = strValue[25].ToString();
+        //        //string strMessage1 = strMessage.Replace(strValue[25], strCheckSumKey);
+        //        //Validate the response value
+        //        string strMessage1 = strTxnReferenceNo.Substring(0, (((strTxnReferenceNo.Length) - (strMessage2.Length)) - 1));
+        //        SHASample dataprg = new SHASample();
+        //        String hash = String.Empty;
+        //        hash = dataprg.GetHMACSHA256(strMessage1, strCheckSumKey);
+
+
+        //        if (hash.ToUpper() == strMessage2.ToUpper())
+        //        {
+        //            objPay.merchantID = strValue[0];
+        //            objPay.consumerId = strValue[1];//BookingID
+        //            objPay.TxnReferenceNo = strValue[2];
+        //            objPay.BankReferenceNo = strValue[3];
+        //            objPay.txnAmount = Convert.ToDecimal(strValue[4]);
+        //            objPay.BankID = strValue[5];
+        //            objPay.BankMerchantID = strValue[6];
+        //            objPay.TxnType = strValue[7];
+        //            objPay.currency = strValue[8];
+        //            objPay.ItemCode = strValue[9];
+        //            objPay.SecurityType = strValue[10];
+        //            objPay.SecurityID = strValue[11];
+        //            objPay.SecurityPassword = strValue[12];
+        //            objPay.TxnDate = strValue[13]; //dd-mm-yyyy     
+        //            objPay.AuthStatus = strValue[14];
+        //            objPay.SettlementType = strValue[15];
+        //            objPay.additionalInfo1 = strValue[16];// BookingRefNo Unique Code
+        //            objPay.additionalInfo2 = strValue[17];// PaymentID
+        //            objPay.additionalInfo3 = strValue[18];//Service ID
+        //            objPay.additionalInfo4 = strValue[19];
+        //            objPay.additionalInfo5 = strValue[20];
+        //            objPay.AdditionalInfo6 = strValue[21];
+        //            objPay.AdditionalInfo7 = strValue[22];
+        //            objPay.ErrorStatus = strValue[23];
+        //            objPay.ErrorDescription = strValue[24];
+        //            if (objPay.AuthStatus == "0300")
+        //            {
+        //                objPay.strStatus = "Success";
+
+        //            }
+        //            else if (objPay.AuthStatus == "0399")
+        //            {
+        //                //Failed
+        //                objPay.strStatus = "Failed";
+        //                //Ex- Invalid Authentication at Bank
+        //            }
+        //            else if (objPay.AuthStatus == "NA")
+        //            {
+        //                objPay.strStatus = "Failed";
+        //                //Ex- Invalid Input in the Request Message
+        //            }
+        //            else if (objPay.AuthStatus == "0002")
+        //            {
+        //                objPay.strStatus = "Failed";
+        //                //Ex- BillDesk is waiting for Response from Bank
+        //            }
+        //            else if (objPay.AuthStatus == "0001")
+        //            {
+        //                objPay.strStatus = "Failed";
+        //                //Ex- Error at BillDesk
+        //            }
+        //            using (proxy = new HotelBooking_BLLClient())
+        //            {
+        //                msg = proxy.UpdatePaymentDetails(objPay);
+        //            }
+        //            if (msg == "1")
+        //            {
+        //                if (objPay.additionalInfo3 == "1")
+        //                {
+
+        //                    Server.Transfer("~/WebPortal/OnlineBooking/HotelBooking/HotelPrintReceipt.aspx?PaymentId=" + strValue[17] + "&BrefNo=" + strValue[16] + "&AuthStatus=" + strValue[14]);
+        //                }
+        //            }
+        //        }
+        //        else
+        //        {
+        //            lbl.Text = "Data Has been Tampered";
+        //        }
+        //    }
+           
+        //}
+    }
+    //protected void btnSubmit_Click(object sender, EventArgs e)
+    //{
+    //    // Add Fake Delay to simulate long running process.
+    //    System.Threading.Thread.Sleep(6000);
+       
+    //}
+    //public class SHASample
+    //{
+    //    public SHASample() { }
+
+    //    public string GetHMACSHA256(string text, string key)
+    //    {
+    //        UTF8Encoding encoder = new UTF8Encoding();
+
+    //        byte[] hashValue;
+    //        byte[] keybyt = encoder.GetBytes(key);
+    //        byte[] message = encoder.GetBytes(text);
+
+    //        HMACSHA256 hashString = new HMACSHA256(keybyt);
+    //        string hex = "";
+
+    //        hashValue = hashString.ComputeHash(message);
+    //        foreach (byte x in hashValue)
+    //        {
+    //            hex += String.Format("{0:x2}", x);
+    //        }
+    //        return hex;
+    //    }
+    //}
+}
+

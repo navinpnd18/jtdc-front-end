@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="77a0cb2a-9705-497b-ac87-68fa39696dd5" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/DocumentManage.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="DocumentManage.disco" MetadataType="Disco" ID="80b5f407-8dbf-4592-8cf6-4480ba4407a1" SourceId="1" SourceUrl="http://localhost/JTDC_Service/DocumentManage.svc?disco" />
+    <MetadataFile FileName="ManageDocumentBAL.wsdl" MetadataType="Wsdl" ID="cef4afca-51e0-4903-85d5-a2753e4399ad" SourceId="1" SourceUrl="http://localhost/JTDC_Service/DocumentManage.svc?wsdl" />
+    <MetadataFile FileName="DocumentManage.xsd" MetadataType="Schema" ID="5b4bd34d-9fdc-4555-8280-a927b44e1573" SourceId="1" SourceUrl="http://localhost/JTDC_Service/DocumentManage.svc?xsd=xsd1" />
+    <MetadataFile FileName="DocumentManage1.xsd" MetadataType="Schema" ID="f1152824-c7d2-4e13-8a72-51970ee8541a" SourceId="1" SourceUrl="http://localhost/JTDC_Service/DocumentManage.svc?xsd=xsd0" />
+    <MetadataFile FileName="DocumentManage2.xsd" MetadataType="Schema" ID="87c4c20b-77cd-49c5-85bf-cf016522065c" SourceId="1" SourceUrl="http://localhost/JTDC_Service/DocumentManage.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,19 @@
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Entity\bin\Debug\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Entity\bin\Debug\JTDC_Entity.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Entity\obj\Debug\JTDC_Entity.csprojResolveAssemblyReference.cache
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Entity\obj\Debug\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_Entity\obj\Debug\JTDC_Entity.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\bin\Debug\JTDC_Entity.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\bin\Debug\JTDC_Entity.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.csproj.AssemblyReference.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.csproj.CoreCompileInputs.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_Entity\bin\Debug\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_Entity\bin\Debug\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.csproj.AssemblyReference.cache
+E:\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.csproj.CoreCompileInputs.cache
+E:\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.pdb
+D:\Backup-old_pc\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.dll
+D:\Backup-old_pc\JTDC FRONT END\JTDC_Entity\obj\Debug\JTDC_Entity.pdb

@@ -1,0 +1,30 @@
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\bin\Debug\JTDC_DAL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\bin\Debug\JTDC_DAL.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\bin\Debug\JTDC_Entity.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\bin\Debug\Newtonsoft.Json.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\bin\Debug\JTDC_Entity.pdb
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\obj\Debug\JTDC_DAL.csprojResolveAssemblyReference.cache
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\obj\Debug\JTDC_DAL.dll
+E:\JTDC\Dot Net 01 11 2021 Local\JTDC_DAL\obj\Debug\JTDC_DAL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_DAL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_DAL.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_Entity.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\bin\Debug\Newtonsoft.Json.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_Entity.pdb
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.AssemblyReference.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.CoreCompileInputs.cache
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.CopyComplete
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.dll
+G:\IOTAS\JTDC\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.pdb
+E:\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_DAL.dll
+E:\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_DAL.pdb
+E:\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_Entity.dll
+E:\JTDC FRONT END\JTDC_DAL\bin\Debug\Newtonsoft.Json.dll
+E:\JTDC FRONT END\JTDC_DAL\bin\Debug\JTDC_Entity.pdb
+E:\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.AssemblyReference.cache
+E:\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.CoreCompileInputs.cache
+E:\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.csproj.CopyComplete
+E:\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.dll
+E:\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.pdb
+D:\Backup-old_pc\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.dll
+D:\Backup-old_pc\JTDC FRONT END\JTDC_DAL\obj\Debug\JTDC_DAL.pdb

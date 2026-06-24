@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.TaxAndRevenue" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:complexType name="ManageRavenueE">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q1:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EffectiveFrom" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EffectiveTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MngRevenueId" type="xs:int" />
+          <xs:element minOccurs="0" name="MngRevenueIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MngRevenueText" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RevHeadType" type="xs:int" />
+          <xs:element minOccurs="0" name="RevenueId" type="xs:int" />
+          <xs:element minOccurs="0" name="TaxConfigID" type="xs:int" />
+          <xs:element minOccurs="0" name="TaxConfigIDS" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TaxID" type="xs:int" />
+          <xs:element minOccurs="0" name="TaxIDS" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="XML" nillable="true" type="tns:ArrayOfManageRavenueE" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ManageRavenueE" nillable="true" type="tns:ManageRavenueE" />
+  <xs:complexType name="ArrayOfManageRavenueE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ManageRavenueE" nillable="true" type="tns:ManageRavenueE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfManageRavenueE" nillable="true" type="tns:ArrayOfManageRavenueE" />
+  <xs:complexType name="MiscRev">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ManageRavenueE">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Date" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MiscRevId" type="xs:int" />
+          <xs:element minOccurs="0" name="MiscRevIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MiscRev_XML" nillable="true" type="tns:ArrayOfMiscRev" />
+          <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RevAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Revenue" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="MiscRev" nillable="true" type="tns:MiscRev" />
+  <xs:complexType name="ArrayOfMiscRev">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MiscRev" nillable="true" type="tns:MiscRev" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMiscRev" nillable="true" type="tns:ArrayOfMiscRev" />
+  <xs:complexType name="ConfigComm">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AuthorityType" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingTypeId" type="xs:int" />
+      <xs:element minOccurs="0" name="COMMD_XML" nillable="true" type="tns:ArrayOfConfigComm" />
+      <xs:element minOccurs="0" name="CommissionIn" type="xs:decimal" />
+      <xs:element minOccurs="0" name="ConfigCommId" type="xs:int" />
+      <xs:element minOccurs="0" name="ConfigCommIdS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="EffectiveFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EffectiveTO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ConfigComm" nillable="true" type="tns:ConfigComm" />
+  <xs:complexType name="ArrayOfConfigComm">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ConfigComm" nillable="true" type="tns:ConfigComm" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfConfigComm" nillable="true" type="tns:ArrayOfConfigComm" />
+  <xs:complexType name="ConfigTaxVal">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="EffectiveFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EffectiveTo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PriceFrom" type="xs:decimal" />
+      <xs:element minOccurs="0" name="PriceTo" type="xs:decimal" />
+      <xs:element minOccurs="0" name="RevHeadId" type="xs:int" />
+      <xs:element minOccurs="0" name="RevHeadItem" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RevHeadItemId" type="xs:int" />
+      <xs:element minOccurs="0" name="RevenueHead" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxConfigId" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxInPercnt" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TaxTypeId" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxValDtlsId" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxValDtlsIds" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TaxValMastId" type="xs:int" />
+      <xs:element minOccurs="0" name="TaxValMastIds" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Tax_Val_XML" nillable="true" type="tns:ArrayOfConfigTaxVal" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ConfigTaxVal" nillable="true" type="tns:ConfigTaxVal" />
+  <xs:complexType name="ArrayOfConfigTaxVal">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ConfigTaxVal" nillable="true" type="tns:ConfigTaxVal" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfConfigTaxVal" nillable="true" type="tns:ArrayOfConfigTaxVal" />
+  <xs:complexType name="ChildBooking">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q2:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AgeFrom" type="xs:int" />
+          <xs:element minOccurs="0" name="AgeRange" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgeTo" type="xs:int" />
+          <xs:element minOccurs="0" name="BookingCat" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BookingCatId" type="xs:int" />
+          <xs:element minOccurs="0" name="ChildBookingPolId" type="xs:int" />
+          <xs:element minOccurs="0" name="ChildBookingPolIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DiscountPercnt" type="xs:decimal" />
+          <xs:element minOccurs="0" name="xmldata" nillable="true" type="tns:ArrayOfChildBooking" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ChildBooking" nillable="true" type="tns:ChildBooking" />
+  <xs:complexType name="ArrayOfChildBooking">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ChildBooking" nillable="true" type="tns:ChildBooking" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfChildBooking" nillable="true" type="tns:ArrayOfChildBooking" />
+  <xs:complexType name="ReportRavenue">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q3="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q3:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AgentComision" type="xs:decimal" />
+          <xs:element minOccurs="0" name="BookingId" type="xs:int" />
+          <xs:element minOccurs="0" name="BookingRefNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FinYear" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FinYearId" type="xs:int" />
+          <xs:element minOccurs="0" name="FromDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FromTo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="JTDCCommsion" type="xs:decimal" />
+          <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+          <xs:element minOccurs="0" name="PropertyTypeID" type="xs:int" />
+          <xs:element minOccurs="0" name="PropertyTypeName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Revenue" type="xs:decimal" />
+          <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+          <xs:element minOccurs="0" name="TICCommsion" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TRCommsion" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Tax" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TaxAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TotalRevenue" type="xs:decimal" />
+          <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ReportRavenue" nillable="true" type="tns:ReportRavenue" />
+  <xs:complexType name="ArrayOfReportRavenue">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ReportRavenue" nillable="true" type="tns:ReportRavenue" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfReportRavenue" nillable="true" type="tns:ArrayOfReportRavenue" />
+</xs:schema>

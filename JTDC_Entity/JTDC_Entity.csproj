@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{8F26B7A4-B11E-4F09-BAEA-F7008D17A9C6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>JTDC_Entity</RootNamespace>
+    <AssemblyName>JTDC_Entity</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Word, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <HintPath>..\JTDCSolution\packages\Microsoft.Office.Interop.Word.15.0.4797.1003\lib\net20\Microsoft.Office.Interop.Word.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Affiliation\AgentAffiliationE.cs" />
+    <Compile Include="Affiliation\HotelAffiliationE.cs" />
+    <Compile Include="Affiliation\TransportAffiliationE.cs" />
+    <Compile Include="CMDashBoard\CMdashboard.cs" />
+    <Compile Include="Common\Common.cs" />
+    <Compile Include="Common\Payments.cs" />
+    <Compile Include="Customercare\Complaint.cs" />
+    <Compile Include="Customercare\FeedbackE.cs" />
+    <Compile Include="Customercare\RTIE.cs" />
+    <Compile Include="Fault\CustomException.cs" />
+    <Compile Include="HotelManagement\BlockHotelRoom.cs" />
+    <Compile Include="HotelManagement\CancelHotelBooking.cs" />
+    <Compile Include="HotelManagement\Fooditem.cs" />
+    <Compile Include="HotelManagement\ManageHotels.cs" />
+    <Compile Include="HotelManagement\OfflineHotelBooking.cs" />
+    <Compile Include="HotelManagement\RestaurantBill.cs" />
+    <Compile Include="Inventory\Inventory.cs" />
+    <Compile Include="ManageDoc\ManageDocE.cs" />
+    <Compile Include="ManageUser\ManageUserE.cs" />
+    <Compile Include="ManageUser\ManageUserSMS.cs" />
+    <Compile Include="ManageUser\Notification.cs" />
+    <Compile Include="ManageUser\UserManagementEMOB.cs" />
+    <Compile Include="OnlineBooking\HotelBooking.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="PropertyManagement\BookingHistoryE.cs" />
+    <Compile Include="PropertyManagement\CustomerReviewE.cs" />
+    <Compile Include="PropertyManagement\FacilityMaster.cs" />
+    <Compile Include="PropertyManagement\LeaseProperty.cs" />
+    <Compile Include="PropertyManagement\ManageProperty.cs" />
+    <Compile Include="PropertyManagement\MessageAlert.cs" />
+    <Compile Include="PropertyManagement\MOBPropertyManagement.cs" />
+    <Compile Include="PropertyManagement\ShoppingComplex.cs" />
+    <Compile Include="Registration\UserRegistration.cs" />
+    <Compile Include="SchemeMonitor\SchemeE.cs" />
+    <Compile Include="TaxAndRevenue\ChildBooking.cs" />
+    <Compile Include="TaxAndRevenue\ConfigCommission.cs" />
+    <Compile Include="TaxAndRevenue\ManageRavenueE.cs" />
+    <Compile Include="Tender\Bidders.cs" />
+    <Compile Include="Tender\CurrentTender.cs" />
+    <Compile Include="Tender\Tender.cs" />
+    <Compile Include="TouristInfoCenter\ManageTicE.cs" />
+    <Compile Include="TourManagement\LocalSightSeeing.cs" />
+    <Compile Include="TourManagement\TourCategory.cs" />
+    <Compile Include="TourManagement\TourManagementE.cs" />
+    <Compile Include="TourManagement\TourPackage.cs" />
+    <Compile Include="Transport\ManageBus.cs" />
+    <Compile Include="Transport\ManageVehicle.cs" />
+    <Compile Include="Transport\TransporterRegd.cs" />
+    <Compile Include="Transport\VehicleMob.cs" />
+    <Compile Include="TravelAgent\ManageTravelAgent.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Release\JTDC_Entity.dll" />
+    <Content Include="bin\Release\JTDC_Entity.pdb" />
+    <Content Include="bin\x86\Debug\JTDC_Entity.dll" />
+    <Content Include="bin\x86\Debug\JTDC_Entity.pdb" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

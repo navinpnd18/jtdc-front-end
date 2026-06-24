@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="c5dc4188-7791-478c-938c-004a6257e65f" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/HotelAffiliation.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="HotelAffiliation.disco" MetadataType="Disco" ID="cfd8d1e8-8f32-4ae6-99c6-b99ae8db832d" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?disco" />
+    <MetadataFile FileName="HotelAffiliation.xsd" MetadataType="Schema" ID="d0bb5bd8-d0d4-4321-93bd-dd6998abe016" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd2" />
+    <MetadataFile FileName="HotelAffiliation2.xsd" MetadataType="Schema" ID="bbb2641e-2232-47a2-b864-c3fc88076ea8" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd1" />
+    <MetadataFile FileName="HotelAffiliationBal.wsdl" MetadataType="Wsdl" ID="2fd31861-69a2-45f1-95f4-ff14d90c1248" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?wsdl" />
+    <MetadataFile FileName="HotelAffiliation1.xsd" MetadataType="Schema" ID="33fc3859-5f98-4348-b2d3-9e8e4b5c752b" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd3" />
+    <MetadataFile FileName="HotelAffiliation3.xsd" MetadataType="Schema" ID="9088136e-faee-45b7-bba3-c75dd47b1b66" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelAffiliation.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="8cee9ef8-190a-4730-9289-32e9f7d08fc8" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/OnlineBooking.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="OnlineBooking.xsd" MetadataType="Schema" ID="a03affaf-ec5d-4e35-b75f-d6365332a8d8" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd3" />
+    <MetadataFile FileName="OnlineBooking1.xsd" MetadataType="Schema" ID="f5b6b043-573d-4343-a5c4-ca7519e1efbb" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd0" />
+    <MetadataFile FileName="OnlineBooking2.xsd" MetadataType="Schema" ID="fe25283c-ebfd-4706-a0fc-785f82c023be" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd2" />
+    <MetadataFile FileName="B_HotelBooking.wsdl" MetadataType="Wsdl" ID="6c0ff789-282a-47d0-8726-fde969d9c4a0" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?wsdl" />
+    <MetadataFile FileName="OnlineBooking.disco" MetadataType="Disco" ID="e18ac8e7-a8fb-4184-a6e6-cb2e1ed32ad9" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?disco" />
+    <MetadataFile FileName="OnlineBooking3.xsd" MetadataType="Schema" ID="941cf348-49c5-4a1d-aed6-18e6386a9d18" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd1" />
+    <MetadataFile FileName="OnlineBooking4.xsd" MetadataType="Schema" ID="33e5114a-4bd4-41a2-b433-0d38e88f9d52" SourceId="1" SourceUrl="http://localhost/JTDC_Service/OnlineBooking.svc?xsd=xsd4" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

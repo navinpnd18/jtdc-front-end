@@ -1,0 +1,506 @@
+@font-face {
+  font-family: 'icomoon';
+  src:  url('../fonts/icomoon9dc1.eot?ig6lv6');
+  src:  url('../fonts/icomoon9dc1.eot?ig6lv6#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon9dc1.ttf?ig6lv6') format('truetype'),
+    url('../fonts/icomoon9dc1.woff?ig6lv6') format('woff'),
+    url('../fonts/icomoon9dc1.svg?ig6lv6#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="icon-"], [class*=" icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icomoon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-blog-camera:before {
+  content: "\e98a";
+}
+.icon-blog-web:before {
+  content: "\e98c";
+}
+.icon-blog-blog:before {
+  content: "\e989";
+}
+.icon-blog-video:before {
+  content: "\e98b";
+}
+.icon-menu-handle:before {
+  content: "\e974";
+}
+.icon-searchicon:before {
+  content: "\e975";
+}
+.icon-airplane-flight:before {
+  content: "\e970";
+}
+.icon-bus:before {
+  content: "\e971";
+}
+.icon-cab:before {
+  content: "\e972";
+}
+.icon-train:before {
+  content: "\e973";
+}
+.icon-social-icon:before {
+  content: "\e96e";
+}
+.icon-trip-planner:before {
+  content: "\e96f";
+}
+.icon-explore-odisha-map:before {
+  content: "\e95b";
+}
+.icon-find-travel-agent:before {
+  content: "\e95d";
+}
+.icon-travel-advisory:before {
+  content: "\e95f";
+}
+.icon-filters:before {
+  content: "\e959";
+}
+.icon-Angul:before {
+  content: "\e962";
+}
+.icon-Balangir:before {
+  content: "\e963";
+}
+.icon-Balasore:before {
+  content: "\e964";
+}
+.icon-Bargarh:before {
+  content: "\e965";
+}
+.icon-Bhadrak:before {
+  content: "\e966";
+}
+.icon-Bhubaneswar:before {
+  content: "\e967";
+}
+.icon-Cuttack:before {
+  content: "\e968";
+}
+.icon-Deogarh:before {
+  content: "\e969";
+}
+.icon-Dhenkanal:before {
+  content: "\e96a";
+}
+.icon-Gajapati:before {
+  content: "\e96b";
+}
+.icon-Ganjam:before {
+  content: "\e96c";
+}
+.icon-Gopalpur:before {
+  content: "\e96d";
+}
+.icon-Jagatsinghpur:before {
+  content: "\e992";
+}
+.icon-jajpur:before {
+  content: "\e993";
+}
+.icon-Jharsuguda:before {
+  content: "\e994";
+}
+.icon-kalahandi:before {
+  content: "\e995";
+}
+.icon-Kandhamal:before {
+  content: "\e996";
+}
+.icon-Kendrapara:before {
+  content: "\e997";
+}
+.icon-Keonjhar:before {
+  content: "\e998";
+}
+.icon-Khurda:before {
+  content: "\e999";
+}
+.icon-Konark:before {
+  content: "\e99a";
+}
+.icon-Koraput:before {
+  content: "\ea61";
+}
+.icon-Malkanagiri:before {
+  content: "\ea71";
+}
+.icon-Mayurbhanjh:before {
+  content: "\ea72";
+}
+.icon-Nayagarh:before {
+  content: "\ea73";
+}
+.icon-Puri:before {
+  content: "\ea74";
+}
+.icon-Rayagada:before {
+  content: "\ea75";
+}
+.icon-Rourkela:before {
+  content: "\ea76";
+}
+.icon-Sambalpur:before {
+  content: "\ea77";
+}
+.icon-subarnapur:before {
+  content: "\ea78";
+}
+.icon-Sundargarh:before {
+  content: "\ea79";
+}
+.icon-ashoka-chakra:before {
+  content: "\e95a";
+}
+.icon-beach-icon:before {
+  content: "\e95c";
+}
+.icon-culture-icon:before {
+  content: "\e95e";
+}
+.icon-lake-icon:before {
+  content: "\e960";
+}
+.icon-newsletter:before {
+  content: "\e961";
+}
+.icon-sports-icon:before {
+  content: "\e976";
+}
+.icon-user:before {
+  content: "\e988";
+}
+.icon-double-king-size-bed:before {
+  content: "\e977";
+}
+.icon-kids-couple:before {
+  content: "\e978";
+}
+.icon-calendar:before {
+  content: "\e979";
+}
+.icon-flag:before {
+  content: "\e97a";
+}
+.icon-location:before {
+  content: "\e97b";
+}
+.icon-placeholder:before {
+  content: "\e97c";
+}
+.icon-chevron:before {
+  content: "\e97d";
+}
+.icon-facebook:before {
+  content: "\e97e";
+}
+.icon-pinterest:before {
+  content: "\e97f";
+}
+.icon-youtube:before {
+  content: "\e980";
+}
+.icon-twitter:before {
+  content: "\e981";
+}
+.icon-instagram1:before {
+  content: "\e982";
+}
+.icon-arrow-left:before {
+  content: "\e983";
+}
+.icon-refresh:before {
+  content: "\e984";
+}
+.icon-envelope:before {
+  content: "\e985";
+}
+.icon-key:before {
+  content: "\e986";
+}
+.icon-man-user:before {
+  content: "\e987";
+}
+.icon-arrow01:before {
+  content: "\e900";
+}
+.icon-arrow02:before {
+  content: "\e901";
+}
+.icon-bird-watching:before {
+  content: "\e902";
+}
+.icon-boat-riding:before {
+  content: "\e903";
+}
+.icon-booking-now:before {
+  content: "\e904";
+}
+.icon-close:before {
+  content: "\e905";
+}
+.icon-contact:before {
+  content: "\e906";
+}
+.icon-distance:before {
+  content: "\e907";
+}
+.icon-emergency-contact:before {
+  content: "\e908";
+}
+.icon-feedback:before {
+  content: "\e909";
+}
+.icon-how-to-reach:before {
+  content: "\e90a";
+}
+.icon-instagram:before {
+  content: "\e90b";
+}
+.icon-know-more:before {
+  content: "\e90c";
+}
+.icon-nearby-destinations:before {
+  content: "\e90f";
+}
+.icon-price-chart:before {
+  content: "\e910";
+}
+.icon-search:before {
+  content: "\e911";
+}
+.icon-surfing:before {
+  content: "\e912";
+}
+.icon-trekking:before {
+  content: "\e913";
+}
+.icon-video:before {
+  content: "\e914";
+}
+.icon-visitor-information:before {
+  content: "\e915";
+}
+.icon-weather:before {
+  content: "\e916";
+}
+.icon-where-to-eat:before {
+  content: "\e917";
+}
+.icon-where-to-shop:before {
+  content: "\e918";
+}
+.icon-where-to-stay:before {
+  content: "\e919";
+}
+.icon-yoga:before {
+  content: "\e91a";
+}
+.icon-view-website:before {
+  content: "\e91b";
+}
+.icon-tariffs:before {
+  content: "\e91c";
+}
+.icon-wine-dine:before {
+  content: "\e91d";
+}
+.icon-animal-safari:before {
+  content: "\e91e";
+}
+.icon-best-time-to-visit:before {
+  content: "\e91f";
+}
+.icon-distance-from-bhubaneswar:before {
+  content: "\e920";
+}
+.icon-nearest-airport:before {
+  content: "\e921";
+}
+.icon-nearest-railway-station:before {
+  content: "\e922";
+}
+.icon-tent:before {
+  content: "\e90d";
+}
+.icon-house-outline:before {
+  content: "\e90e";
+}
+.icon-folk-dance:before {
+  content: "\e923";
+}
+.icon-sports:before {
+  content: "\e924";
+}
+.icon-adventure:before {
+  content: "\e926";
+}
+.icon-water-sports:before {
+  content: "\e927";
+}
+.icon-banks-atm:before {
+  content: "\e925";
+}
+.icon-entry-fee:before {
+  content: "\e928";
+}
+.icon-hotels:before {
+  content: "\e929";
+}
+.icon-parking:before {
+  content: "\e92a";
+}
+.icon-photography:before {
+  content: "\e92b";
+}
+.icon-go-to-next:before {
+  content: "\e92c";
+}
+.icon-go-to-prev:before {
+  content: "\e92d";
+}
+.icon-nature-walks:before {
+  content: "\e92e";
+}
+.icon-sanctuary-visit:before {
+  content: "\e92f";
+}
+.icon-technical-sessions:before {
+  content: "\e930";
+}
+.icon-do:before {
+  content: "\e931";
+}
+.icon-dont:before {
+  content: "\e932";
+}
+.icon-inclusions:before {
+  content: "\e933";
+}
+.icon-reporting:before {
+  content: "\e934";
+}
+.icon-timeline-for-registration:before {
+  content: "\e935";
+}
+.icon-airport-transfer-available-surcharge:before {
+  content: "\e936";
+}
+.icon-bathroom-amenities:before {
+  content: "\e937";
+}
+.icon-breakfast:before {
+  content: "\e938";
+}
+.icon-cctv:before {
+  content: "\e939";
+}
+.icon-conference-facilities:before {
+  content: "\e93a";
+}
+.icon-coffee-maker:before {
+  content: "\e93b";
+}
+.icon-cusiness-center:before {
+  content: "\e93c";
+}
+.icon-doctor-on-call:before {
+  content: "\e93d";
+}
+.icon-dry-cleaning:before {
+  content: "\e93e";
+}
+.icon-fitness-wellness-centre:before {
+  content: "\e93f";
+}
+.icon-free-Wi-fi:before {
+  content: "\e940";
+}
+.icon-laundry-at-charge:before {
+  content: "\e941";
+}
+.icon-life-elevator:before {
+  content: "\e942";
+}
+.icon-local-tour-travel-desk:before {
+  content: "\e943";
+}
+.icon-newspapers-in-lobby:before {
+  content: "\e944";
+}
+.icon-parking-facilities-available:before {
+  content: "\e945";
+}
+.icon-restaurant:before {
+  content: "\e946";
+}
+.icon-spa:before {
+  content: "\e947";
+}
+.icon-swimming-pool:before {
+  content: "\e948";
+}
+.icon-wake-up-cal-service:before {
+  content: "\e949";
+}
+.icon-where-shop:before {
+  content: "\e94a";
+}
+.icon-where-eat:before {
+  content: "\e94b";
+}
+.icon-travelling-essentials:before {
+  content: "\e94c";
+}
+.icon-timings:before {
+  content: "\e94d";
+}
+.icon-light-sound-timings:before {
+  content: "\e94e";
+}
+.icon-parking1:before {
+  content: "\e94f";
+}
+.icon-etiquette:before {
+  content: "\e950";
+}
+.icon-hotels1:before {
+  content: "\e951";
+}
+.icon-entry-fees:before {
+  content: "\e952";
+}
+.icon-best-time-to-visit2:before {
+  content: "\e953";
+}
+.icon-climate:before {
+  content: "\e954";
+}
+.icon-banks-atm1:before {
+  content: "\e955";
+}
+.icon-best-time-to-visit1:before {
+  content: "\e956";
+}
+.icon-booking-exp:before {
+  content: "\e957";
+}
+.icon-places-covered:before {
+  content: "\e958";
+}

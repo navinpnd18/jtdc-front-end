@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="b9801cce-9405-4874-85c3-3979d273baf4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TravelAgent.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TravelAgent.xsd" MetadataType="Schema" ID="e63efcbd-c8ab-437a-925b-c1e72ca2c99d" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TravelAgent.svc?xsd=xsd0" />
+    <MetadataFile FileName="TravelAgent2.xsd" MetadataType="Schema" ID="badd20ba-8b23-44d3-af93-ee32f8e86d84" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TravelAgent.svc?xsd=xsd2" />
+    <MetadataFile FileName="TravelAgentBL.wsdl" MetadataType="Wsdl" ID="a0faa76e-e3d3-46bc-9c69-57bffab21d09" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TravelAgent.svc?wsdl" />
+    <MetadataFile FileName="TravelAgent.disco" MetadataType="Disco" ID="d9dac564-1900-4de6-8395-ffafc2e7ddde" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TravelAgent.svc?disco" />
+    <MetadataFile FileName="TravelAgent1.xsd" MetadataType="Schema" ID="4cfe9a1a-7979-4414-88d7-1c9bf77ac503" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TravelAgent.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

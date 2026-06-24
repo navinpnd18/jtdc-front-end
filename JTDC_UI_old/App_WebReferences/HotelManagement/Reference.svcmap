@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="cbf7b434-b0c8-4b0d-94d5-403714ac03f0" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/HotelManagement.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="OfflineHotelBookingBLL.wsdl" MetadataType="Wsdl" ID="e67878f7-3fbf-49a9-98c5-adf9eec2454f" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelManagement.svc?wsdl" />
+    <MetadataFile FileName="HotelManagement.disco" MetadataType="Disco" ID="1802891d-052c-4456-8c69-71609cf7edda" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelManagement.svc?disco" />
+    <MetadataFile FileName="HotelManagement.xsd" MetadataType="Schema" ID="4b7dc0ea-46ae-4395-977d-c421c9be23c5" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd0" />
+    <MetadataFile FileName="HotelManagement1.xsd" MetadataType="Schema" ID="58af9dcb-6a86-427a-a3b5-ddb47834a35f" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd2" />
+    <MetadataFile FileName="HotelManagement2.xsd" MetadataType="Schema" ID="385c1d49-fb50-4826-9557-d89a0c0e93b6" SourceId="1" SourceUrl="http://localhost/JTDC_Service/HotelManagement.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

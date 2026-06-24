@@ -1,0 +1,99 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Net.Mail;
+using System.Net;
+using System.Security.Cryptography.X509Certificates;
+using System.Net.Security;
+using System.IO;
+using System.Text;
+using System.Net.Mime;
+using System.Configuration;
+
+/// <summary>
+/// Summary description for CommonMail
+/// </summary>
+public class CommonMail
+{
+    string MailUserName = ConfigurationManager.AppSettings["MailServerUserName"];
+    string MailPassword = ConfigurationManager.AppSettings["MailServerPassword"];
+    string MailPort = ConfigurationManager.AppSettings["MailPort"];
+    string MailHost = ConfigurationManager.AppSettings["ServerName"];
+
+	public CommonMail()
+	{
+		//
+		// TODO: Add constructor logic here
+		//
+	}
+    public void SendMail(string Subject,string From,string To,string MailBody)
+    {
+        MailMessage objMailMessage = new MailMessage();
+        System.Net.NetworkCredential objSMTPUserInfo = new System.Net.NetworkCredential();
+        System.Net.Mail.SmtpClient objSmtpClient = new SmtpClient();
+        try
+        {
+            objMailMessage.From = new MailAddress(MailUserName);
+            objMailMessage.To.Add(new MailAddress(To));
+            //if (strCC != "")
+            //{
+            //    objMailMessage.CC.Add(new MailAddress(strCC));
+            //}
+            objMailMessage.Subject = Subject;
+            objMailMessage.Body = MailBody;
+            objMailMessage.IsBodyHtml = true;
+
+            objSmtpClient.Host = MailHost;
+
+            objSMTPUserInfo.UserName = MailUserName;
+            objSMTPUserInfo.Password = MailPassword;
+            objSmtpClient.Credentials = objSMTPUserInfo;
+            objSmtpClient.Port = Convert.ToInt32(MailPort);
+
+            objSmtpClient.EnableSsl = true;
+            ServicePointManager.ServerCertificateValidationCallback = RemoteServerCertificateValidationCallback;
+            objSmtpClient.Send(objMailMessage);
+        }
+        catch (Exception ex)
+        {
+            throw ex;
+        }
+        finally
+        {
+            objMailMessage = null;
+            objSMTPUserInfo = null;
+            objSmtpClient = null;
+        }
+        
+    }
+
+    public static bool RemoteServerCertificateValidationCallback(Object sender, X509Certificate certificate, X509Chain chain, SslPolicyErrors sslPolicyErrors)
+    {
+        if (sslPolicyErrors == SslPolicyErrors.None)
+            return true;
+
+        // if got an cert auth error
+        if (sslPolicyErrors != SslPolicyErrors.RemoteCertificateNameMismatch) return false;
+        const string sertFileName = @"E:\JTDC Document\SMS Gateway Certificate\Mail.cer";
+
+        // check if cert file exists
+        if (File.Exists(sertFileName))
+        {
+            var actualCertificate = X509Certificate.CreateFromCertFile(sertFileName);
+            return certificate.Equals(actualCertificate);
+        }
+
+        // export and check if cert not exists
+        using (var file = File.Create(sertFileName))
+        {
+            var cert = certificate.Export(X509ContentType.Cert);
+            file.Write(cert, 0, cert.Length);
+        }
+        var createdCertificate = X509Certificate.CreateFromCertFile(sertFileName);
+        return certificate.Equals(createdCertificate);
+    }
+
+}

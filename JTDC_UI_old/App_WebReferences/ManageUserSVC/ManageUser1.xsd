@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity.ManageUser" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.ManageUser" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:complexType name="ManageUserE">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:country">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Addresss" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AdminPrivlg" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Attendance" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="City" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOA" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOB" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOJ" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DesigId" type="xs:int" />
+          <xs:element minOccurs="0" name="DomainNm" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Gender" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GradeId" type="xs:int" />
+          <xs:element minOccurs="0" name="HomePhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IdCopyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IdentityId" type="xs:int" />
+          <xs:element minOccurs="0" name="IdentityName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IdentityNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Imgpath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LevelDetailId" type="xs:int" />
+          <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Listuserdetail" nillable="true" type="tns:ArrayOfManageUserE" />
+          <xs:element minOccurs="0" name="MaxPhotoId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Mobile" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NewPassword" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OfficeId" type="xs:int" />
+          <xs:element minOccurs="0" name="Organisation" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Passwordd" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PayRoll" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Postalcode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RaUserId" type="xs:int" />
+          <xs:element minOccurs="0" name="RegistrationId" type="xs:int" />
+          <xs:element minOccurs="0" name="ResultVar" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Statuss" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TaggingUser" nillable="true" type="tns:ArrayOfManageUserE" />
+          <xs:element minOccurs="0" name="TempUserId" type="xs:int" />
+          <xs:element minOccurs="0" name="Title" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UserId" type="xs:int" />
+          <xs:element minOccurs="0" name="Username" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="VisitorName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dtBlkEffective" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="intAgentID" type="xs:int" />
+          <xs:element minOccurs="0" name="intBlockUnblockId" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityID" type="xs:int" />
+          <xs:element minOccurs="0" name="intEntityTypeID" type="xs:int" />
+          <xs:element minOccurs="0" name="intLevelDetailId" type="xs:int" />
+          <xs:element minOccurs="0" name="intPropertyID" type="xs:int" />
+          <xs:element minOccurs="0" name="intTICId" type="xs:int" />
+          <xs:element minOccurs="0" name="intTransporterId" type="xs:int" />
+          <xs:element minOccurs="0" name="intUserId" type="xs:int" />
+          <xs:element minOccurs="0" name="vchAgentName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchBlkRemrk" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchEntityType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchOfcName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchTransporterName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUnitName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="vchUserName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="ManageUserE" nillable="true" type="tns:ManageUserE" />
+  <xs:complexType name="country">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:state">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CountryID" nillable="true" type="xs:int" />
+          <xs:element minOccurs="0" name="CountryNm" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="country" nillable="true" type="tns:country" />
+  <xs:complexType name="state">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q1:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="StateID" nillable="true" type="xs:int" />
+          <xs:element minOccurs="0" name="StateNm" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="state" nillable="true" type="tns:state" />
+  <xs:complexType name="ArrayOfManageUserE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ManageUserE" nillable="true" type="tns:ManageUserE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfManageUserE" nillable="true" type="tns:ArrayOfManageUserE" />
+  <xs:complexType name="SMSEmail">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:ManageUserE">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ApprovalSts" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DesigId" type="xs:int" />
+          <xs:element minOccurs="0" name="DesigIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DesigName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MobTel" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UserId" type="xs:int" />
+          <xs:element minOccurs="0" name="password" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="SMSEmail" nillable="true" type="tns:SMSEmail" />
+  <xs:complexType name="ArrayOfSMSEmail">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SMSEmail" nillable="true" type="tns:SMSEmail" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSMSEmail" nillable="true" type="tns:ArrayOfSMSEmail" />
+  <xs:complexType name="Notification">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q2="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q2:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="ActualUpldFileName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CategoryId" type="xs:int" />
+          <xs:element minOccurs="0" name="CategoryName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DetailsIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DocType" type="xs:int" />
+          <xs:element minOccurs="0" name="GnrtNotficXMLDtls" nillable="true" type="tns:ArrayOfGenerateNotficXMLDetails" />
+          <xs:element minOccurs="0" name="Issue" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IssueDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="LetterNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UploadDocId" type="xs:int" />
+          <xs:element minOccurs="0" name="UploadFileName" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Notification" nillable="true" type="tns:Notification" />
+  <xs:complexType name="ArrayOfGenerateNotficXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="GenerateNotficXMLDetails" nillable="true" type="tns:GenerateNotficXMLDetails" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGenerateNotficXMLDetails" nillable="true" type="tns:ArrayOfGenerateNotficXMLDetails" />
+  <xs:complexType name="GenerateNotficXMLDetails">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DetailsId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="GenerateNotficXMLDetails" nillable="true" type="tns:GenerateNotficXMLDetails" />
+  <xs:complexType name="ArrayOfNotification">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Notification" nillable="true" type="tns:Notification" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfNotification" nillable="true" type="tns:ArrayOfNotification" />
+</xs:schema>

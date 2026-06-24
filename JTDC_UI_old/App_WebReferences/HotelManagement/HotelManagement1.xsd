@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="OfflineHotelBooking">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Age" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AllowedExtraPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="AvailableRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="BillDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BlockRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingID" type="xs:int" />
+      <xs:element minOccurs="0" name="BookingRefNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingType" type="xs:int" />
+      <xs:element minOccurs="0" name="CancelID" type="xs:int" />
+      <xs:element minOccurs="0" name="CheckOutDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckOutTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckinDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckinDatee" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="CheckinTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ChequeDDNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ChildAge1" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ChildAge2" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CustomerName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DTINTERVAL" type="xs:int" />
+      <xs:element minOccurs="0" name="Discount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="EmailID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExceptionBooking" type="xs:int" />
+      <xs:element minOccurs="0" name="ExtraPerson" type="xs:int" />
+      <xs:element minOccurs="0" name="ExtraPersonAllowed" type="xs:int" />
+      <xs:element minOccurs="0" name="ExtraPersonName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtraPersonRate" type="xs:decimal" />
+      <xs:element minOccurs="0" name="IdentityFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IdentityNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IdentityTypeID" type="xs:int" />
+      <xs:element minOccurs="0" name="IdentityTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ListHotelBooking" nillable="true" type="tns:ArrayOfOfflineHotelBooking" />
+      <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ModeOfPayment" type="xs:int" />
+      <xs:element minOccurs="0" name="Month" type="xs:int" />
+      <xs:element minOccurs="0" name="Nationality" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NationalityType" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfAdult" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfChild" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfDay" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfPerson" type="xs:int" />
+      <xs:element minOccurs="0" name="NoofBooking" type="xs:int" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PaymentMode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PricePerDay" type="xs:decimal" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Relation" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReleaseRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomBookingID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomID" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomType" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SlNo" type="xs:long" />
+      <xs:element minOccurs="0" name="TaxAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxPercentage" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TaxType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalNoOfRoom" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="UpiTransactionDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UtrNumber" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="XMLAmountDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="XMLExtraPersonDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="XMLHotelBookingDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Year" type="xs:int" />
+      <xs:element minOccurs="0" name="bitStatus" type="xs:boolean" />
+      <xs:element minOccurs="0" name="intStateCode" type="xs:int" />
+      <xs:element minOccurs="0" name="intStateID" type="xs:int" />
+      <xs:element minOccurs="0" name="vchGSTIN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchMRNumber" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchReceiverName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchRecevierAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchState" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="vchStateCode" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="OfflineHotelBooking" nillable="true" type="tns:OfflineHotelBooking" />
+  <xs:complexType name="ArrayOfOfflineHotelBooking">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="OfflineHotelBooking" nillable="true" type="tns:OfflineHotelBooking" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfOfflineHotelBooking" nillable="true" type="tns:ArrayOfOfflineHotelBooking" />
+  <xs:complexType name="RestaurantBillDetils">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Amount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="BillDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BillNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BookingID" type="xs:int" />
+      <xs:element minOccurs="0" name="CheckOutDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CheckinDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ChequeDDNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="CustomerName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EmailId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FoodItem" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FoodItemCatId" type="xs:int" />
+      <xs:element minOccurs="0" name="FoodItemRate" type="xs:decimal" />
+      <xs:element minOccurs="0" name="IssueDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MiscllaneousAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ModeOfPayment" type="xs:int" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NoOfItem" type="xs:int" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PaymentMode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReferenceNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ResturantBillID" type="xs:int" />
+      <xs:element minOccurs="0" name="ResturantBillIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="XMLData" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="RestaurantBillDetils" nillable="true" type="tns:RestaurantBillDetils" />
+  <xs:complexType name="ArrayOfRestaurantBillDetils">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="RestaurantBillDetils" nillable="true" type="tns:RestaurantBillDetils" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfRestaurantBillDetils" nillable="true" type="tns:ArrayOfRestaurantBillDetils" />
+  <xs:complexType name="BlockHotelRoom">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BlockFromDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BlockRoomID" type="xs:int" />
+      <xs:element minOccurs="0" name="BlockRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="BlockToDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="PageNo" type="xs:int" />
+      <xs:element minOccurs="0" name="PageSize" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyID" type="xs:int" />
+      <xs:element minOccurs="0" name="PropertyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReleaseDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReleaseID" type="xs:int" />
+      <xs:element minOccurs="0" name="ReleaseIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReleaseRooms" type="xs:int" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomType" type="xs:int" />
+      <xs:element minOccurs="0" name="RoomTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalCount" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BlockHotelRoom" nillable="true" type="tns:BlockHotelRoom" />
+  <xs:complexType name="ArrayOfBlockHotelRoom">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="BlockHotelRoom" nillable="true" type="tns:BlockHotelRoom" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBlockHotelRoom" nillable="true" type="tns:ArrayOfBlockHotelRoom" />
+</xs:schema>

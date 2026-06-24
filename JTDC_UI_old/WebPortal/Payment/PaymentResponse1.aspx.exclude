@@ -1,0 +1,36 @@
+﻿<%@ Page Language="C#" AutoEventWireup="false" CodeFile="PaymentResponse1.aspx.cs" Inherits="WebPortal_Payment_PaymentResponse" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+
+</head>
+<body>
+   <form id="form1" runat="server">
+   <asp:Label ID="lbl" runat="server"></asp:Label>
+   <asp:Label ID="lblMessage" runat="server"></asp:Label>
+<%--    <asp:Label ID="lbl" runat="server"></asp:Label>
+     <div class="centered">
+
+    <div style="font-size:large;font-style:normal;font-weight:bold;font-family:Verdana">  Note: Do not Press Back or Reload until the transaction has not been completed.</div>
+    </div>
+
+<asp:Button ID="btnSubmit" runat="server" style="display:none" Text="Load Customers"
+    OnClick="btnSubmit_Click"  />
+
+
+<div class="loading" align="center">
+    Loading. Please wait.<br />
+    <br />
+    <img src="../../Image/turningArrow.gif" alt="" />
+</div>--%>
+    <%--<div>
+    <asp:TextBox ID="txtvalid" runat="server" Width="165px"  />
+    <asp:TextBox ID="txtRtnMsg" runat="server" Width="612px" TextMode="MultiLine" 
+            Height="79px" Visible="false" />
+    </div>--%>
+    </form>
+</body>
+</html>

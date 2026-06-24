@@ -1,0 +1,172 @@
+﻿#region Page Info
+//**********************************************************************************************
+// File Name             : LocalSightSeeingBookingHistoryDetail.aspx.cs
+// Description           : This page View Local Sightseeing Booking Detail
+// Created by            :  Subhashree Chinaray
+// Created on            :  15/11/2016
+// Modification History  :
+//                           <CR no.>                      <Date>             <Modified by>                    <Modification Summary>' 
+//Function Name          : 
+// Procedures Used       : USP_JTDC_Tour_LocalSitePackage
+// **********************************************************************************************'*****************
+#endregion
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using TourManagementSVC;
+using System.ServiceModel;
+public partial class AgentMgmt_LocalSightSeeingBookingHistoryDetail : System.Web.UI.Page
+{
+    LocalSite objlocal = new LocalSite();
+    List<LocalSite> list = new List<LocalSite>();
+    protected void Page_Init(object sender, EventArgs e)
+    {
+
+        Page.ViewStateUserKey = Session.SessionID;
+
+    }
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Request.QueryString["Boking"] != null)
+        {
+           
+            hdnBokingId.Value = Request.QueryString["Boking"];
+            GetData();
+            FillPaymentDetails();
+            FillPassengerDetail();
+        }
+
+    }
+
+    public void GetData()
+    {
+
+        try
+        {
+            objlocal = new LocalSite();
+            list = new List<LocalSite>();
+            objlocal.Action = "INV";
+            objlocal.intBookingId = Convert.ToInt32(Request.QueryString["Boking"]);
+
+            using (TourManagementBALClient proxy = new TourManagementBALClient())
+            {
+                list = proxy.GetPackage(objlocal);
+            }
+            if (list.Count > 0)
+            {
+                foreach (var item in list)
+                {
+                    lblName.Text = item.vchVisitorName;
+                    lblMbl.Text = item.vchMobile;
+                    lblEmailId.Text = item.vchEmailId;
+                    lblAddress.Text = item.vchAddress;
+                    lblnoofAdlt.Text = item.intNoofAdlt.ToString();
+                    lblnoOfchild.Text = item.intNoofChlid.ToString();
+
+                    lblInvNo.Text = item.vchInvoiceNo;
+                    lblpackgNm.Text = item.PackageName;
+                    lblbookingdt.Text = item.dtBookingDt;
+                    lblNoofPackage.Text = item.intNoofPackgSelect.ToString();
+                    lblpkgIter.Text = item.Iteration;
+                    lbldeptime.Text = item.Dptime;
+                    lblaritime.Text = item.Artime;
+                    lblsnpt.Text = item.vchSnippet;
+                    hdnbasicAmt.Value = item.numbaseAmt.ToString();
+                    hdnCreatedOn.Value = item.vchcreatedOn;
+
+                }
+            }
+        }
+        catch (FaultException ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+        catch (Exception ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+    }
+    protected void FillPaymentDetails()
+    {
+        TourPackage objtour = new TourPackage();
+        List<TaxDetail> list = new List<TaxDetail>();
+        try
+        {
+
+            objtour.Action = "PD";
+            objtour.intBookingId = Convert.ToInt32(Request.QueryString["Boking"]);
+            using (TourManagementBALClient proxy = new TourManagementBALClient())
+            {
+                list = proxy.GetLocalSightSeenAmountDetail(objtour);
+            }
+
+            grdPaymentDetails.DataSource = list;
+            grdPaymentDetails.DataBind();
+        }
+        catch (FaultException ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+        catch (Exception ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+
+        finally
+        {
+            objtour = null;
+            list = null;
+        }
+    }
+
+    protected void FillPassengerDetail()
+    {
+        objlocal = new LocalSite();
+        list = new List<LocalSite>();
+        try
+        {
+
+            objlocal.Action = "PSG";
+            objlocal.intBookingId = Convert.ToInt32(hdnBokingId.Value);
+
+            using (TourManagementBALClient proxy = new TourManagementBALClient())
+            {
+                list = proxy.GetPackage(objlocal);
+            }
+
+            grvTarif.DataSource = list;
+            grvTarif.DataBind();
+        }
+        catch (FaultException ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+        catch (Exception ex)
+        {
+            ScriptManager.RegisterStartupScript(this, typeof(Page), "Click", "alert('Error in page');", true);
+        }
+
+        finally
+        {
+            objlocal = null;
+            list = null;
+        }
+    }
+    protected void grdPaymentDetails_RowDataBound(object sender, GridViewRowEventArgs e)
+    {
+        List<TourPackage> lstPayment = (List<TourPackage>)ViewState["PaymentDetails"];
+
+        if (e.Row.RowType == DataControlRowType.DataRow)
+        {
+            Label lblTaxType = (Label)e.Row.FindControl("lblTaxType");
+            if (lblTaxType.Text == "Total Payable")
+            {
+                ViewState["TotalPayble"] = lblTaxType.Text;
+
+            }
+        }
+    }
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="58ab73e6-d89e-4ac9-8bf0-2a82a408aac5" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/TaxRevenue.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="TaxRevenue.xsd" MetadataType="Schema" ID="eac6001a-e9ca-419e-ad49-f7984443a761" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd3" />
+    <MetadataFile FileName="TaxRevenue1.xsd" MetadataType="Schema" ID="8a78bff7-aba9-411b-acdb-3ca9b2c98037" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd2" />
+    <MetadataFile FileName="TaxRevenue2.xsd" MetadataType="Schema" ID="95e14f29-8379-4ed1-81f6-b4149ea2a0ae" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd1" />
+    <MetadataFile FileName="TaxRevenue3.xsd" MetadataType="Schema" ID="8ba97c0a-4d25-4e2f-b02d-55382475abb5" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?xsd=xsd0" />
+    <MetadataFile FileName="TaxRevenue.wsdl" MetadataType="Wsdl" ID="1cd5f28c-c988-4744-aa5b-c82498d5a590" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?wsdl" />
+    <MetadataFile FileName="TaxRevenue.disco" MetadataType="Disco" ID="3e166712-d849-44a9-8c7e-39697436d430" SourceId="1" SourceUrl="http://localhost/JTDC_Service/TaxRevenue.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

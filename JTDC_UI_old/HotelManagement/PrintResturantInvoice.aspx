@@ -1,0 +1,239 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="PrintResturantInvoice.aspx.cs"
+    MasterPageFile="~/DefaultMaster.Master" Inherits="HotelManagement_PrintResturantInvoice" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="HeadContent" runat="server">
+    <script type="text/javascript">
+        printMe = true;
+        backMe = true;
+        MasterTitle = "Invoice" 
+    </script>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="mainContent" runat="server">
+    <div class="addTable" id="viewTable">
+        <table class="table">
+            <tr>
+                <td width="150">
+                    Bill No.
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblBillNo" runat="server"></asp:Label>
+                </td>
+                <td width="150">
+                    Date
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblDate" runat="server"></asp:Label>
+                </td>
+            </tr>
+            <tr>
+                <td width="150">
+                    O.R.S. No.
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblORSNo" runat="server" ></asp:Label>
+                </td>
+                <td>
+                    Unit
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblUnit" runat="server"></asp:Label>
+                    <asp:HiddenField ID="hdnHotelID" runat="server" />
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Name
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblName" runat="server"></asp:Label>
+                </td>
+                <td>
+                    Address
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblAddress" runat="server"></asp:Label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Mobile
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblMobile" runat="server" ></asp:Label>
+                </td>
+                <td>
+                    Email ID
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblEmailID" runat="server"></asp:Label>
+                </td>
+            </tr>
+            <tr>
+                <td width="150">
+                    Check In Date
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblCheckInDate" runat="server"></asp:Label>
+                </td>
+                <td>
+                    Check Out Date
+                </td>
+                <td align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblCheckOutDate" runat="server"></asp:Label>
+                </td>
+            </tr>            
+        </table>
+        <asp:GridView ID="grdFoodDetails" runat="server" AutoGenerateColumns="False" CellPadding="0"
+            ItemStyle-VerticalAlign="Top" PagerStyle-PageButtonCount="10" class="table table-bordered table-responsive"
+            HeaderStyle-CssClass="GVHeader" ShowFooter="true" 
+            onrowdatabound="grdFoodDetails_RowDataBound">
+            <Columns>
+                <asp:TemplateField HeaderText="Sl.#">
+                    <ItemTemplate>
+                        <span>
+                            <%#Container.DataItemIndex + 1%>
+                        </span>
+                    </ItemTemplate>
+                </asp:TemplateField>
+                <asp:BoundField HeaderText=" Food Item " DataField="FoodItem"></asp:BoundField>
+                <asp:BoundField HeaderText="Food Item Rate(in Rs.)" DataField="FoodItemRate"></asp:BoundField>
+                <asp:BoundField HeaderText="No. Of Item" DataField="NoOfItem"></asp:BoundField>
+                <asp:TemplateField HeaderText="No. Of Item">
+                    <ItemTemplate>
+                        <asp:Label ID="lblExtraPerson" runat="server" Text='<%# Eval("NoOfItem") %>'></asp:Label>
+                    </ItemTemplate>
+                    <FooterTemplate>
+                        <asp:Label ID="lblTotal" runat="server" Text="Total"></asp:Label>
+                    </FooterTemplate>
+                </asp:TemplateField>
+                <asp:TemplateField HeaderText="Total Amount(in Rs.)">
+                    <ItemTemplate>
+                        <asp:Label ID="lblAmount" runat="server" Text='<%# Eval("TotalAmount") %>'></asp:Label>
+                    </ItemTemplate>
+                    <FooterTemplate>
+                        <asp:Label ID="lblTotAmount" runat="server"></asp:Label>
+                    </FooterTemplate>
+                </asp:TemplateField>
+                <asp:BoundField HeaderText="Bill Date" DataField="BillDate"></asp:BoundField>
+            </Columns>
+            <EmptyDataTemplate>
+                <div style="height: 20px; padding: 5px; font-weight: bold; font-size: medium; color: silver">
+                    No Records Found.
+                </div>
+            </EmptyDataTemplate>
+            <HeaderStyle Font-Bold="True" />
+            <PagerStyle CssClass="paging" />
+        </asp:GridView>
+        <table class="table">
+            <tr>
+                <td width="150">
+                    Amount
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblBillAmount" runat="server"></asp:Label>
+                </td>
+                <td width="150">
+                </td>
+                <td width="10" align="center">
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr>
+                <td width="150">
+                    Miscllaneous Amount
+                </td>
+                <td width="10" align="center">
+                    :
+                </td>
+                <td>
+                    <asp:Label ID="lblMiscllaneousAmount" runat="server"></asp:Label>
+                </td>
+                <td width="150">
+                </td>
+                <td width="10" align="center">
+                </td>
+                <td>
+                </td>
+            </tr>
+        </table>
+        <asp:GridView ID="grdPaymentDetails" runat="server" AutoGenerateColumns="False" CellPadding="0"
+            ItemStyle-VerticalAlign="Top" PagerStyle-PageButtonCount="10" class="table table-bordered table-responsive"
+            HeaderStyle-CssClass="GVHeader" ShowHeader="false" ShowFooter="false">
+            <Columns>
+                <asp:TemplateField>
+                    <ItemTemplate>
+                        <asp:Label ID="lblTaxType" runat="server" Text='<%# Eval("ReferenceNo") %>'></asp:Label>
+                        (<i class="ace-icon fa fa-inr icon-only bigger-110"></i>)
+                    </ItemTemplate>
+                </asp:TemplateField>
+                <asp:TemplateField>
+                    <ItemTemplate>
+                        <asp:Label ID="lblTaxAmount" runat="server" Text='<%# Eval("TotalAmount") %>'></asp:Label>
+                    </ItemTemplate>
+                </asp:TemplateField>
+            </Columns>
+            <EmptyDataTemplate>
+                <div style="height: 20px; padding: 5px; font-weight: bold; font-size: medium; color: silver">
+                    No Records Found.
+                </div>
+            </EmptyDataTemplate>
+            <HeaderStyle Font-Bold="True" />
+            <PagerStyle CssClass="paging" />
+        </asp:GridView>
+        <br /><br /><br />
+         <table class="table">
+            <tr>
+                <td width="150">
+                    Guests Signature
+                </td>
+                <td width="10" align="center">
+                    
+                </td>
+                <td>
+                   
+                </td>
+                <td width="150">
+                </td>
+                <td width="10" align="center">
+                </td>
+                <td>
+                Authorised Siganture For JTDC LTD.
+                </td>
+            </tr>
+        </table>
+    </div>
+</asp:Content>

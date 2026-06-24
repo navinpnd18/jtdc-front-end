@@ -1,0 +1,265 @@
+﻿#region Page Info
+//**********************************************************************************************
+// File Name             : AddTndrDoc.aspx.cs
+// Description           : Add  Upload Document Details
+// Created by            : Rakesh Rana
+// Created on            : 01-Feb-2016
+// Modification History  :
+//                         <CR no.>                      <Date>             <Modified by>                    <Modification Summary>' 
+//Function Name          :  
+// Procedures Used       :  USP_JTDC_TEN_UPLDDOC
+// **********************************************************************************************'*****************
+#endregion
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.IO;
+using System.Globalization;
+using CommonService;
+using TenderProcess;
+
+
+public partial class AddTndrDoc : System.Web.UI.Page
+{
+    #region Member Variables
+    Tender objt = new Tender();
+    List<Tender> listT = new List<Tender>();
+    string retVal = "";
+    string NewDirectory = "";
+    string tablemaxid = "";
+    #endregion
+
+    public void FillTNDropDown()
+    {
+        objt.Action = "Q";
+        List<Tender> lstdp = new List<Tender>();
+        using (TenderBLClient proxy = new TenderBLClient())
+        {
+            lstdp = proxy.Fillddlst(objt);
+        }
+        ddlTenderNo.DataSource = lstdp;
+        ddlTenderNo.DataValueField = "TenderNo";
+        ddlTenderNo.DataTextField = "TenderNo";
+        ddlTenderNo.DataBind();
+        ddlTenderNo.Items.Insert(0, new ListItem("--SELECT--", "0"));
+
+    }
+    public void FillDocuments()
+    {
+        objt.Action = "R";
+        List<Tender> lstdp = new List<Tender>();
+        using (TenderBLClient proxy = new TenderBLClient())
+        {
+            lstdp = proxy.Fillddlst(objt);
+        }
+        ddAtchMntCatG.DataSource = lstdp;
+        ddAtchMntCatG.DataValueField = "DocCategoryId";
+        ddAtchMntCatG.DataTextField = "DocCategory";
+        ddAtchMntCatG.DataBind();
+        ddAtchMntCatG.Items.Insert(0, new ListItem("--SELECT--", "0"));
+
+    }
+    public void FillWNDropDown(string strTndNo)
+    {
+        objt.Action = "F";
+        objt.TenderNo = strTndNo;
+        List<Tender> lstwdp = new List<Tender>();
+        using (TenderBLClient proxy = new TenderBLClient())
+        {
+            lstwdp = proxy.FillWNddlst(objt);
+        }
+        ddlWorkNo.DataSource = lstwdp;
+        ddlWorkNo.DataValueField = "TenderId";
+        ddlWorkNo.DataTextField = "WorkNo";
+        ddlWorkNo.DataBind();
+        ddlWorkNo.Items.Insert(0, new ListItem("--SELECT--", "0"));
+
+    }
+
+    protected void Page_Load(object sender, EventArgs e)
+    {
+        if (Session["UserId"] == null)
+            ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "window.location.href='../Login.aspx';", true);
+
+        if (!Page.IsPostBack)
+        {
+            FillDocuments();
+            FillTNDropDown();
+            if (!string.IsNullOrEmpty(Request.QueryString["TNID"]))
+            {
+                GetData();
+                hdnfldSubmit.Value = "1";
+                btnSubmit.Text = "Update";
+                btnReset.Text = "Cancel";
+            }
+
+        }
+
+    }
+    public void GetData()
+    {
+        objt.Action = "E";
+        objt.UploadDocId = Convert.ToInt32(Request.QueryString["TNID"].ToString());
+        List<Tender> list = new List<Tender>();
+        using (TenderBLClient proxy = new TenderBLClient())
+        {
+            list = proxy.ViewTndrDoc(objt);
+        }
+
+        foreach (var item in list)
+        {
+            //ddlTenderNo.SelectedItem.Text=item.TenderNo.ToString();
+            //ddlWorkNo.SelectedItem.Text = item.WorkNo.ToString();
+
+            ddlTenderNo.SelectedIndex = ddlTenderNo.Items.IndexOf(ddlTenderNo.Items.FindByText(item.TenderNo.ToString()));
+            FillWNDropDown(ddlTenderNo.SelectedValue);
+            ddlWorkNo.SelectedIndex = ddlWorkNo.Items.IndexOf(ddlWorkNo.Items.FindByText(item.WorkNo.ToString()));
+            ddAtchMntCatG.SelectedValue = item.AttachMntCatId.ToString();
+            lblFluphoto.Text = item.UploadFile.ToString();
+            txtSeqNo.Text = item.SeqNo.Trim();
+            txtAtchmentNm.Text = item.AttachMntNm.Trim();
+            txtDescription.Text = item.Description.Trim();
+        }
+    }
+
+    #region Member Function
+    private void CreateUploadDoc()
+    {
+        try
+        {
+
+            if (MakeDirectory() == "")
+            {
+                ScriptManager.RegisterStartupScript(this, this.GetType(), "msg", "alert('Please Enter Valid File');", true);
+                return;
+            }
+            ///Assign Property Values
+            if (Request.QueryString["TNID"] == null)
+            {
+                objt.Action = "A";
+                objt.UploadDocId = 0;
+            }
+            else
+            {
+                objt.Action = "U";
+                objt.UploadDocId = Convert.ToInt32(Request.QueryString["TNID"]);
+            }
+
+            objt.TenderNo = Convert.ToString(ddlTenderNo.SelectedValue);
+            objt.WorkNo = Convert.ToString(ddlWorkNo.SelectedValue);
+            objt.AttachMntCatId = Convert.ToInt16(ddAtchMntCatG.SelectedValue);
+            objt.UploadFile = tablemaxid;
+            objt.SeqNo = txtSeqNo.Text.ToString();
+            objt.AttachMntNm = txtAtchmentNm.Text.ToString();
+            objt.Description = txtDescription.Text.ToString();
+            objt.CreatedBy = Convert.ToInt32(Session["UserId"].ToString());
+
+            using (TenderBLClient proxy = new TenderBLClient())
+            {
+                retVal = proxy.AddUploadDocument(objt);
+            }
+
+            switch (retVal)
+            {
+                case "1":
+                    ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('" + CommonHelper.GetEnumDescription((CommonMessages)int.Parse(retVal)) + "');window.location.replace(window.location.href);", true);
+                    break;
+                case "2":
+                    ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('" + CommonHelper.GetEnumDescription((CommonMessages)int.Parse(retVal)) + "');window.location='ViewTndrDoc.aspx?linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"] + "';", true);
+                    break;
+                default:
+                    ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('" + CommonHelper.GetEnumDescription((CommonMessages)int.Parse(retVal)) + "');", true);
+                    break;
+            }
+        }
+
+        catch (Exception ex)
+        {
+            ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('" + ex.Message + "');", true);
+        }
+
+    }
+
+    #endregion
+    #region For FileUpload
+    private string MakeDirectory()
+    {
+        try
+        {
+            string strFilePath = string.Empty;
+            NewDirectory = Server.MapPath("~/TenderProcess/TFileUpload/");
+            // Check if directory exists
+            if (!System.IO.Directory.Exists(NewDirectory))
+            {
+                // Create the directory.
+                System.IO.Directory.CreateDirectory(NewDirectory);
+            }
+
+            if (FileUpload1.HasFile)
+            {
+                using (CommonBLClient proxy = new CommonBLClient())
+                {
+                    retVal = proxy.GetMaxUploadId("A").ToString();
+                }
+
+                tablemaxid = retVal + Path.GetExtension(FileUpload1.FileName);
+                strFilePath = NewDirectory + tablemaxid; //Server.MapPath(strlFilePath + strlPageName);
+                if (File.Exists(strFilePath))
+                {
+                    File.Delete(strFilePath);
+                }
+                FileUpload1.PostedFile.SaveAs(strFilePath);
+                //ObjProperty.WBWMApproval = strlPageName;
+            }
+            else
+            {
+                if (lblFluphoto.Text != "")
+                    retVal = "1";
+                else
+                    retVal = "";
+            }
+
+        }
+        catch (Exception ex)
+        {
+            Response.Write("<script>alert('" + ex.Message + "')</script>");
+        }
+        return retVal;
+    }
+    #endregion
+    protected void btnSubmit_Click(object sender, EventArgs e)
+    {
+        CreateUploadDoc();
+
+    }
+    #region For Reset btn list
+    private void Resetbtnlist()
+    {
+        ddlTenderNo.SelectedValue = "0";
+        ddlWorkNo.SelectedValue = "0";
+        ddAtchMntCatG.SelectedValue = "0";
+        txtSeqNo.Text = "";
+        txtAtchmentNm.Text = "";
+        txtDescription.Text = "";
+
+    }
+    #endregion
+    protected void btnReset_Click(object sender, EventArgs e)
+    {
+        Resetbtnlist();
+        if (string.IsNullOrEmpty(Request.QueryString["TNID"]))
+            ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('Are you sure want to reset?');window.location.replace(window.location.href);", true);
+
+        else
+            ScriptManager.RegisterStartupScript(this, this.GetType(), "Success", "alert('Are you sure want to cancel?');window.location='ViewTndrDoc.aspx?linkn=" + Request.QueryString["linkn"] + "&linkm=" + Request.QueryString["linkm"] + "&btn=" + Request.QueryString["btn"] + "&tab=" + Request.QueryString["tab"] + "&PageIndex=" + Request.QueryString["PageIndex"] + "';", true);
+    }
+
+    protected void ddlTenderNo_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        FillWNDropDown(ddlTenderNo.SelectedValue);
+    }
+}
+

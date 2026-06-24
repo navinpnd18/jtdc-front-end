@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/JTDC_Entity.SchemeMonitor" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.SchemeMonitor" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://localhost/JTDC_Service/SchemeMonitor.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+  <xs:complexType name="SchemeE">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/JTDC_Entity" base="q1:CommonProp">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AccountNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AgencyName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankId" type="xs:int" />
+          <xs:element minOccurs="0" name="BankName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Branch" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConsArea" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ConsPeriod" type="xs:int" />
+          <xs:element minOccurs="0" name="ConstructorAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ContractorName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="District" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DistrictID" type="xs:int" />
+          <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ExtendDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IFSCCode" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LicenseNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Location" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+          <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PanNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhoneNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SanctionAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="SanctionDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SanctionOrderNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SchmMastId" type="xs:int" />
+          <xs:element minOccurs="0" name="SchmMastIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SchmName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SchmNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ServiceTaxNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="State" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="StateID" type="xs:int" />
+          <xs:element minOccurs="0" name="TinNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WorkOrderNo" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="SchemeE" nillable="true" type="tns:SchemeE" />
+  <xs:complexType name="ArrayOfSchemeE">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SchemeE" nillable="true" type="tns:SchemeE" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSchemeE" nillable="true" type="tns:ArrayOfSchemeE" />
+  <xs:complexType name="SchemeAllotment">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:SchemeE">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AllotmentAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="AllotmentDate" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AllotmentId" type="xs:int" />
+          <xs:element minOccurs="0" name="AllotmentIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AllotmentOfficer" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AllotmentOrderNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CentralGov" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RestAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="StateGov" type="xs:decimal" />
+          <xs:element minOccurs="0" name="TotalAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="XML" nillable="true" type="tns:ArrayOfSchemeAllotment" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="SchemeAllotment" nillable="true" type="tns:SchemeAllotment" />
+  <xs:complexType name="ArrayOfSchemeAllotment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SchemeAllotment" nillable="true" type="tns:SchemeAllotment" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSchemeAllotment" nillable="true" type="tns:ArrayOfSchemeAllotment" />
+  <xs:complexType name="Status">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:SchemeAllotment">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="BillDetail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BlackList" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DRPDetail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FinancialProgress" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Image" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MBDetail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Month" type="xs:int" />
+          <xs:element minOccurs="0" name="PhyProg" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhysicalProgress" type="xs:int" />
+          <xs:element minOccurs="0" name="StatusId" type="xs:int" />
+          <xs:element minOccurs="0" name="StatusIds" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="UCDetail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Year" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Status" nillable="true" type="tns:Status" />
+  <xs:complexType name="ArrayOfStatus">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Status" nillable="true" type="tns:Status" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStatus" nillable="true" type="tns:ArrayOfStatus" />
+  <xs:complexType name="Report">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:Status">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="NoOfNotReported" type="xs:int" />
+          <xs:element minOccurs="0" name="NoOfReported" type="xs:int" />
+          <xs:element minOccurs="0" name="NoOfScheme" type="xs:int" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="Report" nillable="true" type="tns:Report" />
+  <xs:complexType name="ArrayOfReport">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Report" nillable="true" type="tns:Report" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfReport" nillable="true" type="tns:ArrayOfReport" />
+</xs:schema>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="95e7924f-5ce8-4d40-a6e3-aa0387d2342d" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings>
+      <CollectionMapping TypeName="System.Collections.Generic.List`1" Category="List" />
+    </CollectionMappings>
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost/JTDC_Service/ManageUser.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ManageUserBal.wsdl" MetadataType="Wsdl" ID="b1d694a1-753d-4830-b017-a8641c1f87e9" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?wsdl" />
+    <MetadataFile FileName="ManageUser3.xsd" MetadataType="Schema" ID="1b1c0d72-5d8a-49e3-a033-dc4cd2a547a7" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd1" />
+    <MetadataFile FileName="ManageUser.xsd" MetadataType="Schema" ID="adf3223a-eee3-4f77-bc2f-2c52018f30e7" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd0" />
+    <MetadataFile FileName="ManageUser.disco" MetadataType="Disco" ID="80858b04-a87f-4db0-a3ab-b2252e40d42a" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?disco" />
+    <MetadataFile FileName="ManageUser1.xsd" MetadataType="Schema" ID="6f836100-5dd2-4fe6-a81d-0410637028ba" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd2" />
+    <MetadataFile FileName="ManageUser2.xsd" MetadataType="Schema" ID="e6bf4f02-1785-4017-b3fe-2c1b781c49e9" SourceId="1" SourceUrl="http://localhost/JTDC_Service/ManageUser.svc?xsd=xsd3" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

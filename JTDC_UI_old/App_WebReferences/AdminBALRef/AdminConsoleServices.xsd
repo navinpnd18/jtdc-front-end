@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/AdminApp.Model" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AdminApp.Model" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ArrayOfFunctionMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="FunctionMaster" nillable="true" type="tns:FunctionMaster" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfFunctionMaster" nillable="true" type="tns:ArrayOfFunctionMaster" />
+  <xs:complexType name="FunctionMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Add" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FAdd" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FManage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FView" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FileName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Flag" type="xs:int" />
+      <xs:element minOccurs="0" name="FreeBees" type="xs:int" />
+      <xs:element minOccurs="0" name="FunctionId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunctionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MailR" type="xs:int" />
+      <xs:element minOccurs="0" name="Manage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Notification" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PortletFile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="View" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="FunctionMaster" nillable="true" type="tns:FunctionMaster" />
+  <xs:complexType name="Global">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DeletedStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GlobalLinkImg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GlobalLinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GlobalLinkNameinAhmaric" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GloballinkidNName" nillable="true" type="tns:ArrayOfGlobal" />
+      <xs:element minOccurs="0" name="HierarchyID" type="xs:int" />
+      <xs:element minOccurs="0" name="HierarchyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntGlobalLinkID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Location" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OnHomePage" type="xs:boolean" />
+      <xs:element minOccurs="0" name="RowNo" type="xs:int" />
+      <xs:element minOccurs="0" name="SLNO" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Global" nillable="true" type="tns:Global" />
+  <xs:complexType name="ArrayOfGlobal">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Global" nillable="true" type="tns:Global" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfGlobal" nillable="true" type="tns:ArrayOfGlobal" />
+  <xs:complexType name="Primary">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AccessLevel" type="xs:decimal" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Browser" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExternalURL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FileName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunctionId" type="xs:int" />
+      <xs:element minOccurs="0" name="FunctionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GLinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GlinkId" type="xs:int" />
+      <xs:element minOccurs="0" name="LinkType" type="xs:int" />
+      <xs:element minOccurs="0" name="OnHomePage" type="xs:boolean" />
+      <xs:element minOccurs="0" name="PlinkId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlinkIdName" nillable="true" type="tns:ArrayOfPrimary" />
+      <xs:element minOccurs="0" name="PlinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlinkNameinAhmaric" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SlNo" type="xs:int" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Primary" nillable="true" type="tns:Primary" />
+  <xs:complexType name="ArrayOfPrimary">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Primary" nillable="true" type="tns:Primary" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPrimary" nillable="true" type="tns:ArrayOfPrimary" />
+  <xs:complexType name="Set_Permission">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Action" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunctionId" type="xs:int" />
+      <xs:element minOccurs="0" name="GLinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GlinkId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupDeptId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupUserId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" type="xs:int" />
+      <xs:element minOccurs="0" name="PLinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PermissionStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PermissionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlinkAdd" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlinkId" type="xs:int" />
+      <xs:element minOccurs="0" name="PlinkManage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlinkView" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PlnkId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="UserID" type="xs:int" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Set_Permission" nillable="true" type="tns:Set_Permission" />
+  <xs:complexType name="ArrayOfSet_Permission">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Set_Permission" nillable="true" type="tns:Set_Permission" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSet_Permission" nillable="true" type="tns:ArrayOfSet_Permission" />
+  <xs:complexType name="ACButton">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ADDR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ButtonId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ButtonLists" nillable="true" type="tns:ArrayOfACButton" />
+      <xs:element minOccurs="0" name="ButtonName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ButtonNameOL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DeletedFlag" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunctionID" type="xs:int" />
+      <xs:element minOccurs="0" name="ManageR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rowno" type="xs:int" />
+      <xs:element minOccurs="0" name="ShotNum" type="xs:int" />
+      <xs:element minOccurs="0" name="TabAvail" type="xs:int" />
+      <xs:element minOccurs="0" name="URL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ViewR" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ACButton" nillable="true" type="tns:ACButton" />
+  <xs:complexType name="ArrayOfACButton">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ACButton" nillable="true" type="tns:ACButton" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfACButton" nillable="true" type="tns:ArrayOfACButton" />
+  <xs:complexType name="Tab">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ADDR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ButtonId" type="xs:int" />
+      <xs:element minOccurs="0" name="ButtonName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Deletedflag" type="xs:int" />
+      <xs:element minOccurs="0" name="Description" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FunctionID" type="xs:int" />
+      <xs:element minOccurs="0" name="FunctionId" type="xs:int" />
+      <xs:element minOccurs="0" name="FunctionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ManageR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShotNum" type="xs:int" />
+      <xs:element minOccurs="0" name="TabId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TabLists" nillable="true" type="tns:ArrayOfTab" />
+      <xs:element minOccurs="0" name="TabName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TabNameinAmharic" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="URL" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ViewR" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Tab" nillable="true" type="tns:Tab" />
+  <xs:complexType name="ArrayOfTab">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Tab" nillable="true" type="tns:Tab" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTab" nillable="true" type="tns:ArrayOfTab" />
+  <xs:complexType name="LocAdmin">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AssigniD" type="xs:int" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DepartMentName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepartmentId" type="xs:int" />
+      <xs:element minOccurs="0" name="DivisionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Levelid" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intHierarchyID" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="LocAdmin" nillable="true" type="tns:LocAdmin" />
+  <xs:complexType name="OT">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DateFrom" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DateTo" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Designation" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyESTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EndTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExtraLESTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GraceTime" type="xs:decimal" />
+      <xs:element minOccurs="0" name="HalfEETime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HalfEndTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HalfLETime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HalfLExitTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HalfStartTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HierarchyID" type="xs:int" />
+      <xs:element minOccurs="0" name="LateEETime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LateEndTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NextDateFrom" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="NextDateTo" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="OffTimeID" type="xs:int" />
+      <xs:element minOccurs="0" name="OfficeTimeID" type="xs:int" />
+      <xs:element minOccurs="0" name="PosID" type="xs:int" />
+      <xs:element minOccurs="0" name="RecessFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RecessTo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Religion" type="xs:int" />
+      <xs:element minOccurs="0" name="ShiftID" type="xs:int" />
+      <xs:element minOccurs="0" name="ShiftName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StartTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TimeZone" type="xs:int" />
+      <xs:element minOccurs="0" name="UserID" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="OT" nillable="true" type="tns:OT" />
+  <xs:complexType name="ArrayOfOT">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="OT" nillable="true" type="tns:OT" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfOT" nillable="true" type="tns:ArrayOfOT" />
+  <xs:complexType name="Shift">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DefaultShift" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DesignationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Fullname" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelDetailId" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationID" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RUID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShiftDescription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShiftID" type="xs:int" />
+      <xs:element minOccurs="0" name="ShiftName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShiftType" type="xs:int" />
+      <xs:element minOccurs="0" name="UID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UpdatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="UserId" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Shift" nillable="true" type="tns:Shift" />
+  <xs:complexType name="ArrayOfShift">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Shift" nillable="true" type="tns:Shift" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfShift" nillable="true" type="tns:ArrayOfShift" />
+  <xs:complexType name="Location">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountryId" type="xs:int" />
+      <xs:element minOccurs="0" name="CountryName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="LocDiff" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhysicalLocationCountryID" type="xs:int" />
+      <xs:element minOccurs="0" name="PhysicalLocationCountryName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhysicalLocationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhysicalLocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rowno" type="xs:int" />
+      <xs:element minOccurs="0" name="TimeZone" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Location" nillable="true" type="tns:Location" />
+  <xs:complexType name="ArrayOfLocation">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Location" nillable="true" type="tns:Location" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLocation" nillable="true" type="tns:ArrayOfLocation" />
+  <xs:complexType name="Designation">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Aliasname" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Designame" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DesignationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocationId" type="xs:int" />
+      <xs:element minOccurs="0" name="LocationName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rowno" type="xs:int" />
+      <xs:element minOccurs="0" name="UserType" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Designation" nillable="true" type="tns:Designation" />
+  <xs:complexType name="ArrayOfDesignation">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Designation" nillable="true" type="tns:Designation" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDesignation" nillable="true" type="tns:ArrayOfDesignation" />
+  <xs:complexType name="ArrayOfLogin">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Login" nillable="true" type="tns:Login" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLogin" nillable="true" type="tns:ArrayOfLogin" />
+  <xs:complexType name="Login">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AccessLev" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdminPrev" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepartmentID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepttName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DesigID" type="xs:int" />
+      <xs:element minOccurs="0" name="DivName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DivisionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DivvName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GetID" type="xs:int" />
+      <xs:element minOccurs="0" name="HID" type="xs:int" />
+      <xs:element minOccurs="0" name="InTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntExpiry" type="xs:int" />
+      <xs:element minOccurs="0" name="IpAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelId" type="xs:int" />
+      <xs:element minOccurs="0" name="Location" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Locdiff" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Locid" type="xs:int" />
+      <xs:element minOccurs="0" name="MainUser" type="xs:int" />
+      <xs:element minOccurs="0" name="ParentID" type="xs:int" />
+      <xs:element minOccurs="0" name="Password" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PosID" type="xs:int" />
+      <xs:element minOccurs="0" name="ProxyUser" type="xs:int" />
+      <xs:element minOccurs="0" name="SecName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Security" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SubAdminPrev" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserImage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="dtEndTime" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="dtRecessFrom" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="dtRecessTo" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="dtStartTime" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="dtTimeZone" type="xs:int" />
+      <xs:element minOccurs="0" name="email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intAlert" type="xs:int" />
+      <xs:element minOccurs="0" name="intAttempt" type="xs:int" />
+      <xs:element minOccurs="0" name="intCreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="intLock" type="xs:int" />
+      <xs:element minOccurs="0" name="maxVal" type="xs:int" />
+      <xs:element minOccurs="0" name="strDepartment" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strPID" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Login" nillable="true" type="tns:Login" />
+  <xs:complexType name="IPTrack">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="Id" type="xs:int" />
+      <xs:element minOccurs="0" name="IpAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LoginDatetime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LogoutDatetime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserId" type="xs:int" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="IPTrack" nillable="true" type="tns:IPTrack" />
+  <xs:complexType name="ArrayOfUser">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="User" nillable="true" type="tns:User" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUser" nillable="true" type="tns:ArrayOfUser" />
+  <xs:complexType name="User">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AccessLevel" type="xs:int" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdditionalDepartment" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdditionalResponsibilities" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdminPrevilliage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Attendance" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DateOfBirth" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DateOfJoing" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DepartmentID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DesignationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DomainUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EPF" type="xs:int" />
+      <xs:element minOccurs="0" name="EmployeeCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EschangePassword" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExchangeUser" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FatherNameAmharic" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FatherNameEnglish" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Gender" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GetID" type="xs:int" />
+      <xs:element minOccurs="0" name="GradeId" type="xs:int" />
+      <xs:element minOccurs="0" name="GradeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GrandFatherNameAmharic" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GrandFatherNameEnglish" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HierarchyId" type="xs:int" />
+      <xs:element minOccurs="0" name="LeavingDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="LevelId" type="xs:int" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LeveleID" type="xs:int" />
+      <xs:element minOccurs="0" name="Location" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Mobile" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OfficeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OfficeTelephone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OptionalReportingUserId" type="xs:int" />
+      <xs:element minOccurs="0" name="OptionalReportingUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ParentId" type="xs:int" />
+      <xs:element minOccurs="0" name="Payroll" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PositionId" type="xs:int" />
+      <xs:element minOccurs="0" name="ProbationCompleteDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PrsentAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Reason" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Reignationstatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Religion" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReportDepartment" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReportingType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReportingUserId" type="xs:int" />
+      <xs:element minOccurs="0" name="ReportingUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RepotingptAccesslable" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Secretary" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SectionID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ShiftID" type="xs:int" />
+      <xs:element minOccurs="0" name="SubAdminPrevillage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TempReportingUserId" type="xs:int" />
+      <xs:element minOccurs="0" name="TempReportingUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserImage" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserPasswaord" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="email" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="intDesignationID" type="xs:int" />
+      <xs:element minOccurs="0" name="intLocation" type="xs:int" />
+      <xs:element minOccurs="0" name="officecordid" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="security" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="status" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="User" nillable="true" type="tns:User" />
+  <xs:complexType name="ArrayOfCommonFun">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CommonFun" nillable="true" type="tns:CommonFun" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCommonFun" nillable="true" type="tns:ArrayOfCommonFun" />
+  <xs:complexType name="CommonFun">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ALIAS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FLAG" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="INT_LOGFLAG" type="xs:int" />
+      <xs:element minOccurs="0" name="LID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LabelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelDtlsId" type="xs:int" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PARENTID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ParentId" type="xs:int" />
+      <xs:element minOccurs="0" name="PositionId" type="xs:int" />
+      <xs:element minOccurs="0" name="TOT" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="adminprevil" type="xs:int" />
+      <xs:element minOccurs="0" name="intLocId" type="xs:int" />
+      <xs:element minOccurs="0" name="intNoLevel" type="xs:int" />
+      <xs:element minOccurs="0" name="vchFullName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CommonFun" nillable="true" type="tns:CommonFun" />
+  <xs:complexType name="Hierarchy">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AliasName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="HierarchyID" type="xs:int" />
+      <xs:element minOccurs="0" name="HierarchyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelIDs" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LeveliD" type="xs:int" />
+      <xs:element minOccurs="0" name="NoOfLeVel" type="xs:int" />
+      <xs:element minOccurs="0" name="ParentId" type="xs:int" />
+      <xs:element minOccurs="0" name="PositionID" type="xs:int" />
+      <xs:element minOccurs="0" name="Strflag" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Hierarchy" nillable="true" type="tns:Hierarchy" />
+  <xs:complexType name="PopHierarchy">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="HierachyId" type="xs:int" />
+      <xs:element minOccurs="0" name="LevelID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocationId" type="xs:int" />
+      <xs:element minOccurs="0" name="PageUrl" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PositionId" type="xs:int" />
+      <xs:element minOccurs="0" name="Requests" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PopHierarchy" nillable="true" type="tns:PopHierarchy" />
+  <xs:complexType name="ArrayOfPopHierarchy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PopHierarchy" nillable="true" type="tns:PopHierarchy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPopHierarchy" nillable="true" type="tns:ArrayOfPopHierarchy" />
+  <xs:complexType name="Level">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdminUserFullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdminUserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AdminUserName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreatedBy" type="xs:int" />
+      <xs:element minOccurs="0" name="DISECode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DivId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DivName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FaxNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LayerOne" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LayerTwo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LeveldetailsID" type="xs:int" />
+      <xs:element minOccurs="0" name="Levelid" type="xs:int" />
+      <xs:element minOccurs="0" name="LocId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Parentid" type="xs:int" />
+      <xs:element minOccurs="0" name="SecId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SecName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Strflag" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TelNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserFullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Level" nillable="true" type="tns:Level" />
+  <xs:complexType name="ArrayOfLevel">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Level" nillable="true" type="tns:Level" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLevel" nillable="true" type="tns:ArrayOfLevel" />
+  <xs:complexType name="ArrayOfHierarchy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Hierarchy" nillable="true" type="tns:Hierarchy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfHierarchy" nillable="true" type="tns:ArrayOfHierarchy" />
+  <xs:complexType name="UserHierarchyControl">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ActionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DesigId" type="xs:int" />
+      <xs:element minOccurs="0" name="DesigName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GradeId" type="xs:int" />
+      <xs:element minOccurs="0" name="GradeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HierarchyId" type="xs:int" />
+      <xs:element minOccurs="0" name="LevelDetailId" type="xs:int" />
+      <xs:element minOccurs="0" name="LevelDetailName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LevelName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ParentId" type="xs:int" />
+      <xs:element minOccurs="0" name="StatusFlag" type="xs:int" />
+      <xs:element minOccurs="0" name="Symbol" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserId" type="xs:int" />
+      <xs:element minOccurs="0" name="UserName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="UserHierarchyControl" nillable="true" type="tns:UserHierarchyControl" />
+  <xs:complexType name="ArrayOfUserHierarchyControl">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="UserHierarchyControl" nillable="true" type="tns:UserHierarchyControl" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUserHierarchyControl" nillable="true" type="tns:ArrayOfUserHierarchyControl" />
+</xs:schema>

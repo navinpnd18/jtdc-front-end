@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="CustomerCareBLL" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity.Customercare" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/JTDC_Entity" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/System.Data" />
+      <xsd:import schemaLocation="http://localhost/JTDC_Service/CustomerCare.svc?xsd=xsd5" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ICustomerCareBLL_GetFeedbackList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetFeedbackList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetFeedbackList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetFeedbackListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageFeedback_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageFeedback" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageFeedback_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageFeedbackResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIDetailList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIDetailList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIDetailList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIDetailListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_TakeAction_InputMessage">
+    <wsdl:part name="parameters" element="tns:TakeAction" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_TakeAction_OutputMessage">
+    <wsdl:part name="parameters" element="tns:TakeActionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageRTI_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageRTI" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageRTI_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageRTIResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIUserList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIUserList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIUserList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIUserListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIIUserId_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIIUserId" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetRTIIUserId_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRTIIUserIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageComplaint_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageComplaint" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageComplaint_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageComplaintResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplaintList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplaintList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplaintList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplaintListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplUserList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplUserList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplUserList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplUserListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplaintStatusFromComplaintId_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplaintStatusFromComplaintId" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplaintStatusFromComplaintId_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplaintStatusFromComplaintIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplStatusList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplStatusList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComplStatusList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComplStatusListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_MAXPHOTOID_InputMessage">
+    <wsdl:part name="parameters" element="tns:MAXPHOTOID" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_MAXPHOTOID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MAXPHOTOIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetGLink_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetGLink" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetGLink_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetGLinkResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetPLink_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPLink" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetPLink_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPLinkResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetDesignation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDesignation" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetDesignation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDesignationResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComponent_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComponent" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComponent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComponentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageComponent_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageComponent" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageComponent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageComponentResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComponentList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetComponentList" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_GetComponentList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetComponentListResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageAuthoritySetting_InputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAuthoritySetting" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_ManageAuthoritySetting_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ManageAuthoritySettingResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_EDITApproveAuthority_InputMessage">
+    <wsdl:part name="parameters" element="tns:EDITApproveAuthority" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_EDITApproveAuthority_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EDITApproveAuthorityResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_EDITApproveAuthorityDs_InputMessage">
+    <wsdl:part name="parameters" element="tns:EDITApproveAuthorityDs" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_EDITApproveAuthorityDs_OutputMessage">
+    <wsdl:part name="parameters" element="tns:EDITApproveAuthorityDsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_VIEWApproveAuthority_InputMessage">
+    <wsdl:part name="parameters" element="tns:VIEWApproveAuthority" />
+  </wsdl:message>
+  <wsdl:message name="ICustomerCareBLL_VIEWApproveAuthority_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VIEWApproveAuthorityResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ICustomerCareBLL">
+    <wsdl:operation name="GetFeedbackList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetFeedbackList" message="tns:ICustomerCareBLL_GetFeedbackList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetFeedbackListResponse" message="tns:ICustomerCareBLL_GetFeedbackList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageFeedback">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageFeedback" message="tns:ICustomerCareBLL_ManageFeedback_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageFeedbackResponse" message="tns:ICustomerCareBLL_ManageFeedback_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIList" message="tns:ICustomerCareBLL_GetRTIList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIListResponse" message="tns:ICustomerCareBLL_GetRTIList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIDetailList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIDetailList" message="tns:ICustomerCareBLL_GetRTIDetailList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIDetailListResponse" message="tns:ICustomerCareBLL_GetRTIDetailList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="TakeAction">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/TakeAction" message="tns:ICustomerCareBLL_TakeAction_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/TakeActionResponse" message="tns:ICustomerCareBLL_TakeAction_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageRTI">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageRTI" message="tns:ICustomerCareBLL_ManageRTI_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageRTIResponse" message="tns:ICustomerCareBLL_ManageRTI_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIUserList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIUserList" message="tns:ICustomerCareBLL_GetRTIUserList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIUserListResponse" message="tns:ICustomerCareBLL_GetRTIUserList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIIUserId">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIIUserId" message="tns:ICustomerCareBLL_GetRTIIUserId_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetRTIIUserIdResponse" message="tns:ICustomerCareBLL_GetRTIIUserId_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageComplaint">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageComplaint" message="tns:ICustomerCareBLL_ManageComplaint_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageComplaintResponse" message="tns:ICustomerCareBLL_ManageComplaint_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComplaintList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplaintList" message="tns:ICustomerCareBLL_GetComplaintList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplaintListResponse" message="tns:ICustomerCareBLL_GetComplaintList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComplUserList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplUserList" message="tns:ICustomerCareBLL_GetComplUserList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplUserListResponse" message="tns:ICustomerCareBLL_GetComplUserList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComplaintStatusFromComplaintId">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplaintStatusFromComplaintId" message="tns:ICustomerCareBLL_GetComplaintStatusFromComplaintId_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplaintStatusFromComplaintIdResponse" message="tns:ICustomerCareBLL_GetComplaintStatusFromComplaintId_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComplStatusList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplStatusList" message="tns:ICustomerCareBLL_GetComplStatusList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComplStatusListResponse" message="tns:ICustomerCareBLL_GetComplStatusList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MAXPHOTOID">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/MAXPHOTOID" message="tns:ICustomerCareBLL_MAXPHOTOID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/MAXPHOTOIDResponse" message="tns:ICustomerCareBLL_MAXPHOTOID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGLink">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetGLink" message="tns:ICustomerCareBLL_GetGLink_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetGLinkResponse" message="tns:ICustomerCareBLL_GetGLink_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPLink">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetPLink" message="tns:ICustomerCareBLL_GetPLink_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetPLinkResponse" message="tns:ICustomerCareBLL_GetPLink_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDesignation">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetDesignation" message="tns:ICustomerCareBLL_GetDesignation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetDesignationResponse" message="tns:ICustomerCareBLL_GetDesignation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComponent">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComponent" message="tns:ICustomerCareBLL_GetComponent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComponentResponse" message="tns:ICustomerCareBLL_GetComponent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageComponent">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageComponent" message="tns:ICustomerCareBLL_ManageComponent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageComponentResponse" message="tns:ICustomerCareBLL_ManageComponent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetComponentList">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComponentList" message="tns:ICustomerCareBLL_GetComponentList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/GetComponentListResponse" message="tns:ICustomerCareBLL_GetComponentList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ManageAuthoritySetting">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageAuthoritySetting" message="tns:ICustomerCareBLL_ManageAuthoritySetting_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/ManageAuthoritySettingResponse" message="tns:ICustomerCareBLL_ManageAuthoritySetting_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EDITApproveAuthority">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthority" message="tns:ICustomerCareBLL_EDITApproveAuthority_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthorityResponse" message="tns:ICustomerCareBLL_EDITApproveAuthority_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="EDITApproveAuthorityDs">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthorityDs" message="tns:ICustomerCareBLL_EDITApproveAuthorityDs_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthorityDsResponse" message="tns:ICustomerCareBLL_EDITApproveAuthorityDs_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VIEWApproveAuthority">
+      <wsdl:input wsaw:Action="http://tempuri.org/ICustomerCareBLL/VIEWApproveAuthority" message="tns:ICustomerCareBLL_VIEWApproveAuthority_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/ICustomerCareBLL/VIEWApproveAuthorityResponse" message="tns:ICustomerCareBLL_VIEWApproveAuthority_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_ICustomerCareBLL" type="tns:ICustomerCareBLL">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetFeedbackList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetFeedbackList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageFeedback">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/ManageFeedback" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetRTIList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIDetailList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetRTIDetailList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TakeAction">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/TakeAction" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageRTI">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/ManageRTI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIUserList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetRTIUserList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRTIIUserId">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetRTIIUserId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageComplaint">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/ManageComplaint" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComplaintList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComplaintList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComplUserList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComplUserList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComplaintStatusFromComplaintId">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComplaintStatusFromComplaintId" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComplStatusList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComplStatusList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MAXPHOTOID">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/MAXPHOTOID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGLink">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetGLink" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPLink">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetPLink" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDesignation">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetDesignation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComponent">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComponent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageComponent">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/ManageComponent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetComponentList">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/GetComponentList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ManageAuthoritySetting">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/ManageAuthoritySetting" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDITApproveAuthority">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthority" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EDITApproveAuthorityDs">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/EDITApproveAuthorityDs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VIEWApproveAuthority">
+      <soap:operation soapAction="http://tempuri.org/ICustomerCareBLL/VIEWApproveAuthority" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="CustomerCareBLL">
+    <wsdl:port name="BasicHttpBinding_ICustomerCareBLL" binding="tns:BasicHttpBinding_ICustomerCareBLL">
+      <soap:address location="http://localhost/JTDC_Service/CustomerCare.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
